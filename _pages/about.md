@@ -13,7 +13,7 @@ profile:
 
 news: false # hide demo news section
 selected_papers: false # hide demo selected publications section
-social: true # includes social icons at the bottom of the page
+social: false # hide social icons and contact note
 ---
 
 <p id="zarghuna-group-bio">Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.</p>
