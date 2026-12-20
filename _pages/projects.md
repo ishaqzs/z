@@ -1,28 +1,65 @@
 ---
 layout: page
-title: Businesses
-permalink: /businesses/
-description: Explore ventures and platforms associated with Zarghuna Group.
+title: projects
+permalink: /projects/
+description: A growing collection of your cool projects.
 nav: true
 nav_order: 3
+display_categories: [work, fun]
+horizontal: false
 ---
 
-# Our businesses and ventures
+<!-- pages/projects.md -->
+<div class="projects">
+{% if site.enable_project_categories and page.display_categories %}
+  <!-- Display categorized projects -->
+  {% for category in page.display_categories %}
+  <a id="{{ category }}" href=".#{{ category }}">
+    <h2 class="category">{{ category }}</h2>
+  </a>
+  {% assign categorized_projects = site.projects | where: "category", category %}
+  {% assign sorted_projects = categorized_projects | sort: "importance" %}
+  <!-- Generate cards for each project -->
+  {% if page.horizontal %}
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2">
+    {% for project in sorted_projects %}
+      {% include projects_horizontal.liquid %}
+    {% endfor %}
+    </div>
+  </div>
+  {% else %}
+  <div class="row row-cols-1 row-cols-md-3">
+    {% for project in sorted_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% endfor %}
 
-A selection of digital platforms and initiatives connected with the group's wider vision.
+{% else %}
 
-## [LoyKandahar.com](https://loykandahar.com)
+<!-- Display projects without categories -->
 
-A digital platform dedicated to preserving and sharing the history, culture and heritage of Greater Kandahar.
+{% assign sorted_projects = site.projects | sort: "importance" %}
 
-## [VisitWakhan.com](https://visitwakhan.com)
+  <!-- Generate cards for each project -->
 
-A digital gateway to the Wakhan Corridor, highlighting travel experiences, landscapes and local heritage.
+{% if page.horizontal %}
 
-## [KanTop](#)
-
-A developing initiative. More information will be published when it is ready.
-
----
-
-*Portfolio descriptions are introductory. The exact ownership, operating and partnership relationships of each venture should be confirmed before publication.*
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2">
+    {% for project in sorted_projects %}
+      {% include projects_horizontal.liquid %}
+    {% endfor %}
+    </div>
+  </div>
+  {% else %}
+  <div class="row row-cols-1 row-cols-md-3">
+    {% for project in sorted_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endif %}
+</div>

@@ -11,9 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout main branch
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
-          ref: main
+          ref: master
 
       - name: Get the date for today
         id: date
