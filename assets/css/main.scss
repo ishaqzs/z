@@ -208,3 +208,50 @@ $max-content-width: {{ site.max_width }};
     direction: ltr;
   }
 }
+
+
+// Prevent RTL content from extending beyond the viewport on phones.
+@media (max-width: 575.98px) {
+  html[dir="rtl"],
+  html[dir="rtl"] body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] #navbar,
+  html[dir="rtl"] .container,
+  html[dir="rtl"] .container-fluid,
+  html[dir="rtl"] [role="main"],
+  html[dir="rtl"] .post,
+  html[dir="rtl"] .post article {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .row {
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .row > [class*="col-"] {
+    min-width: 0;
+  }
+
+  html[dir="rtl"] img,
+  html[dir="rtl"] video,
+  html[dir="rtl"] iframe,
+  html[dir="rtl"] svg {
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  html[dir="rtl"] pre,
+  html[dir="rtl"] .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
