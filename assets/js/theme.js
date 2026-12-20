@@ -236,13 +236,14 @@ let initTheme = () => {
 
   setThemeSetting(themeSetting);
 
-  // Add event listener to the theme toggle button.
+  // Explicit Google-style Light Mode and Dark Mode controls.
   document.addEventListener("DOMContentLoaded", function () {
-    const mode_toggle = document.getElementById("light-toggle");
-
-    mode_toggle.addEventListener("click", function () {
-      toggleThemeSetting();
-    });
+    const darkToggle = document.getElementById("theme-dark-toggle");
+    const lightToggle = document.getElementById("theme-light-toggle");
+    if (darkToggle) darkToggle.addEventListener("click", () => setThemeSetting("dark"));
+    if (lightToggle) lightToggle.addEventListener("click", () => setThemeSetting("light"));
+    const legacyToggle = document.getElementById("light-toggle");
+    if (legacyToggle) legacyToggle.addEventListener("click", () => toggleThemeSetting());
   });
 
   // Add event listener to the system theme preference change.
