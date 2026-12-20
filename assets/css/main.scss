@@ -537,13 +537,33 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
 }
 
 
-/* Desktop navigation contains exactly three links; keep utility controls on mobile only. */
+/* Desktop: keep the founder logo and utility controls visible around the centered navigation. */
 @media (min-width: 576px) {
+  #navbar .container {
+    position: relative;
+  }
+  #navbar .navbar-nav > .mobile-nav-home,
   #navbar .navbar-nav > .mobile-nav-search,
   #navbar .navbar-nav > .mobile-nav-theme,
-  #navbar .navbar-nav > .mobile-nav-language,
+  #navbar .navbar-nav > .mobile-nav-language {
+    display: flex !important;
+    align-items: center;
+  }
   #navbar .navbar-nav > .mobile-nav-home {
-    display: none !important;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+  }
+  #navbar .navbar-nav > .mobile-nav-search,
+  #navbar .navbar-nav > .mobile-nav-theme,
+  #navbar .navbar-nav > .mobile-nav-language {
+    position: relative;
+    z-index: 2;
+  }
+  #navbar .navbar-nav > .mobile-nav-search {
+    margin-left: 1rem;
   }
 }
 
