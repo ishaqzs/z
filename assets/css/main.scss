@@ -546,3 +546,11 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     display: none !important;
   }
 }
+
+/* Keep the footer in normal document flow and match the active page theme. */
+footer[role="contentinfo"] {
+  position: static;
+  background-color: var(--global-bg-color);
+  color: var(--global-text-color);
+  border-top: 1px solid var(--global-divider-color);
+}
