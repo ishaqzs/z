@@ -13,8 +13,8 @@ profile:
     <p>123 your address street</p>
     <p>Your City, State 12345</p>
 
-news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+news: false # hide demo news section
+selected_papers: false # hide demo selected publications section
 social: true # includes social icons at the bottom of the page
 ---
 
