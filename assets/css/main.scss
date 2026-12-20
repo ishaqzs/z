@@ -31,8 +31,8 @@ $max-content-width: {{ site.max_width }};
 }
 
 #navbar .navbar-collapse {
-  flex-basis: 100%;
-  justify-content: center;
+  flex-basis: auto;
+  justify-content: flex-end;
 }
 
 #navbar .navbar-nav {
