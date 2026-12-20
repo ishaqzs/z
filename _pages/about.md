@@ -7,12 +7,9 @@ lang: en
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Isak_Khan.svg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  more_info: logo
 
 news: false # hide demo news section
 selected_papers: false # hide demo selected publications section
