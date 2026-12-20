@@ -30,6 +30,20 @@ $max-content-width: {{ site.max_width }};
   display: none;
 }
 
+#navbar .language-switcher > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+#navbar .language-google-icon {
+  display: block;
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  max-width: none;
+}
+
 #navbar .submenu-chevron {
   margin-left: 0.2rem;
   font-size: 0.8em;
@@ -115,8 +129,7 @@ $max-content-width: {{ site.max_width }};
   }
 
   #navbar .navbar-nav #search-toggle .ti-search,
-  #navbar .navbar-nav .submenu-chevron,
-  #navbar .language-switcher .ti-language {
+  #navbar .navbar-nav .submenu-chevron {
     display: inline-block;
     line-height: 1;
     vertical-align: middle;
@@ -182,7 +195,7 @@ $max-content-width: {{ site.max_width }};
     white-space: nowrap;
   }
 
-  #navbar .language-switcher > button .ti-language,
+  #navbar .language-switcher > button .language-google-icon,
   #navbar .language-switcher > button #current-language-label {
     flex: 0 0 auto;
     margin: 0 !important;
