@@ -553,4 +553,10 @@ footer[role="contentinfo"] {
   background-color: var(--global-bg-color);
   color: var(--global-text-color);
   border-top: 1px solid var(--global-divider-color);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+footer[role="contentinfo"] .container {
+  text-align: center;
 }
