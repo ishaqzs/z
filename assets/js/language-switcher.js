@@ -43,6 +43,10 @@
     const title = document.querySelector(".post-header .post-title");
     if (title) title.textContent = content.company;
 
+    document.querySelectorAll("[data-localized-company]").forEach((brand) => {
+      brand.textContent = content.company;
+    });
+
     const subtitle = document.querySelector(".post-header .desc");
     if (subtitle) subtitle.textContent = content.subtitle;
 
