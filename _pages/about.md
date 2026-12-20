@@ -3,6 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: Ideas Into Reality
+lang: en
 
 profile:
   align: right
@@ -18,4 +19,4 @@ selected_papers: false # hide demo selected publications section
 social: true # includes social icons at the bottom of the page
 ---
 
-Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.
+<p id="zarghuna-group-bio">Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.</p>
