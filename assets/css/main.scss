@@ -535,3 +535,14 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     align-items: center;
   }
 }
+
+
+/* Desktop navigation contains exactly three links; keep utility controls on mobile only. */
+@media (min-width: 576px) {
+  #navbar .navbar-nav > .mobile-nav-search,
+  #navbar .navbar-nav > .mobile-nav-theme,
+  #navbar .navbar-nav > .mobile-nav-language,
+  #navbar .navbar-nav > .mobile-nav-home {
+    display: none !important;
+  }
+}
