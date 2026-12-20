@@ -23,3 +23,74 @@ $max-content-width: {{ site.max_width }};
   "tabler-icons/tabler-icons-filled.scss",
   "tabler-icons/tabler-icons-outline.scss"
 ;
+
+
+// Keep the complete navigation visible on small screens; no collapsed hamburger menu.
+#navbar .container {
+  flex-wrap: wrap;
+}
+
+#navbar .navbar-collapse {
+  flex-basis: 100%;
+  justify-content: center;
+}
+
+#navbar .navbar-nav {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+#navbar .navbar-nav .nav-link,
+#navbar .language-switcher .nav-link {
+  white-space: nowrap;
+}
+
+#navbar .dropdown-toggle::after {
+  display: none;
+}
+
+#navbar .submenu-chevron {
+  margin-left: 0.2rem;
+  font-size: 0.8em;
+  vertical-align: middle;
+  transition: transform 0.15s ease;
+}
+
+#navbar .dropdown.show > .dropdown-toggle .submenu-chevron {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 575.98px) {
+  #navbar .container {
+    justify-content: center;
+    row-gap: 0.25rem;
+  }
+
+  #navbar .navbar-brand {
+    margin-right: 0.5rem;
+  }
+
+  #navbar .navbar-collapse {
+    display: flex;
+    flex-basis: 100%;
+    width: 100%;
+    text-align: center !important;
+  }
+
+  #navbar .navbar-nav {
+    flex-direction: row;
+    gap: 0.1rem 0.45rem;
+    margin: 0 auto;
+  }
+
+  #navbar .navbar-nav .nav-link {
+    padding: 0.35rem 0.25rem;
+    font-size: 0.92rem;
+  }
+
+  #navbar .language-switcher {
+    margin-left: 0.25rem !important;
+  }
+}
