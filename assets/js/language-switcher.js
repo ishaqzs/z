@@ -1,0 +1,66 @@
+(() => {
+  const languages = {
+    en: {
+      label: "English", direction: "ltr", about: "About", subtitle: "Ideas Into Reality",
+      bio: "Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value."
+    },
+    ps: {
+      label: "پښتو", direction: "rtl", about: "زموږ په اړه", subtitle: "نظرونه په واقعیت بدلوو",
+      bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو."
+    },
+    no: {
+      label: "Norsk", direction: "ltr", about: "Om oss", subtitle: "Ideer blir til virkelighet",
+      bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi."
+    },
+    fa: {
+      label: "فارسی", direction: "rtl", about: "درباره ما", subtitle: "تبدیل ایده‌ها به واقعیت",
+      bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است."
+    },
+    zh: {
+      label: "中文", direction: "ltr", about: "关于我们", subtitle: "让创意成为现实",
+      bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。"
+    }
+  };
+
+  function applyLanguage(code) {
+    const lang = languages[code] ? code : "en";
+    const content = languages[lang];
+    document.documentElement.lang = lang;
+    document.documentElement.dir = content.direction;
+    document.documentElement.setAttribute("data-site-language", lang);
+
+    const label = document.getElementById("current-language-label");
+    if (label) label.textContent = content.label;
+
+    const aboutLink = document.querySelector('#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]');
+    if (aboutLink && aboutLink.textContent.trim().toLowerCase() === "about") {
+      aboutLink.childNodes[0].textContent = content.about + " ";
+    }
+
+    const subtitle = document.querySelector(".post-header .desc");
+    if (subtitle) subtitle.textContent = content.subtitle;
+
+    const bio = document.getElementById("zarghuna-group-bio");
+    if (bio) bio.textContent = content.bio;
+
+    document.querySelectorAll("[data-language]").forEach((item) => {
+      item.classList.toggle("active", item.getAttribute("data-language") === lang);
+      item.setAttribute("aria-pressed", item.getAttribute("data-language") === lang ? "true" : "false");
+    });
+
+    try { localStorage.setItem("zarghuna-language", lang); } catch (error) {}
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    let selected = "en";
+    try {
+      const params = new URLSearchParams(window.location.search);
+      selected = params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+    } catch (error) {}
+    applyLanguage(selected);
+
+    document.querySelectorAll("[data-language]").forEach((item) => {
+      item.addEventListener("click", () => applyLanguage(item.getAttribute("data-language")));
+    });
+  });
+})();
