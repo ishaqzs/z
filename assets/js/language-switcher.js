@@ -1,23 +1,23 @@
 (() => {
   const languages = {
     en: {
-      label: "English", direction: "ltr", about: "About", subtitle: "Ideas Into Reality",
+      label: "English", direction: "ltr", about: "About", subtitle: "Ideas Into Reality", search: "Search",
       bio: "Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value."
     },
     ps: {
-      label: "پښتو", direction: "rtl", about: "زموږ په اړه", subtitle: "نظرونه په واقعیت بدلوو",
+      label: "پښتو", direction: "rtl", about: "زموږ په اړه", subtitle: "نظرونه په واقعیت بدلوو", search: "لټون",
       bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو."
     },
     no: {
-      label: "Norsk", direction: "ltr", about: "Om oss", subtitle: "Ideer blir til virkelighet",
+      label: "Norsk", direction: "ltr", about: "Om oss", subtitle: "Ideer blir til virkelighet", search: "Søk",
       bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi."
     },
     fa: {
-      label: "فارسی", direction: "rtl", about: "درباره ما", subtitle: "تبدیل ایده‌ها به واقعیت",
+      label: "فارسی", direction: "rtl", about: "درباره ما", subtitle: "تبدیل ایده‌ها به واقعیت", search: "جستجو",
       bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است."
     },
     zh: {
-      label: "中文", direction: "ltr", about: "关于我们", subtitle: "让创意成为现实",
+      label: "中文", direction: "ltr", about: "关于我们", subtitle: "让创意成为现实", search: "搜索",
       bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。"
     }
   };
@@ -31,6 +31,9 @@
 
     const label = document.getElementById("current-language-label");
     if (label) label.textContent = content.label;
+
+    const searchLabel = document.getElementById("search-label");
+    if (searchLabel) searchLabel.textContent = content.search;
 
     const aboutLink = document.querySelector('#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]');
     if (aboutLink && aboutLink.textContent.trim().toLowerCase() === "about") {
