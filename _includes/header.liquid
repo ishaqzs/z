@@ -40,6 +40,20 @@
         <span class="icon-bar bottom-bar"></span>
       </button>
 
+      <!-- Language selector: kept outside the collapsed menu so it remains visible on mobile. -->
+      <div class="dropdown language-switcher ml-2">
+        <button class="btn btn-sm nav-link dropdown-toggle" type="button" id="languageDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+          <i class="ti ti-language"></i> <span id="current-language-label">English</span>
+        </button>
+        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="languageDropdown">
+          <button class="dropdown-item" type="button" data-language="en">English</button>
+          <button class="dropdown-item" type="button" data-language="ps" lang="ps">پښتو</button>
+          <button class="dropdown-item" type="button" data-language="no" lang="no">Norsk</button>
+          <button class="dropdown-item" type="button" data-language="fa" lang="fa">فارسی</button>
+          <button class="dropdown-item" type="button" data-language="zh" lang="zh">中文</button>
+        </div>
+      </div>
+
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           {% for page in site.pages %}
