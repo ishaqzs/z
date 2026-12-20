@@ -537,36 +537,111 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
 }
 
 
-/* Desktop: keep the founder logo and utility controls visible around the centered navigation. */
+/* Desktop header layout: logo left, primary navigation centered, utilities right. */
 @media (min-width: 576px) {
-  #navbar .container {
-    position: relative;
+  #navbar #navbarNav {
+    position: relative !important;
+    display: flex !important;
+    justify-content: center !important;
+    width: 100%;
+    min-height: 2.75rem;
   }
-  #navbar .navbar-nav > .mobile-nav-home,
-  #navbar .navbar-nav > .mobile-nav-search,
-  #navbar .navbar-nav > .mobile-nav-theme,
-  #navbar .navbar-nav > .mobile-nav-language {
+
+  #navbar #navbarNav > .navbar-nav {
+    position: static !important;
+    display: flex !important;
+    width: 100%;
+    justify-content: center !important;
+    align-items: center;
+    margin: 0 auto !important;
+    gap: 1.6rem;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .nav-item:not(.mobile-nav-home):not(.mobile-nav-search):not(.mobile-nav-theme):not(.mobile-nav-language) {
     display: flex !important;
     align-items: center;
   }
-  #navbar .navbar-nav > .mobile-nav-home {
-    position: absolute;
-    left: 0;
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    display: flex !important;
+    align-items: center;
+    position: absolute !important;
     top: 50%;
     transform: translateY(-50%);
-    z-index: 2;
+    z-index: 5;
+    margin: 0 !important;
   }
-  #navbar .navbar-nav > .mobile-nav-search,
-  #navbar .navbar-nav > .mobile-nav-theme,
-  #navbar .navbar-nav > .mobile-nav-language {
-    position: relative;
-    z-index: 2;
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: 0;
+    right: auto;
   }
-  #navbar .navbar-nav > .mobile-nav-search {
-    margin-left: 1rem;
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: 0;
+    left: auto;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 2.8rem;
+    left: auto;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 5.6rem;
+    left: auto;
+  }
+
+  #navbar .mobile-nav-home .nav-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 0.2rem !important;
+  }
+
+  #navbar .mobile-nav-home .founder-header-logo {
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+    object-fit: contain !important;
+  }
+
+  #navbar .mobile-nav-search button,
+  #navbar .mobile-nav-theme button,
+  #navbar .mobile-nav-language button {
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-home,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: auto;
+    right: 0;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-language,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto;
+    left: 0;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto;
+    left: 2.8rem;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-search,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto;
+    left: 5.6rem;
   }
 }
-
 /* Keep the footer in normal document flow and match the active page theme. */
 footer[role="contentinfo"] {
   position: static;
