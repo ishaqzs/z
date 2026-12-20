@@ -48,7 +48,8 @@
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null and (p.permalink == '/projects/' or p.permalink == '/people/' or p.dropdown) %}
+            {% if p.nav and p.autogen == null %}
+              {% if p.permalink == '/projects/' or p.permalink == '/people/' or p.dropdown %}
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
@@ -94,6 +95,7 @@
                     {% endif %}
                   </a>
                 </li>
+              {% endif %}
               {% endif %}
             {% endif %}
           {% endfor %}
