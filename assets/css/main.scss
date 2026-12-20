@@ -511,3 +511,27 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     margin: 0 !important;
   }
 }
+
+
+/* Desktop: keep only Projects, People and About in a centered navigation group. */
+@media (min-width: 576px) {
+  #navbar #navbarNav {
+    display: flex !important;
+    justify-content: center !important;
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  #navbar #navbarNav > .navbar-nav {
+    display: flex !important;
+    flex: 0 0 auto;
+    justify-content: center !important;
+    align-items: center;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    gap: 1.6rem;
+  }
+  #navbar #navbarNav > .navbar-nav > .nav-item {
+    display: flex;
+    align-items: center;
+  }
+}
