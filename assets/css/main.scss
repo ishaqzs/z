@@ -937,3 +937,28 @@ footer[role="contentinfo"] .container {
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Final desktop spacing: give Language and Theme a little more breathing room. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 5.06rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 5.06rem !important;
+  }
+}
+
+/* Bring the homepage title closer to the header on phones and desktops. */
+.container[role="main"]:has(.post-header) {
+  margin-block-start: 1.25rem !important;
+}
+
+@media (max-width: 575.98px) {
+  .container[role="main"]:has(.post-header) {
+    margin-block-start: 0.85rem !important;
+  }
+}
