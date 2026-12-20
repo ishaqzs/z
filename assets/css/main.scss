@@ -123,18 +123,38 @@ $max-content-width: {{ site.max_width }};
   }
 
   // Theme icons had desktop-specific padding; remove it on mobile.
-  #navbar #light-toggle {
-    width: auto;
-    height: auto;
-    border: 0;
-    background: transparent;
+  #navbar .mobile-nav-theme {
+    display: flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    align-self: center;
+    height: 2rem;
+    line-height: 1;
   }
 
-  #navbar #light-toggle i {
+  #navbar .mobile-nav-theme #light-toggle {
+    display: inline-flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    width: 2rem;
+    min-width: 2rem;
+    height: 2rem;
+    min-height: 2rem;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    line-height: 1;
+    vertical-align: middle;
+  }
+
+  #navbar .mobile-nav-theme #light-toggle i {
     padding: 0 !important;
     margin: 0;
     line-height: 1;
-    display: inline-block;
+    vertical-align: middle;
   }
 
   #navbar .language-switcher {
