@@ -655,3 +655,93 @@ footer[role="contentinfo"] {
 footer[role="contentinfo"] .container {
   text-align: center;
 }
+
+
+/* Direction-aware homepage layout: mirror content and header controls for RTL languages. */
+.post-header .post-title,
+.post-header .desc {
+  text-align: start;
+  unicode-bidi: plaintext;
+}
+
+.post-header .post-title {
+  direction: inherit;
+}
+
+.post-header .desc {
+  direction: inherit;
+}
+
+.post article .profile {
+  float: inline-end !important;
+  direction: inherit;
+  text-align: start;
+}
+
+.post article .profile .more-info {
+  direction: inherit;
+  text-align: start;
+}
+
+.post article .clearfix {
+  direction: inherit;
+  text-align: start;
+}
+
+/* The profile block uses the inline-end side in both writing directions. */
+:dir(rtl) .post article .profile {
+  float: left !important;
+}
+
+:dir(ltr) .post article .profile {
+  float: right !important;
+}
+
+/* Mirror the utility controls as a group on desktop when the active language is RTL. */
+@media (min-width: 576px) {
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: auto !important;
+    right: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 2.8rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 5.6rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav {
+    direction: rtl;
+  }
+}
+
+/* On phones, keep the founder mark at the RTL right edge and mirror the utility order. */
+@media (max-width: 575.98px) {
+  :dir(rtl) #navbar .navbar-nav {
+    direction: rtl !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home {
+    right: 0 !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-search {
+    margin-right: 0.35rem !important;
+    margin-left: 0 !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-theme {
+    margin-inline-start: auto !important;
+    margin-inline-end: 0 !important;
+  }
+}
