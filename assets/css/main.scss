@@ -94,9 +94,11 @@ $max-content-width: {{ site.max_width }};
     display: none !important;
   }
 
+  #navbar .navbar-nav > .mobile-nav-home,
   #navbar .navbar-nav > .mobile-nav-submenus,
   #navbar .navbar-nav > .mobile-nav-search,
-  #navbar .navbar-nav > .mobile-nav-theme {
+  #navbar .navbar-nav > .mobile-nav-theme,
+  #navbar .navbar-nav > .mobile-nav-language {
     display: flex !important;
     flex: 0 0 auto;
     align-items: center;
