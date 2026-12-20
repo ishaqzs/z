@@ -424,3 +424,27 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     fill: currentColor !important;
   }
 }
+
+
+/* Founder mark replaces the mobile Home glyph while retaining its homepage link. */
+@media (max-width: 575.98px) {
+  #navbar .mobile-nav-home .nav-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    min-height: 2.15rem;
+    padding: 0.12rem !important;
+    margin: 0;
+    border-radius: 0.35rem;
+  }
+  #navbar .mobile-nav-home .founder-header-logo {
+    display: block;
+    width: 1.9rem;
+    height: 1.9rem;
+    max-width: none !important;
+    object-fit: contain;
+    flex: 0 0 1.9rem;
+  }
+}
