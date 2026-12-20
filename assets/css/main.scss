@@ -168,11 +168,25 @@ $max-content-width: {{ site.max_width }};
 
   // Keep the language control snug around its icon and selected language.
   #navbar .language-switcher > button {
-    gap: 0.3rem;
-    width: auto;
-    min-width: 0;
-    padding: 0.3rem 0.35rem;
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0.12rem !important;
+    width: max-content !important;
+    min-width: 0 !important;
+    max-width: max-content !important;
+    padding: 0.3rem 0.12rem !important;
+    margin: 0 !important;
     font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  #navbar .language-switcher > button .ti-language,
+  #navbar .language-switcher > button #current-language-label {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
   #navbar .language-switcher .dropdown-menu {
