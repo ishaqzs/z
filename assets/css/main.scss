@@ -472,3 +472,19 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
   object-fit: contain !important;
   flex: 0 0 30px !important;
 }
+
+
+/* Keep the RTL founder mark flush with the phone's right edge, even when dir is set on body. */
+@media (max-width: 575.98px) {
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav {
+    direction: rtl !important;
+  }
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav > .mobile-nav-home {
+    margin-right: -12px !important;
+    margin-left: 0 !important;
+    transform: none !important;
+  }
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav > .mobile-nav-search {
+    transform: translateX(6px);
+  }
+}
