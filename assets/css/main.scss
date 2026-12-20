@@ -488,3 +488,26 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     transform: translateX(6px);
   }
 }
+
+
+/* Mirror the LTR edge anchoring: pin the RTL mobile home logo to the navbar's right edge. */
+@media (max-width: 575.98px) {
+  :dir(rtl) #navbar .navbar-nav {
+    position: relative !important;
+    width: 100% !important;
+  }
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home {
+    position: absolute !important;
+    inset-inline-start: auto !important;
+    inset-inline-end: 0 !important;
+    right: 0 !important;
+    left: auto !important;
+    top: 50% !important;
+    margin: 0 !important;
+    transform: translateY(-50%) !important;
+    z-index: 2;
+  }
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home .nav-link {
+    margin: 0 !important;
+  }
+}
