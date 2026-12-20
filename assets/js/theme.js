@@ -236,12 +236,30 @@ let initTheme = () => {
 
   setThemeSetting(themeSetting);
 
-  // Explicit Google-style Light Mode and Dark Mode controls.
+  // One Google-style theme button: its icon and label show the mode it will switch to.
   document.addEventListener("DOMContentLoaded", function () {
-    const darkToggle = document.getElementById("theme-dark-toggle");
-    const lightToggle = document.getElementById("theme-light-toggle");
-    if (darkToggle) darkToggle.addEventListener("click", () => setThemeSetting("dark"));
-    if (lightToggle) lightToggle.addEventListener("click", () => setThemeSetting("light"));
+    const themeToggle = document.getElementById("theme-toggle");
+    const updateThemeToggle = () => {
+      if (!themeToggle) return;
+      const isDark = determineComputedTheme() === "dark";
+      const nextMode = isDark ? "Light" : "Dark";
+      const iconPath = isDark
+        ? "M12 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm9 4a1 1 0 1 1 0 2h-1a1 1 0 1 1 0-2h1zM4 11a1 1 0 1 1 0 2H3a1 1 0 1 1 0-2h1zm14.36-5.36a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.42l.7-.7a1 1 0 0 1 1.42 0zM7.76 16.24a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.42l.7-.7a1 1 0 0 1 1.42 0zm10.6 1.42a1 1 0 0 1-1.42 0l-.7-.7a1 1 0 1 1 1.42-1.42l.7.7a1 1 0 0 1 0 1.42zM7.76 7.76a1 1 0 0 1-1.42 0l-.7-.7a1 1 0 1 1 1.42-1.42l.7.7a1 1 0 0 1 0 1.42zM12 19a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1z"
+        : "M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36A5.5 5.5 0 0 1 13.36 3.1C12.92 3.04 12.46 3 12 3z";
+      themeToggle.setAttribute("aria-label", nextMode + " Mode");
+      themeToggle.setAttribute("title", nextMode + " Mode");
+      const label = themeToggle.querySelector(".theme-choice-label");
+      if (label) label.textContent = nextMode + " Mode";
+      const path = themeToggle.querySelector("svg path");
+      if (path) path.setAttribute("d", iconPath);
+    };
+    if (themeToggle) {
+      themeToggle.addEventListener("click", () => {
+        setThemeSetting(determineComputedTheme() === "dark" ? "light" : "dark");
+        updateThemeToggle();
+      });
+      updateThemeToggle();
+    }
     const legacyToggle = document.getElementById("light-toggle");
     if (legacyToggle) legacyToggle.addEventListener("click", () => toggleThemeSetting());
   });
