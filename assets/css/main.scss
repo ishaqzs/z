@@ -787,3 +787,56 @@ footer[role="contentinfo"] .container {
   text-align: right !important;
   unicode-bidi: plaintext;
 }
+
+
+/* Desktop-only fixes. Mobile layout is intentionally left unchanged. */
+@media (min-width: 576px) {
+  /* Reserve enough room between the desktop utility controls. */
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    min-width: 5.5rem !important;
+    justify-content: flex-end;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 8.25rem !important;
+    left: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 11.25rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+    justify-content: flex-start;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 8.25rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 11.25rem !important;
+  }
+
+  /* Keep the brand heading on the RTL side regardless of its Latin text. */
+  html[dir="rtl"] .post-header,
+  body[dir="rtl"] .post-header {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[dir="rtl"] .post-header .post-title,
+  body[dir="rtl"] .post-header .post-title,
+  html[dir="rtl"] .post-header .desc,
+  body[dir="rtl"] .post-header .desc {
+    direction: rtl !important;
+    text-align: right !important;
+    unicode-bidi: plaintext;
+    width: 100%;
+  }
+}
