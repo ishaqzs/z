@@ -11,7 +11,7 @@ contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A diversified business group bringing together ventures, ideas and opportunities.
 footer_text: >
-  Zarghuna Group. Building opportunities. Creating lasting value.
+  Zarghuna Group. Ideas Into Reality.
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # primary site language
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
