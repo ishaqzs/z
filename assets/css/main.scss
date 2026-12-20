@@ -448,3 +448,12 @@ html[dir=rtl] #navbar .navbar-nav{direction:rtl}
     flex: 0 0 1.9rem;
   }
 }
+
+
+/* Nudge the RTL logo and search pair slightly toward the right edge on phones. */
+@media (max-width: 575.98px) {
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-home,
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-search {
+    transform: translateX(6px);
+  }
+}
