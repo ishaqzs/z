@@ -24,22 +24,13 @@
         <!-- Social Icons -->
         <div class="navbar-brand social">{% include social.liquid %}</div>
       {% endif %}
-      <!-- Language selector: kept outside the collapsed menu so it remains visible on mobile. -->
-      <div class="dropdown language-switcher ml-2">
-        <button class="btn btn-sm nav-link dropdown-toggle" type="button" id="languageDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
-          <svg class="language-google-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11.9,22l4.55-12h2.1L23.1,22H21l-1.07-3.05H15.08L14,22H11.9ZM4,19L2.6,17.6l5.05-5.05q-0.88-0.88-1.59-2T4.75,8h2.1q0.5,0.97 1,1.7t1.2,1.45q0.82-0.82 1.71-2.31T12.1,6H1V4H8V2h2V4h7V6H14.1q-0.53,1.8-1.58,3.7t-2.07,2.9l2.4,2.45L12.1,17.1L9.05,13.98L4,19Zm11.7-1.8h3.6l-1.8-5.1l-1.8,5.1Z"/></svg><span id="current-language-label">English</span>
-        </button>
-        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="languageDropdown">
-          <button class="dropdown-item" type="button" data-language="en">English</button>
-          <button class="dropdown-item" type="button" data-language="ps" lang="ps">پښتو</button>
-          <button class="dropdown-item" type="button" data-language="no" lang="no">Norsk</button>
-          <button class="dropdown-item" type="button" data-language="fa" lang="fa">فارسی</button>
-          <button class="dropdown-item" type="button" data-language="zh" lang="zh">中文</button>
-        </div>
-      </div>
-
       <div class="navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
+          <li class="nav-item mobile-nav-home">
+            <a class="nav-link" href="{{ '/' | relative_url }}" aria-label="Home" title="Home">
+              <svg class="google-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            </a>
+          </li>
           {% for page in site.pages %}
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
           {% endfor %}
@@ -75,7 +66,7 @@
                     aria-haspopup="true"
                     aria-expanded="false"
                   >
-                    {{- p.title }} <i class="ti ti-chevron-down submenu-chevron" aria-hidden="true"></i>
+                    {{- p.title }} <svg class="google-nav-icon submenu-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
                     {% if page.title == p.title or has_active_child %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
@@ -110,20 +101,33 @@
             <!-- Search -->
             <li class="nav-item mobile-nav-search">
               <button id="search-toggle" title="Search" onclick="openSearchModal()">
-                <span class="nav-link"><span id="search-label">Search</span> <i class="ti ti-search"></i></span>
+                <span class="nav-link"><span id="search-label" class="search-label">Search</span><svg class="google-nav-icon search-google-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 1 0 14 15.5l.27.28v.79L20 22l2-2-6.5-6zm-5 0A4.5 4.5 0 1 1 10.5 5a4.5 4.5 0 0 1 0 9z"/></svg></span>
               </button>
             </li>
           {% endif %}
           {% if site.enable_darkmode %}
-            <!-- Toogle theme mode -->
             <li class="toggle-container mobile-nav-theme">
-              <button id="light-toggle" title="Change theme">
-                <i class="ti ti-sun-moon" id="light-toggle-system"></i>
-                <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
-                <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+              <button id="theme-dark-toggle" type="button" aria-label="Dark Mode" title="Dark Mode">
+                <svg class="google-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36A5.5 5.5 0 0 1 13.36 3.1C12.92 3.04 12.46 3 12 3z"/></svg><span class="theme-choice-label">Dark Mode</span>
+              </button>
+              <button id="theme-light-toggle" type="button" aria-label="Light Mode" title="Light Mode">
+                <svg class="google-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm9 4a1 1 0 1 1 0 2h-1a1 1 0 1 1 0-2h1zM4 11a1 1 0 1 1 0 2H3a1 1 0 1 1 0-2h1zm14.36-5.36a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.42l.7-.7a1 1 0 0 1 1.42 0zM7.76 16.24a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.42l.7-.7a1 1 0 0 1 1.42 0zm10.6 1.42a1 1 0 0 1-1.42 0l-.7-.7a1 1 0 1 1 1.42-1.42l.7.7a1 1 0 0 1 0 1.42zM7.76 7.76a1 1 0 0 1-1.42 0l-.7-.7a1 1 0 1 1 1.42-1.42l.7.7a1 1 0 0 1 0 1.42zM12 19a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1z"/></svg><span class="theme-choice-label">Light Mode</span>
               </button>
             </li>
           {% endif %}
+      <!-- Language selector -->
+      <div class="dropdown language-switcher ml-2">
+        <button class="btn btn-sm nav-link dropdown-toggle" type="button" id="languageDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+          <svg class="language-google-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11.9,22l4.55-12h2.1L23.1,22H21l-1.07-3.05H15.08L14,22H11.9ZM4,19L2.6,17.6l5.05-5.05q-0.88-0.88-1.59-2T4.75,8h2.1q0.5,0.97 1,1.7t1.2,1.45q0.82-0.82 1.71-2.31T12.1,6H1V4H8V2h2V4h7V6H14.1q-0.53,1.8-1.58,3.7t-2.07,2.9l2.4,2.45L12.1,17.1L9.05,13.98L4,19Zm11.7-1.8h3.6l-1.8-5.1l-1.8,5.1Z"/></svg><span id="current-language-label">English</span>
+        </button>
+        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="languageDropdown">
+          <button class="dropdown-item" type="button" data-language="en">English</button>
+          <button class="dropdown-item" type="button" data-language="ps" lang="ps">پښتو</button>
+          <button class="dropdown-item" type="button" data-language="no" lang="no">Norsk</button>
+          <button class="dropdown-item" type="button" data-language="fa" lang="fa">فارسی</button>
+          <button class="dropdown-item" type="button" data-language="zh" lang="zh">中文</button>
+        </div>
+      </div>
         </ul>
       </div>
     </div>
