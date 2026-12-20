@@ -962,3 +962,91 @@ footer[role="contentinfo"] .container {
     margin-block-start: 0.85rem !important;
   }
 }
+
+
+/* Desktop utility hit areas: keep Search, Theme and Language separate and clickable. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    z-index: 20 !important;
+    pointer-events: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: 0 !important;
+    left: auto !important;
+    width: max-content !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 5.8rem !important;
+    left: auto !important;
+    width: 2.4rem !important;
+    height: 2.4rem;
+    justify-content: center;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme #theme-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem !important;
+    height: 2.4rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer;
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 21;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 8.6rem !important;
+    left: auto !important;
+    width: 2.4rem !important;
+    height: 2.4rem;
+    justify-content: center;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search #search-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem !important;
+    height: 2.4rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 5.8rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 8.6rem !important;
+  }
+}
+
+/* Use a clean, complete chevron shape for the About dropdown indicator. */
+#navbar .submenu-chevron {
+  width: 1rem !important;
+  height: 1rem !important;
+  min-width: 1rem !important;
+  max-width: 1rem !important;
+  flex: 0 0 1rem !important;
+  display: inline-block !important;
+  overflow: visible !important;
+  vertical-align: middle;
+}
+#navbar .submenu-chevron path {
+  d: path("M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z");
+}
