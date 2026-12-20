@@ -200,6 +200,15 @@ $max-content-width: {{ site.max_width }};
     z-index: 1060;
   }
 
+  // Match the centered, viewport-aware language popover used in repository i.
+  // In RTL the selector sits at the left edge, so open the menu inward to the right.
+  html[dir="rtl"] #navbar .language-switcher .dropdown-menu {
+    left: 0 !important;
+    right: auto !important;
+    max-width: calc(100vw - 2rem);
+    overflow-x: auto;
+  }
+
   #navbar .language-switcher .dropdown-item {
     color: var(--global-text-color);
     text-align: start;
