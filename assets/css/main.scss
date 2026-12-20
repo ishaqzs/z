@@ -887,3 +887,53 @@ footer[role="contentinfo"] .container {
     margin-block-start: 0 !important;
   }
 }
+
+
+/* Keep the About submenu visible on desktop, in its intended middle position. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-submenus {
+    display: flex !important;
+    position: relative !important;
+    align-items: center;
+  }
+}
+
+/* Prevent the homepage profile photo and caption from overflowing on RTL phones. */
+@media (max-width: 575.98px) {
+  :dir(rtl) .post article .profile {
+    float: none !important;
+    clear: both !important;
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    margin: 0 auto 1.25rem !important;
+    padding-inline: 0 !important;
+    text-align: start !important;
+  }
+
+  :dir(rtl) .post article .profile figure,
+  :dir(rtl) .post article .profile img {
+    display: block;
+    width: auto;
+    max-width: 100% !important;
+    height: auto;
+    margin-inline: auto !important;
+    box-sizing: border-box;
+  }
+
+  :dir(rtl) .post article .profile .more-info {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    text-align: start !important;
+  }
+
+  :dir(rtl) .post article .clearfix {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
