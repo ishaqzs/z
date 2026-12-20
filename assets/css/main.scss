@@ -869,3 +869,21 @@ footer[role="contentinfo"] .container {
     left: 7.1rem !important;
   }
 }
+
+
+/* Homepage title spacing: lift the title toward the header on desktop only.
+   Logical block spacing keeps the adjustment consistent in LTR and RTL. */
+@media (min-width: 576px) {
+  .container[role="main"]:has(.post-header) {
+    margin-block-start: 1.5rem !important;
+  }
+
+  .post-header {
+    margin-block-start: 0 !important;
+    padding-block-start: 0 !important;
+  }
+
+  .post-header .post-title {
+    margin-block-start: 0 !important;
+  }
+}
