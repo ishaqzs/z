@@ -73,9 +73,6 @@
       aboutLink.childNodes[0].textContent = content.about + " ";
     }
 
-    const title = document.querySelector(".post-header .post-title");
-    if (title) title.textContent = content.company;
-
     document.querySelectorAll("[data-localized-company]").forEach((brand) => {
       brand.textContent = content.company;
     });
