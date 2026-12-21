@@ -1052,41 +1052,4 @@ footer[role="contentinfo"] .container {
 }
 
 
-/* Minimal Instagram footer link: outlined, theme-aware, with the familiar gradient mark. */
-.footer-instagram-wrap {
-  display: flex;
-  justify-content: center;
-  margin: 0 auto 1rem;
-}
-.footer-instagram-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.65rem;
-  min-height: 2.9rem;
-  padding: 0.55rem 1.1rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 0.45rem;
-  color: var(--global-text-color) !important;
-  background: transparent;
-  text-decoration: none !important;
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 1;
-  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
-}
-.footer-instagram-link:hover,
-.footer-instagram-link:focus-visible {
-  border-color: var(--global-theme-color);
-  background: var(--global-card-bg-color);
-  color: var(--global-text-color) !important;
-  transform: translateY(-1px);
-}
-.footer-instagram-link svg {
-  display: block;
-  flex: 0 0 auto;
-}
-.footer-instagram-link .instagram-mark {
-  width: 1.35rem;
-  height: 1.35rem;
-}
+
