@@ -82,9 +82,6 @@
       brand.textContent = content.company;
     });
 
-    const subtitle = document.querySelector(".post-header .desc");
-    if (subtitle) subtitle.textContent = content.subtitle;
-
     const motto = document.getElementById("zarghuna-group-motto");
     if (motto) motto.textContent = content.motto;
 
