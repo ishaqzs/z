@@ -6,6 +6,7 @@
       company: "Zarghuna Group",
       about: "About",
       subtitle: "Ideas Into Reality",
+      motto: "Ideas Into Reality",
       search: "Search",
       caption: "Logo",
       bio: "Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value."
@@ -16,6 +17,7 @@
       company: "زرغونه ګروپ",
       about: "زموږ په اړه",
       subtitle: "نظرونه په رښتیا بدلول",
+      motto: "نظرونه په رښتیا بدلول",
       search: "لټون",
       caption: "نښان",
       bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو."
@@ -26,6 +28,7 @@
       company: "Zarghuna Group",
       about: "Om oss",
       subtitle: "Ideer blir til virkelighet",
+      motto: "Ideer blir til virkelighet",
       search: "Søk",
       caption: "Logo",
       bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi."
@@ -36,6 +39,7 @@
       company: "گروه زرغونه",
       about: "درباره ما",
       subtitle: "تبدیل ایده‌ها به واقعیت",
+      motto: "تبدیل ایده‌ها به واقعیت",
       search: "جستجو",
       caption: "نشان",
       bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است."
@@ -46,6 +50,7 @@
       company: "扎尔古纳集团",
       about: "关于我们",
       subtitle: "让创意成为现实",
+      motto: "让创意成为现实",
       search: "搜索",
       caption: "标志",
       bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。"
@@ -79,6 +84,9 @@
 
     const subtitle = document.querySelector(".post-header .desc");
     if (subtitle) subtitle.textContent = content.subtitle;
+
+    const motto = document.getElementById("zarghuna-group-motto");
+    if (motto) motto.textContent = content.motto;
 
     document.querySelectorAll("[data-localized-caption]").forEach((caption) => {
       caption.textContent = content.caption;
