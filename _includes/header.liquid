@@ -59,7 +59,7 @@
                   </div>
                 </li>
               {% endif %}
-              {% if p.permalink == '/projects/' or p.permalink == '/people' %}
+              {% if p.permalink == '/projects' or p.permalink == '/people' %}
                 {% assign parent_link = p.permalink | remove: 'index.html' %}
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   <a class="nav-link" href="{{ p.url | relative_url }}">
