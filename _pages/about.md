@@ -17,4 +17,3 @@ social: false # hide social icons and contact note
 ---
 
 <p id="zarghuna-group-bio">Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.</p>
-<p><code class="language-plaintext highlighter-rouge" id="zarghuna-group-motto">Ideas Into Reality</code></p>
