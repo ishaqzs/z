@@ -65,6 +65,16 @@
     document.documentElement.dir = content.direction;
     document.documentElement.setAttribute("data-site-language", lang);
 
+    const desktopWordmark = document.getElementById("zarghuna-desktop-wordmark");
+    if (desktopWordmark) {
+      const regional = lang === "ps" || lang === "fa";
+      desktopWordmark.src = regional
+        ? desktopWordmark.dataset.regionalSrc
+        : desktopWordmark.dataset.defaultSrc;
+      desktopWordmark.alt = regional ? "Zarghuna زرغونه" : "Zarghuna Group";
+      desktopWordmark.height = regional ? 59 : 43;
+    }
+
     const label = document.getElementById("current-language-label");
     if (label) label.textContent = content.label;
 
