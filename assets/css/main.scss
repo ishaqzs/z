@@ -1053,3 +1053,44 @@ footer[role="contentinfo"] .container {
 
 
 
+
+
+/* Zarghuna Group identity: full wordmark on desktop, compact mark on mobile. */
+.zarghuna-desktop-brand {
+  display: none !important;
+}
+
+@media (min-width: 576px) {
+  #navbar > .container {
+    position: relative;
+  }
+
+  #navbar .zarghuna-desktop-brand {
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 22;
+  }
+
+  #navbar .zarghuna-desktop-brand img {
+    display: block;
+    width: 174px;
+    height: auto;
+    max-height: 44px;
+    object-fit: contain;
+  }
+
+  :dir(rtl) #navbar .zarghuna-desktop-brand {
+    left: auto;
+    right: 0;
+  }
+}
+
+#navbar .mobile-nav-home .founder-header-logo {
+  content: url("{{ '/assets/img/zarghuna-icon-green.svg' | relative_url }}");
+}
