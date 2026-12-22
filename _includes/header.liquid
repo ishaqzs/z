@@ -3,7 +3,7 @@
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       <a class="navbar-brand zarghuna-desktop-brand" href="{{ '/' | relative_url }}" aria-label="Zarghuna Group home">
-        <img src="{{ '/assets/img/zarghuna-logo.svg' | relative_url }}" alt="Zarghuna Group" width="174" height="43">
+        <img src="{{ '/logo.svg' | relative_url }}" alt="Zarghuna Group" width="174" height="43">
       </a>
       {% if site.enable_navbar_social %}
         <!-- Social Icons -->
@@ -13,7 +13,7 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           <li class="nav-item mobile-nav-home">
             <a class="nav-link" href="{{ '/' | relative_url }}" aria-label="Home" title="Home">
-              <img class="founder-header-logo" src="{{ '/assets/img/zarghuna-icon-green.svg' | relative_url }}" alt="Zarghuna Group home" width="30" height="30">
+              <img class="founder-header-logo" src="{{ '/logo-green.svg' | relative_url }}" alt="Zarghuna Group home" width="30" height="30">
             </a>
           </li>
           {% for page in site.pages %}
