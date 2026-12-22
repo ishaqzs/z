@@ -1121,4 +1121,9 @@ footer[role="contentinfo"] .container {
   html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-home {
     margin-inline-start: 0.2rem !important;
   }
+
+  /* Give the RTL search icon a little more separation from the founder logo. */
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-search {
+    margin-inline-end: 0.55rem !important;
+  }
 }
