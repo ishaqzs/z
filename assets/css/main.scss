@@ -1119,6 +1119,6 @@ footer[role="contentinfo"] .container {
 /* Match the RTL mobile founder-logo edge spacing to the English header. */
 @media (max-width: 575.98px) {
   html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-home {
-    margin-inline-start: 0.65rem !important;
+    margin-inline-start: 0.2rem !important;
   }
 }
