@@ -1127,3 +1127,17 @@ footer[role="contentinfo"] .container {
     margin-inline-end: 0.55rem !important;
   }
 }
+
+
+/* Desktop: show the full Zarghuna wordmark only; hide the compact mobile mark. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  #navbar > .container > .zarghuna-desktop-brand {
+    display: inline-flex !important;
+    visibility: visible !important;
+  }
+}
