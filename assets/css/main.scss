@@ -1141,3 +1141,19 @@ footer[role="contentinfo"] .container {
     visibility: visible !important;
   }
 }
+
+
+/* Use the bilingual regional lockup on desktop for Pashto and Persian only. */
+.zarghuna-wordmark-regional { display: none !important; }
+@media (min-width: 576px) {
+  html[data-site-language="ps"] #navbar .zarghuna-wordmark-en,
+  html[data-site-language="fa"] #navbar .zarghuna-wordmark-en { display: none !important; }
+  html[data-site-language="ps"] #navbar .zarghuna-wordmark-regional,
+  html[data-site-language="fa"] #navbar .zarghuna-wordmark-regional {
+    display: block !important;
+    width: 174px;
+    height: auto;
+    max-height: 59px;
+    object-fit: contain;
+  }
+}
