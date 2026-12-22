@@ -1091,6 +1091,26 @@ footer[role="contentinfo"] .container {
   }
 }
 
-#navbar .mobile-nav-home .founder-header-logo {
-  content: url("{{ '/logo-green.svg' | relative_url }}");
+
+
+
+/* Ensure only one Zarghuna logo is visible at each breakpoint. */
+@media (min-width: 576px) {
+  #navbar .mobile-nav-home {
+    display: none !important;
+  }
+
+  #navbar .zarghuna-desktop-brand {
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #navbar .zarghuna-desktop-brand {
+    display: none !important;
+  }
+
+  #navbar .mobile-nav-home {
+    display: flex !important;
+  }
 }
