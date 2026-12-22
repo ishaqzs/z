@@ -34,14 +34,14 @@
 <link
   defer
   rel="stylesheet"
-  href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url | bust_file_cache }}"
+  href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url }}"
   media=""
   id="highlight_theme_light"
 >
 
 {% if page.toc and page.toc.sidebar %}
   <!-- Sidebar Table of Contents -->
-  <link defer href="{{ '/assets/css/bootstrap-toc.min.css' | relative_url | bust_file_cache }}" rel="stylesheet">
+  <link defer href="{{ '/assets/css/bootstrap-toc.min.css' | relative_url }}" rel="stylesheet">
 {% endif %}
 
 <!-- Styles -->
@@ -58,8 +58,8 @@
 {% endif %}
 
 <!-- Zarghuna Group brand icons: white tile on light UI, green tile on dark UI. -->
-<link rel="icon" type="image/svg+xml" href="{{ '/logo-white.svg' | relative_url | bust_file_cache }}" media="(prefers-color-scheme: light)">
-<link rel="icon" type="image/svg+xml" href="{{ '/logo-green.svg' | relative_url | bust_file_cache }}" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="{{ '/logo-white.svg' | relative_url }}" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/svg+xml" href="{{ '/logo-green.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
 <link rel="shortcut icon" type="image/svg+xml" href="{{ '/logo-green.svg' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/logo-green.svg' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
@@ -71,7 +71,7 @@
   <link
     defer
     rel="stylesheet"
-    href="{{ '/assets/css/jekyll-pygments-themes-native.css' | relative_url | bust_file_cache }}"
+    href="{{ '/assets/css/jekyll-pygments-themes-native.css' | relative_url }}"
     media="none"
     id="highlight_theme_dark"
   >
@@ -123,7 +123,7 @@
   <link
     defer
     rel="stylesheet"
-    href="{{ '/assets/css/project-intro.css' | relative_url | bust_file_cache }}"
+    href="{{ '/assets/css/project-intro.css' | relative_url }}"
   >
 {% endif %}
 
