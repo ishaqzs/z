@@ -69,11 +69,10 @@
   <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/زرغونه_موب.svg' | relative_url }}">
 {% else %}
-  <!-- English section: retain the existing brand icon behavior. -->
-  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}" media="(prefers-color-scheme: light)">
-  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
-  <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
-  <link rel="apple-touch-icon" href="{{ '/زرغونه_موب.svg' | relative_url }}">
+  <!-- English section: use the English Zarghuna Group icon for browser tabs and touch icons. -->
+  <link rel="icon" type="image/svg+xml" href="{{ '/zarghuna-green.svg' | relative_url }}">
+  <link rel="shortcut icon" type="image/svg+xml" href="{{ '/zarghuna-green.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/zarghuna-green.svg' | relative_url }}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
