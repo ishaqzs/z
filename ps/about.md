@@ -1,5 +1,5 @@
 ---
-layout: about
+layout: pashto-about
 title: زموږ په اړه
 permalink: /ps/about
 description: د زرغونه ګروپ په اړه
