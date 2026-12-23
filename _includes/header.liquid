@@ -20,14 +20,14 @@
       <div class="navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           <li class="nav-item mobile-nav-home">
-            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% else %}Home{% endif %}">
+            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% else %}Home{% endif %}">
               <img
                 class="founder-header-logo"
                 src="{% if page.lang == 'ps' or page.lang == 'fa' %}{{ '/زرغونه_موب.svg' | relative_url }}{% else %}{{ '/zarghuna-green.svg' | relative_url }}{% endif %}"
                 data-default-src="{{ '/zarghuna-green.svg' | relative_url }}"
                 data-regional-src="{{ '/زرغونه_موب.svg' | relative_url }}"
                 id="zarghuna-mobile-icon"
-                alt="{% if page.lang == 'ps' %}زرغونه ګروپ{% else %}Zarghuna Group home{% endif %}"
+                alt="{% if page.lang == 'ps' %}زرغونه ګروپ{% elsif page.lang == 'fa' %}گروه زرغونه{% else %}Zarghuna Group home{% endif %}"
                 width="30"
                 height="30"
               >
