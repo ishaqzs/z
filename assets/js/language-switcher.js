@@ -75,6 +75,15 @@
       desktopWordmark.height = regional ? 59 : 43;
     }
 
+    const mobileIcon = document.getElementById("zarghuna-mobile-icon");
+    if (mobileIcon) {
+      const regional = lang === "ps" || lang === "fa";
+      mobileIcon.src = regional
+        ? mobileIcon.dataset.regionalSrc
+        : mobileIcon.dataset.defaultSrc;
+      mobileIcon.alt = regional ? "زرغونه" : "Zarghuna Group";
+    }
+
     const label = document.getElementById("current-language-label");
     if (label) label.textContent = content.label;
 
