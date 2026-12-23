@@ -120,20 +120,22 @@
 
   function initializeLanguageSwitcher() {
     const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
+    const isPersianPath = /^\/fa(?:\/|$)/.test(window.location.pathname);
+    const isRegionalPath = isPashtoPath || isPersianPath;
     let selected = "en";
 
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = isPashtoPath ? "ps" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
 
-      // Keep the dedicated Pashto site as the only Pashto homepage.
-      if (!isPashtoPath && selected === "ps") {
+      // Keep each dedicated RTL translation under its own language prefix.
+      if (!isRegionalPath && (selected === "ps" || selected === "fa")) {
         try {
-          localStorage.setItem("zarghuna-language", "ps");
+          localStorage.setItem("zarghuna-language", selected);
         } catch (error) {
-          // Redirect to the dedicated Pashto site even when storage is unavailable.
+          // Redirect to the selected language section even when storage is unavailable.
         }
-        window.location.replace("/ps");
+        window.location.replace(selected === "ps" ? "/ps" : "/fa");
         return;
       }
     } catch (error) {
@@ -158,7 +160,11 @@
           window.location.assign("/ps");
           return;
         }
-        if (nextLanguage === "en" && isPashtoPath) {
+        if (nextLanguage === "fa" && !isPersianPath) {
+          window.location.assign("/fa");
+          return;
+        }
+        if (nextLanguage === "en" && isRegionalPath) {
           window.location.assign("/");
           return;
         }
