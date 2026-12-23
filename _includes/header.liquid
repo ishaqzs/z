@@ -67,55 +67,38 @@
             </div>
           </li>
         {% else %}
-          {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
-          {% endfor %}
-
-          <!-- Other pages -->
-          {% assign sorted_pages = site.pages | sort: 'nav_order' %}
-          {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null %}
-              {% if p.permalink == '/people' %}
-                <li class="nav-item dropdown mobile-nav-submenus">
-                  <a
-                    class="nav-link dropdown-toggle"
-                    href="#"
-                    id="navbarDropdown-about"
-                    role="button"
-                    data-toggle="dropdown"
-                    aria-haspopup="true"
-                    aria-expanded="false"
-                  >
-                    About
-                    <svg
-                      class="google-nav-icon submenu-chevron"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/>
-                    </svg>
-                  </a>
-                  <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-about">
-                    <a class="dropdown-item" href="{{ '/people' | relative_url }}">About the Founder</a>
-                    <a class="dropdown-item" href="{{ '/' | relative_url }}">About the Company</a>
-                  </div>
-                </li>
-              {% endif %}
-              {% if p.permalink == '/projects' or p.permalink == '/people' %}
-                {% assign parent_link = p.permalink | remove: 'index.html' %}
-                <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
-                  <a class="nav-link" href="{{ p.url | relative_url }}">
-                    {{- p.title | capitalize -}}
-                    {% if page.url contains p.url %}
-                      <span class="sr-only">(current)</span>
-                    {% endif %}
-                  </a>
-                </li>
-              {% endif %}
-            {% endif %}
-          {% endfor %}
+          <li class="nav-item {% if page.url contains '/projects' %}active{% endif %}">
+            <a class="nav-link" href="{{ '/projects' | relative_url }}">Projects</a>
+          </li>
+          <li class="nav-item {% if page.url contains '/zarghuna_foundation' %}active{% endif %}">
+            <a class="nav-link" href="{{ '/zarghuna_foundation' | relative_url }}">Zarghuna Foundation</a>
+          </li>
+          <li class="nav-item dropdown mobile-nav-submenus">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown-about"
+              role="button"
+              data-toggle="dropdown"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              About
+              <svg
+                class="google-nav-icon submenu-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/>
+              </svg>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-about">
+              <a class="dropdown-item" href="{{ '/zarghuna_nurzai' | relative_url }}">Zarghuna Norzai</a>
+              <a class="dropdown-item" href="{{ '/pason_khan' | relative_url }}">Pason Khan</a>
+            </div>
+          </li>
         {% endif %}
           {% if site.search_enabled %}
             <!-- Search -->
