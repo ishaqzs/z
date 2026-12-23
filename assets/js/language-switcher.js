@@ -128,7 +128,11 @@
 
       // Keep the dedicated Pashto site as the only Pashto homepage.
       if (!isPashtoPath && selected === "ps") {
-        localStorage.setItem("zarghuna-language", "ps");
+        try {
+          localStorage.setItem("zarghuna-language", "ps");
+        } catch (error) {
+          // Redirect to the dedicated Pashto site even when storage is unavailable.
+        }
         window.location.replace("/ps");
         return;
       }
