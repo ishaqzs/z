@@ -1,7 +1,7 @@
 ---
 layout: page
 title: پروژې
-permalink: /ps/projects
+permalink: /ps/پروژې
 description: زموږ د نوښتونو او پروژو مخ پر ودې ټولګه.
 lang: ps
 nav: true
