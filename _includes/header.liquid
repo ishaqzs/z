@@ -2,7 +2,7 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      <a class="navbar-brand zarghuna-desktop-brand" href="{% if page.lang == 'ps' %}{{ '/ps/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="Zarghuna Group home">
+      <a class="navbar-brand zarghuna-desktop-brand" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="Zarghuna Group home">
         <img
           id="zarghuna-desktop-wordmark"
           src="{{ '/zarghuna.svg' | relative_url }}"
@@ -20,7 +20,7 @@
       <div class="navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           <li class="nav-item mobile-nav-home">
-            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="Home" title="Home">
+            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="Home" title="Home">
               <img
                 class="founder-header-logo"
                 src="{{ '/zarghuna-green.svg' | relative_url }}"
@@ -34,9 +34,9 @@
             </a>
           </li>
           {% if page.lang == 'ps' %}
-          <li class="nav-item"><a class="nav-link" href="{{ '/ps/' | relative_url }}">کور</a></li>
-          <li class="nav-item"><a class="nav-link" href="{{ '/ps/about/' | relative_url }}">زموږ په اړه</a></li>
-          <li class="nav-item"><a class="nav-link" href="{{ '/ps/projects/' | relative_url }}">پروژې</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ '/ps' | relative_url }}">کور</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ '/ps/about' | relative_url }}">زموږ په اړه</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ '/ps/projects' | relative_url }}">پروژې</a></li>
         {% else %}
           {% for page in site.pages %}
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
