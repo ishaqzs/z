@@ -1,0 +1,39 @@
+name: One-time Prettier repair
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".prettier-repair-trigger"
+
+permissions:
+  contents: write
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Format reported files
+        run: |
+          npm install --no-save prettier@3.1.1 @shopify/prettier-plugin-liquid@1.4.0
+          npx prettier _includes/header.liquid _layouts/about.liquid _pages/dropdown.md assets/js/language-switcher.js --write
+      - name: Commit formatting fixes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _includes/header.liquid _layouts/about.liquid _pages/dropdown.md assets/js/language-switcher.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Format files with Prettier"
+            git push
+          else
+            echo "All four files are already formatted."
+          fi
