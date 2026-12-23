@@ -39,6 +39,15 @@
     {% else %}
       {{ title }}
     {% endif %}
+  {% elsif page.lang == 'no' %}
+    {% assign title = 'Zarghuna Group' %}
+    {% if page.url == '/no' %}
+      Zarghuna Group | Ideer blir til virkelighet
+    {% elsif page.title != 'blank' and page.title != null and page.title != '' %}
+      {{ page.title }} | {{ title }}
+    {% else %}
+      {{ title }}
+    {% endif %}
   {% else %}
     {% if site.title == 'blank' %}
       {% capture title %}{{ author_name }}{% endcapture %}
@@ -60,7 +69,7 @@
     {% endif %}
   {% endif %}
 </title>
-<meta name="author" content="{% if page.lang == 'ps' %}زرغونه ګروپ{% elsif page.lang == 'fa' %}گروه زرغونه{% else %}{{ author_name }}{% endif %}">
+<meta name="author" content="{% if page.lang == 'ps' %}زرغونه ګروپ{% elsif page.lang == 'fa' %}گروه زرغونه{% elsif page.lang == 'no' %}Zarghuna Group{% else %}{{ author_name }}{% endif %}">
 <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
