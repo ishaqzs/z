@@ -1141,3 +1141,13 @@ footer[role="contentinfo"] .container {
     visibility: visible !important;
   }
 }
+
+
+/* Apply Vazirmatn only to Pashto pages; leave English typography untouched. */
+html[lang="ps"] body,
+html[lang="ps"] body button,
+html[lang="ps"] body input,
+html[lang="ps"] body select,
+html[lang="ps"] body textarea {
+  font-family: "Vazirmatn", sans-serif;
+}

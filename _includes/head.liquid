@@ -30,6 +30,12 @@
   href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
 >
 
+{% if page.lang == 'ps' %}
+  <!-- Load Vazirmatn only on Pashto pages. -->
+  <link rel="preload" href="{{ '/assets/fonts/Vazirmatn-variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/vazirmatn.css' | relative_url }}">
+{% endif %}
+
 <!-- Code Syntax Highlighting -->
 <link
   defer
