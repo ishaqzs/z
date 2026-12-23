@@ -1,5 +1,5 @@
 ---
-layout: profiles
+layout: pashto-profiles
 permalink: /ps/people
 title: خلک
 description: د زرغونه ګروپ غړي او همکاران
