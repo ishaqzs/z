@@ -10,7 +10,7 @@
           data-regional-src="{{ '/زرغونه.svg' | relative_url }}"
           alt="{% if page.lang == 'ps' %}زرغونه ګروپ{% else %}Zarghuna Group{% endif %}"
           width="{% if page.lang == 'ps' %}174{% else %}174{% endif %}"
-          height="43"
+          height="{% if page.lang == 'ps' %}59{% else %}43{% endif %}"
         >
       </a>
       {% if site.enable_navbar_social %}
