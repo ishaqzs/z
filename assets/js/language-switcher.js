@@ -126,16 +126,16 @@
 
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : isNorwegianPath ? "no" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
 
       // Keep each dedicated RTL translation under its own language prefix.
-      if (!isRegionalPath && (selected === "ps" || selected === "fa")) {
+      if (!isRegionalPath && (selected === "ps" || selected === "fa" || selected === "no")) {
         try {
           localStorage.setItem("zarghuna-language", selected);
         } catch (error) {
           // Redirect to the selected language section even when storage is unavailable.
         }
-        window.location.replace(selected === "ps" ? "/ps" : "/fa");
+        window.location.replace(selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : "/no");
         return;
       }
     } catch (error) {
@@ -162,6 +162,10 @@
         }
         if (nextLanguage === "fa" && !isPersianPath) {
           window.location.assign("/fa");
+          return;
+        }
+        if (nextLanguage === "no" && !isNorwegianPath) {
+          window.location.assign("/no");
           return;
         }
         if (nextLanguage === "en" && isRegionalPath) {
