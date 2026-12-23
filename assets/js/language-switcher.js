@@ -119,10 +119,19 @@
   }
 
   function initializeLanguageSwitcher() {
+    const isPashtoPath = /^\\/ps(?:\\/|$)/.test(window.location.pathname);
     let selected = "en";
+
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = /^\/ps(?:\/|$)/.test(window.location.pathname) ? "ps" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = isPashtoPath ? "ps" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+
+      // Keep the dedicated Pashto site as the only Pashto homepage.
+      if (!isPashtoPath && selected === "ps") {
+        localStorage.setItem("zarghuna-language", "ps");
+        window.location.replace("/ps");
+        return;
+      }
     } catch (error) {
       // Fall back to English when browser storage is unavailable.
     }
@@ -132,11 +141,20 @@
     document.querySelectorAll("[data-language]").forEach((item) => {
       item.addEventListener("click", () => {
         const nextLanguage = item.getAttribute("data-language");
-        if (nextLanguage === "ps" && !/^\/ps(?:\/|$)/.test(window.location.pathname)) {
+
+        // Save the choice before navigating so the destination page
+        // does not redirect back to the previously selected language.
+        try {
+          localStorage.setItem("zarghuna-language", nextLanguage);
+        } catch (error) {
+          // Navigation still works when browser storage is unavailable.
+        }
+
+        if (nextLanguage === "ps" && !isPashtoPath) {
           window.location.assign("/ps");
           return;
         }
-        if (nextLanguage === "en" && /^\/ps(?:\/|$)/.test(window.location.pathname)) {
+        if (nextLanguage === "en" && isPashtoPath) {
           window.location.assign("/");
           return;
         }
