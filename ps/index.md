@@ -1,5 +1,5 @@
 ---
-layout: about
+layout: pashto-about
 title: کور
 permalink: /ps
 lang: ps
