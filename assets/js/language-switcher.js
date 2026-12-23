@@ -119,7 +119,7 @@
   }
 
   function initializeLanguageSwitcher() {
-    const isPashtoPath = /^\\/ps(?:\\/|$)/.test(window.location.pathname);
+    const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
     let selected = "en";
 
     try {
