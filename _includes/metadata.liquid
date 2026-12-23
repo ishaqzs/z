@@ -36,13 +36,15 @@
     {% else %}
       {% capture title %}{{ site.title }}{% endcapture %}
     {% endif %}
-    {% if page.url == '/blog/index.html' %}
-      {{ page.title }} | {{ title }}
+    {% if page.url == '/' %}
+      {{ title }} | Ideas Into Reality
+    {% elsif page.url == '/blog/index.html' %}
+      {{ title }} | {{ page.title }}
     {% elsif page.title != 'blank' and page.url != '/' %}
       {% if page.title == null or page.title == '' %}
-        {{ page.date | date: '%Y' }} | {{ title }}
+        {{ title }} | {{ page.date | date: '%Y' }}
       {% else %}
-        {{ page.title }} | {{ title }}
+        {{ title }} | {{ page.title }}
       {% endif %}
     {% else %}
       {{ title }}
