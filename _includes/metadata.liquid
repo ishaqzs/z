@@ -21,21 +21,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>
-  {% if site.title == 'blank' %}
-    {% capture title %}{{ author_name }}{% endcapture %}
-  {% else %}
-    {% capture title %}{{ site.title }}{% endcapture %}
-  {% endif %}
-  {% if page.url == '/blog/index.html' %}
-    {{ page.title }} | {{ title }}
-  {% elsif page.title != 'blank' and page.url != '/' %}
-    {% if page.title == null or page.title == '' %}
-      {{ page.date | date: '%Y' }} | {{ title }}
+  {% if page.lang == 'ps' %}
+    {% assign title = 'زرغونه ګروپ' %}
+    {% if page.url == '/ps' %}
+      زرغونه ګروپ | نظرونه په رښتیا بدلول
+    {% elsif page.title != 'blank' and page.title != null and page.title != '' %}
+      {{ page.title }}| {{ title }}
     {% else %}
-      {{ page.title }} | {{ title }}
+      {{ title }}
     {% endif %}
   {% else %}
-    {{ title }}
+    {% if site.title == 'blank' %}
+      {% capture title %}{{ author_name }}{% endcapture %}
+    {% else %}
+      {% capture title %}{{ site.title }}{% endcapture %}
+    {% endif %}
+    {% if page.url == '/blog/index.html' %}
+      {{ page.title }} | {{ title }}
+    {% elsif page.title != 'blank' and page.url != '/' %}
+      {% if page.title == null or page.title == '' %}
+        {{ page.date | date: '%Y' }} | {{ title }}
+      {% else %}
+        {{ page.title }} | {{ title }}
+      {% endif %}
+    {% else %}
+      {{ title }}
+    {% endif %}
   {% endif %}
 </title>
 <meta name="author" content="{{ author_name }}">
