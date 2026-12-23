@@ -30,7 +30,7 @@
   href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
 >
 
-{% if page.lang == 'ps' %}
+{% if page.lang == 'ps' or page.lang == 'fa' %}
   <!-- Load Vazirmatn only on Pashto pages. -->
   <link rel="preload" href="{{ '/assets/fonts/Vazirmatn-variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/vazirmatn.css' | relative_url }}">
@@ -63,7 +63,7 @@
   >
 {% endif %}
 
-{% if page.lang == 'ps' %}
+{% if page.lang == 'ps' or page.lang == 'fa' %}
   <!-- Pashto section: use the solid green Zarghuna Group icon in Safari and browser tabs. -->
   <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
   <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
