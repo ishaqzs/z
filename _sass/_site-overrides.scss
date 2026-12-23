@@ -1,0 +1,1126 @@
+// Desktop navigation remains unchanged. On mobile, show only the requested controls.
+#navbar .dropdown-toggle::after {
+  display: none;
+}
+
+#navbar .language-switcher > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+#navbar .language-google-icon {
+  display: block;
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  max-width: none;
+}
+
+#navbar .submenu-chevron {
+  margin-left: 0.2rem;
+  font-size: 0.8em;
+  vertical-align: middle;
+  transition: transform 0.15s ease;
+}
+
+#navbar .dropdown.show > .dropdown-toggle .submenu-chevron {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 575.98px) {
+  #navbar .navbar-brand {
+    display: none !important;
+  }
+
+  #navbar .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+  }
+
+  // The three navigation controls share one centered horizontal baseline.
+  #navbar .navbar-collapse {
+    display: block !important;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    overflow: visible;
+    text-align: start !important;
+    order: 1;
+  }
+
+  #navbar .navbar-nav {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    gap: 0 0.55rem;
+  }
+
+  #navbar .navbar-nav > .nav-item {
+    display: none !important;
+  }
+
+  #navbar .navbar-nav > .mobile-nav-home,
+  #navbar .navbar-nav > .mobile-nav-submenus,
+  #navbar .navbar-nav > .mobile-nav-search,
+  #navbar .navbar-nav > .mobile-nav-theme,
+  #navbar .navbar-nav > .mobile-nav-language {
+    display: flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    align-self: center;
+    white-space: nowrap;
+    margin: 0;
+  }
+
+  #navbar .navbar-nav .nav-link,
+  #navbar .navbar-nav #search-toggle,
+  #navbar .navbar-nav #light-toggle,
+  #navbar .language-switcher > button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    line-height: 1.2;
+    min-height: 2rem;
+    padding: 0.3rem 0.15rem;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  #navbar .navbar-nav .nav-link {
+    font-size: 0.86rem;
+  }
+
+  #navbar .navbar-nav #search-toggle .nav-link {
+    gap: 0.25rem;
+  }
+
+  #navbar .navbar-nav #search-toggle .ti-search,
+  #navbar .navbar-nav .submenu-chevron {
+    display: inline-block;
+    line-height: 1;
+    vertical-align: middle;
+  }
+
+  // Theme icons had desktop-specific padding; remove it on mobile.
+  #navbar .mobile-nav-theme {
+    display: flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    align-self: center;
+    height: 2rem;
+    line-height: 1;
+  }
+
+  #navbar .mobile-nav-theme #light-toggle {
+    display: inline-flex !important;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    width: 2rem;
+    min-width: 2rem;
+    height: 2rem;
+    min-height: 2rem;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    line-height: 1;
+    vertical-align: middle;
+  }
+
+  #navbar .mobile-nav-theme #light-toggle i {
+    padding: 0 !important;
+    margin: 0;
+    line-height: 1;
+    vertical-align: middle;
+  }
+
+  #navbar .language-switcher {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    align-self: center;
+    order: 2;
+    margin: 0 !important;
+  }
+
+  // Keep the language control snug around its icon and selected language.
+  #navbar .language-switcher > button {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0.12rem !important;
+    width: max-content !important;
+    min-width: 0 !important;
+    max-width: max-content !important;
+    padding: 0.3rem 0.12rem !important;
+    margin: 0 !important;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  #navbar .language-switcher > button .language-google-icon,
+  #navbar .language-switcher > button #current-language-label {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #navbar .language-switcher .dropdown-menu {
+    min-width: max-content;
+    width: max-content;
+    max-width: 85vw;
+    background-color: var(--global-bg-color);
+    color: var(--global-text-color);
+    border-color: var(--global-divider-color);
+    text-align: start;
+    z-index: 1060;
+  }
+
+  // Match the centered, viewport-aware language popover used in repository i.
+  // In RTL the selector sits at the left edge, so open the menu inward to the right.
+  html[dir="rtl"] #navbar .language-switcher .dropdown-menu {
+    left: 0 !important;
+    right: auto !important;
+    max-width: calc(100vw - 2rem);
+    overflow-x: auto;
+  }
+
+  #navbar .language-switcher .dropdown-item {
+    color: var(--global-text-color);
+    text-align: start;
+    white-space: nowrap;
+  }
+
+  #navbar .language-switcher .dropdown-item:hover,
+  #navbar .language-switcher .dropdown-item:focus,
+  #navbar .language-switcher .dropdown-item.active {
+    color: var(--global-hover-text-color);
+    background-color: var(--global-hover-color);
+  }
+
+  // In RTL, flex row direction naturally places the language selector on the left.
+  html[dir="rtl"] #navbar .container {
+    direction: rtl;
+  }
+
+  html[dir="ltr"] #navbar .container {
+    direction: ltr;
+  }
+}
+
+
+// Prevent RTL content from extending beyond the viewport on phones.
+@media (max-width: 575.98px) {
+  html[dir="rtl"],
+  html[dir="rtl"] body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] #navbar,
+  html[dir="rtl"] .container,
+  html[dir="rtl"] .container-fluid,
+  html[dir="rtl"] [role="main"],
+  html[dir="rtl"] .post,
+  html[dir="rtl"] .post article {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .row {
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .row > [class*="col-"] {
+    min-width: 0;
+  }
+
+  html[dir="rtl"] img,
+  html[dir="rtl"] video,
+  html[dir="rtl"] iframe,
+  html[dir="rtl"] svg {
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  html[dir="rtl"] pre,
+  html[dir="rtl"] .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+
+/* Google icon controls for the compact mobile header. */
+#navbar svg.google-nav-icon{display:inline-block!important;width:1.35rem!important;height:1.35rem!important;min-width:1.35rem;max-width:1.35rem!important;flex:0 0 1.35rem;fill:currentColor;vertical-align:middle;overflow:visible}
+#navbar .mobile-nav-home,#navbar .mobile-nav-language{display:none}
+#navbar .mobile-nav-theme button,#navbar #search-toggle,#navbar .mobile-nav-home .nav-link,#navbar .mobile-nav-language .language-switcher>button{border:0!important;background:transparent!important;color:inherit;box-shadow:none!important}
+#navbar .mobile-nav-theme button:hover,#navbar #search-toggle:hover,#navbar .mobile-nav-home .nav-link:hover,#navbar .language-switcher>button:hover{background:var(--global-hover-color)!important;color:var(--global-hover-text-color);border-radius:.35rem}
+@media(max-width:575.98px){
+#navbar .navbar-nav{gap:0 .3rem}
+#navbar .navbar-nav>.mobile-nav-home,#navbar .navbar-nav>.mobile-nav-language{display:flex!important;flex:0 0 auto;align-items:center}
+#navbar .navbar-nav>.mobile-nav-submenus{display:flex!important}
+#navbar .navbar-nav>.mobile-nav-search{display:flex!important;margin-inline:auto!important}
+#navbar .navbar-nav>.mobile-nav-theme{display:flex!important;gap:.12rem}
+#navbar .mobile-nav-theme button{display:inline-flex;align-items:center;justify-content:center;gap:.12rem;padding:.3rem .15rem;margin:0;font-size:.72rem;white-space:nowrap;border:0;background:transparent;color:inherit}
+#navbar .mobile-nav-theme .google-nav-icon{width:1.15rem!important;height:1.15rem!important;min-width:1.15rem;max-width:1.15rem!important;flex-basis:1.15rem}
+#navbar .search-label{display:none}
+#navbar .search-google-icon{width:1.4rem!important;height:1.4rem!important;min-width:1.4rem;max-width:1.4rem!important;flex-basis:1.4rem}
+#navbar .mobile-nav-home .nav-link{display:inline-flex;align-items:center;justify-content:center;padding:.3rem .15rem}
+#navbar .mobile-nav-submenus .nav-link{display:inline-flex;align-items:center}
+#navbar .language-switcher{margin:0!important}
+#navbar .language-switcher>button{border:0;background:transparent;box-shadow:none;padding:.3rem .15rem!important;gap:.2rem!important}
+html[dir=rtl] #navbar .navbar-nav{direction:rtl}
+}
+
+/* Mobile search field: visual shell opens the existing search modal unchanged. */
+#navbar .mobile-search-placeholder { display: none; }
+@media (max-width: 575.98px) {
+  #navbar .navbar-nav > .mobile-nav-submenus { display: none !important; }
+  #navbar .navbar-nav > .mobile-nav-search {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0;
+    margin: 0 !important;
+  }
+  #navbar #search-toggle {
+    display: flex !important;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+    min-width: 0;
+    min-height: 2.2rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--global-divider-color) !important;
+    border-radius: 0.45rem;
+    background: var(--global-bg-color) !important;
+    color: var(--global-text-color) !important;
+    box-shadow: none !important;
+    text-align: start;
+  }
+  #navbar .mobile-search-placeholder {
+    display: inline-block;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--global-text-color);
+    opacity: 0.65;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.88rem;
+    font-weight: 400;
+  }
+  #navbar .search-google-icon {
+    display: block !important;
+    flex: 0 0 1.35rem !important;
+    width: 1.35rem !important;
+    height: 1.35rem !important;
+    min-width: 1.35rem !important;
+    max-width: 1.35rem !important;
+    fill: #1f1f1f !important;
+  }
+  #navbar #search-toggle:hover,
+  #navbar #search-toggle:focus {
+    border-color: var(--global-hover-color) !important;
+    outline: none;
+  }
+}
+
+
+/* Final mobile header arrangement: Home + icon-only Search, then an empty gap, then Theme + Language. */
+@media (max-width: 575.98px) {
+  #navbar .navbar-nav {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+  }
+
+  #navbar .navbar-nav > .mobile-nav-home { order: 0; }
+  #navbar .navbar-nav > .mobile-nav-submenus { display: none !important; }
+  #navbar .navbar-nav > .mobile-nav-search {
+    order: 1;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 0.35rem 0 0 !important;
+  }
+  #navbar .navbar-nav > .mobile-nav-theme {
+    order: 2;
+    margin-inline-start: auto !important;
+  }
+  #navbar .navbar-nav > .mobile-nav-language { order: 3; }
+
+  #navbar #search-toggle {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center;
+    justify-content: center;
+    width: 2rem !important;
+    min-width: 2rem !important;
+    height: 2rem !important;
+    min-height: 2rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0.35rem;
+    background: transparent !important;
+    color: inherit !important;
+    box-shadow: none !important;
+  }
+  #navbar .mobile-search-placeholder { display: none !important; }
+  #navbar .search-google-icon {
+    display: block !important;
+    width: 1.35rem !important;
+    height: 1.35rem !important;
+    min-width: 1.35rem !important;
+    max-width: 1.35rem !important;
+    flex: 0 0 1.35rem !important;
+    fill: currentColor !important;
+  }
+}
+
+
+/* Founder mark replaces the mobile Home glyph while retaining its homepage link. */
+@media (max-width: 575.98px) {
+  #navbar .mobile-nav-home .nav-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    min-height: 2.15rem;
+    padding: 0.12rem !important;
+    margin: 0;
+    border-radius: 0.35rem;
+  }
+  #navbar .mobile-nav-home .founder-header-logo {
+    display: block;
+    width: 1.9rem;
+    height: 1.9rem;
+    max-width: none !important;
+    object-fit: contain;
+    flex: 0 0 1.9rem;
+  }
+}
+
+
+/* Nudge the RTL logo and search pair slightly toward the right edge on phones. */
+@media (max-width: 575.98px) {
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-home,
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-search {
+    transform: translateX(6px);
+  }
+}
+
+
+/* Hard cap the founder mark so SVG intrinsic dimensions cannot cover page content in mobile previews. */
+#navbar .mobile-nav-home .founder-header-logo {
+  display: block !important;
+  position: static !important;
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  min-height: 30px !important;
+  max-width: 30px !important;
+  max-height: 30px !important;
+  object-fit: contain !important;
+  flex: 0 0 30px !important;
+}
+
+
+/* Keep the RTL founder mark flush with the phone's right edge, even when dir is set on body. */
+@media (max-width: 575.98px) {
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav {
+    direction: rtl !important;
+  }
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav > .mobile-nav-home {
+    margin-right: -12px !important;
+    margin-left: 0 !important;
+    transform: none !important;
+  }
+  :is(html[dir="rtl"], body[dir="rtl"]) #navbar .navbar-nav > .mobile-nav-search {
+    transform: translateX(6px);
+  }
+}
+
+
+/* Mirror the LTR edge anchoring: pin the RTL mobile home logo to the navbar's right edge. */
+@media (max-width: 575.98px) {
+  :dir(rtl) #navbar .navbar-nav {
+    position: relative !important;
+    width: 100% !important;
+  }
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home {
+    position: absolute !important;
+    inset-inline-start: auto !important;
+    inset-inline-end: 0 !important;
+    right: 0 !important;
+    left: auto !important;
+    top: 0 !important;
+    margin: 0 !important;
+    transform: none !important;
+    z-index: 2;
+  }
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home .nav-link {
+    margin: 0 !important;
+  }
+}
+
+
+/* Desktop: keep only Projects, People and About in a centered navigation group. */
+@media (min-width: 576px) {
+  #navbar #navbarNav {
+    display: flex !important;
+    justify-content: center !important;
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  #navbar #navbarNav > .navbar-nav {
+    display: flex !important;
+    flex: 0 0 auto;
+    justify-content: center !important;
+    align-items: center;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    gap: 1.6rem;
+  }
+  #navbar #navbarNav > .navbar-nav > .nav-item {
+    display: flex;
+    align-items: center;
+  }
+}
+
+
+/* Desktop header layout: logo left, primary navigation centered, utilities right. */
+@media (min-width: 576px) {
+  #navbar #navbarNav {
+    position: relative !important;
+    display: flex !important;
+    justify-content: center !important;
+    width: 100%;
+    min-height: 2.75rem;
+  }
+
+  #navbar #navbarNav > .navbar-nav {
+    position: static !important;
+    display: flex !important;
+    width: 100%;
+    justify-content: center !important;
+    align-items: center;
+    margin: 0 auto !important;
+    gap: 1.6rem;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .nav-item:not(.mobile-nav-home):not(.mobile-nav-search):not(.mobile-nav-theme):not(.mobile-nav-language) {
+    display: flex !important;
+    align-items: center;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    display: flex !important;
+    align-items: center;
+    position: absolute !important;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    margin: 0 !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: 0;
+    right: auto;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: 0;
+    left: auto;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 2.8rem;
+    left: auto;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 5.6rem;
+    left: auto;
+  }
+
+  #navbar .mobile-nav-home .nav-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 0.2rem !important;
+  }
+
+  #navbar .mobile-nav-home .founder-header-logo {
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+    object-fit: contain !important;
+  }
+
+  #navbar .mobile-nav-search button,
+  #navbar .mobile-nav-theme button,
+  #navbar .mobile-nav-language button {
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-home,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: auto;
+    right: 0;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-language,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto;
+    left: 0;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto;
+    left: 2.8rem;
+  }
+
+  html[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-search,
+  body[dir="rtl"] #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto;
+    left: 5.6rem;
+  }
+}
+/* Keep the footer in normal document flow and match the active page theme. */
+footer[role="contentinfo"] {
+  position: static;
+  background-color: var(--global-bg-color);
+  color: var(--global-text-color);
+  border-top: 1px solid var(--global-divider-color);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+footer[role="contentinfo"] .container {
+  text-align: center;
+}
+
+
+/* Direction-aware homepage layout: mirror content and header controls for RTL languages. */
+.post-header .post-title,
+.post-header .desc {
+  text-align: start;
+  unicode-bidi: plaintext;
+}
+
+.post-header .post-title {
+  direction: inherit;
+}
+
+.post-header .desc {
+  direction: inherit;
+}
+
+.post article .profile {
+  float: inline-end !important;
+  direction: inherit;
+  text-align: start;
+}
+
+.post article .profile .more-info {
+  direction: inherit;
+  text-align: start;
+}
+
+.post article .clearfix {
+  direction: inherit;
+  text-align: start;
+}
+
+/* The profile block uses the inline-end side in both writing directions. */
+:dir(rtl) .post article .profile {
+  float: left !important;
+}
+
+:dir(ltr) .post article .profile {
+  float: right !important;
+}
+
+/* Mirror the utility controls as a group on desktop when the active language is RTL. */
+@media (min-width: 576px) {
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    left: auto !important;
+    right: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 2.8rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 5.6rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav {
+    direction: rtl;
+  }
+}
+
+/* On phones, keep the founder mark at the RTL right edge and mirror the utility order. */
+@media (max-width: 575.98px) {
+  :dir(rtl) #navbar .navbar-nav {
+    direction: rtl !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-home {
+    right: 0 !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-search {
+    margin-right: 0.35rem !important;
+    margin-left: 0 !important;
+  }
+
+  :dir(rtl) #navbar .navbar-nav > .mobile-nav-theme {
+    margin-inline-start: auto !important;
+    margin-inline-end: 0 !important;
+  }
+}
+
+
+/* Final RTL alignment and desktop utility spacing corrections. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    min-width: max-content;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 7rem !important;
+    left: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 10rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 7rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 10rem !important;
+  }
+}
+
+/* In RTL, align the English company name to the right too; text direction
+   and text alignment are separate, so the Latin wording must not pull it left. */
+:dir(rtl) .post-header .post-title,
+:dir(rtl) .post-header .desc {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext;
+}
+
+
+/* Desktop-only fixes. Mobile layout is intentionally left unchanged. */
+@media (min-width: 576px) {
+  /* Reserve enough room between the desktop utility controls. */
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    min-width: 5.5rem !important;
+    justify-content: flex-end;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 8.25rem !important;
+    left: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 11.25rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+    justify-content: flex-start;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 8.25rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 11.25rem !important;
+  }
+
+  /* Keep the brand heading on the RTL side regardless of its Latin text. */
+  html[dir="rtl"] .post-header,
+  body[dir="rtl"] .post-header {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[dir="rtl"] .post-header .post-title,
+  body[dir="rtl"] .post-header .post-title,
+  html[dir="rtl"] .post-header .desc,
+  body[dir="rtl"] .post-header .desc {
+    direction: rtl !important;
+    text-align: right !important;
+    unicode-bidi: plaintext;
+    width: 100%;
+  }
+}
+
+
+/* Tighten the desktop utility cluster so Language, Theme and Search sit together. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    min-width: 0 !important;
+    width: max-content;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 4.6rem !important;
+    left: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 7.1rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 4.6rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 7.1rem !important;
+  }
+}
+
+
+/* Homepage title spacing: lift the title toward the header on desktop only.
+   Logical block spacing keeps the adjustment consistent in LTR and RTL. */
+@media (min-width: 576px) {
+  .container[role="main"]:has(.post-header) {
+    margin-block-start: 1.5rem !important;
+  }
+
+  .post-header {
+    margin-block-start: 0 !important;
+    padding-block-start: 0 !important;
+  }
+
+  .post-header .post-title {
+    margin-block-start: 0 !important;
+  }
+}
+
+
+/* Keep the About submenu visible on desktop, in its intended middle position. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-submenus {
+    display: flex !important;
+    position: relative !important;
+    align-items: center;
+  }
+}
+
+/* Prevent the homepage profile photo and caption from overflowing on RTL phones. */
+@media (max-width: 575.98px) {
+  :dir(rtl) .post article .profile {
+    float: none !important;
+    clear: both !important;
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    margin: 0 auto 1.25rem !important;
+    padding-inline: 0 !important;
+    text-align: start !important;
+  }
+
+  :dir(rtl) .post article .profile figure,
+  :dir(rtl) .post article .profile img {
+    display: block;
+    width: auto;
+    max-width: 100% !important;
+    height: auto;
+    margin-inline: auto !important;
+    box-sizing: border-box;
+  }
+
+  :dir(rtl) .post article .profile .more-info {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    text-align: start !important;
+  }
+
+  :dir(rtl) .post article .clearfix {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+
+
+/* Final desktop spacing: give Language and Theme a little more breathing room. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 5.06rem !important;
+    left: auto !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 5.06rem !important;
+  }
+}
+
+/* Bring the homepage title closer to the header on phones and desktops. */
+.container[role="main"]:has(.post-header) {
+  margin-block-start: 1.25rem !important;
+}
+
+@media (max-width: 575.98px) {
+  .container[role="main"]:has(.post-header) {
+    margin-block-start: 1.5rem !important;
+  }
+}
+
+
+/* Desktop utility hit areas: keep Search, Theme and Language separate and clickable. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme,
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    z-index: 20 !important;
+    pointer-events: auto !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: 0 !important;
+    left: auto !important;
+    width: max-content !important;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: 5.8rem !important;
+    left: auto !important;
+    width: 2.4rem !important;
+    height: 2.4rem;
+    justify-content: center;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-theme #theme-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem !important;
+    height: 2.4rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer;
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 21;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: 8.6rem !important;
+    left: auto !important;
+    width: 2.4rem !important;
+    height: 2.4rem;
+    justify-content: center;
+  }
+
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-search #search-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem !important;
+    height: 2.4rem !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-language {
+    right: auto !important;
+    left: 0 !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-theme {
+    right: auto !important;
+    left: 5.8rem !important;
+  }
+
+  :dir(rtl) #navbar #navbarNav > .navbar-nav > .mobile-nav-search {
+    right: auto !important;
+    left: 8.6rem !important;
+  }
+}
+
+/* Use a clean, complete chevron shape for the About dropdown indicator. */
+#navbar .submenu-chevron {
+  width: 1rem !important;
+  height: 1rem !important;
+  min-width: 1rem !important;
+  max-width: 1rem !important;
+  flex: 0 0 1rem !important;
+  display: inline-block !important;
+  overflow: visible !important;
+  vertical-align: middle;
+}
+#navbar .submenu-chevron path {
+  d: path("M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z");
+}
+
+
+
+
+
+/* Zarghuna Group identity: full wordmark on desktop, compact mark on mobile. */
+.zarghuna-desktop-brand {
+  display: none !important;
+}
+
+@media (min-width: 576px) {
+  #navbar > .container {
+    position: relative;
+  }
+
+  #navbar .zarghuna-desktop-brand {
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 22;
+  }
+
+  #navbar .zarghuna-desktop-brand img {
+    display: block;
+    width: 174px;
+    height: auto;
+    max-height: 44px;
+    object-fit: contain;
+  }
+
+  :dir(rtl) #navbar .zarghuna-desktop-brand {
+    left: auto;
+    right: 0;
+  }
+}
+
+
+
+
+/* Ensure only one Zarghuna logo is visible at each breakpoint. */
+@media (min-width: 576px) {
+  #navbar .mobile-nav-home {
+    display: none !important;
+  }
+
+  #navbar .zarghuna-desktop-brand {
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #navbar .zarghuna-desktop-brand {
+    display: none !important;
+  }
+
+  #navbar .mobile-nav-home {
+    display: flex !important;
+  }
+}
+
+
+/* Match the RTL mobile founder-logo edge spacing to the English header. */
+@media (max-width: 575.98px) {
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-home {
+    margin-inline-start: 0.2rem !important;
+  }
+
+  /* Give the RTL search icon a little more separation from the founder logo. */
+  html[dir="rtl"] #navbar .navbar-nav > .mobile-nav-search {
+    margin-inline-end: 0.55rem !important;
+  }
+}
+
+
+/* Desktop: show the full Zarghuna wordmark only; hide the compact mobile mark. */
+@media (min-width: 576px) {
+  #navbar #navbarNav > .navbar-nav > .mobile-nav-home {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  #navbar > .container > .zarghuna-desktop-brand {
+    display: inline-flex !important;
+    visibility: visible !important;
+  }
+}
+
+
+/* Apply Vazirmatn only to Pashto pages; leave English typography untouched. */
+html[lang="ps"] body,
+html[lang="ps"] body button,
+html[lang="ps"] body input,
+html[lang="ps"] body select,
+html[lang="ps"] body textarea {
+  font-family: "Vazirmatn", sans-serif;
+}
