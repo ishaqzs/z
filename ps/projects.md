@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: pashto-page
 title: پروژې
 permalink: /ps/پروژې
 description: زموږ د نوښتونو او پروژو مخ پر ودې ټولګه.
