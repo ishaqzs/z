@@ -1,7 +1,7 @@
 ---
 layout: about
 title: کور
-permalink: /ps/
+permalink: /ps
 lang: ps
 subtitle: نظریې په واقعیت بدلوو
 profile:
@@ -19,5 +19,5 @@ social: false
 <div class="mt-4">
   <h2>زموږ موخه</h2>
   <p>د نوښتګرو نظریو ملاتړ، د عملي فرصتونو رامنځته کول او د اوږدمهاله ارزښت جوړول.</p>
-  <p><a href="{{ '/ps/about/' | relative_url }}">زموږ په اړه نور معلومات</a> · <a href="{{ '/ps/projects/' | relative_url }}">زموږ پروژې وګورئ</a></p>
+  <p><a href="{{ '/ps/about' | relative_url }}">زموږ په اړه نور معلومات</a> · <a href="{{ '/ps/projects' | relative_url }}">زموږ پروژې وګورئ</a></p>
 </div>
