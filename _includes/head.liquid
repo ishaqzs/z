@@ -57,11 +57,18 @@
   >
 {% endif %}
 
-<!-- Zarghuna Group brand icons: white tile on light UI, green tile on dark UI. -->
-<link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}" media="(prefers-color-scheme: light)">
-<link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
-<link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
-<link rel="apple-touch-icon" href="{{ '/زرغونه_موب.svg' | relative_url }}">
+{% if page.lang == 'ps' %}
+  <!-- Pashto section: use the white Zarghuna Group icon in Safari and browser tabs. -->
+  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
+  <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
+{% else %}
+  <!-- English section: retain the existing brand icon behavior. -->
+  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+  <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_موب.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/زرغونه_موب.svg' | relative_url }}">
+{% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 
