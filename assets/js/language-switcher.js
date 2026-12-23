@@ -121,7 +121,7 @@
   function initializeLanguageSwitcher() {
     const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
     const isPersianPath = /^\/fa(?:\/|$)/.test(window.location.pathname);
-    const isNorwegianPath = /^\\/no(?:\\/|$)/.test(window.location.pathname);
+    const isNorwegianPath = window.location.pathname === "/no" || window.location.pathname.startsWith("/no/");
     const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath;
     let selected = "en";
 
