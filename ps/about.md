@@ -1,7 +1,7 @@
 ---
 layout: page
 title: زموږ په اړه
-permalink: /ps/about/
+permalink: /ps/about
 lang: ps
 nav: true
 nav_order: 2
@@ -21,4 +21,4 @@ nav_order: 2
 - د ګټورو فرصتونو پېژندل او پراختیا.
 - د کیفیت، باور او اوږدمهاله ارزښت رامنځته کول.
 
-<a href="{{ '/ps/projects/' | relative_url }}">زموږ پروژې وګورئ</a>
+<a href="{{ '/ps/projects' | relative_url }}">زموږ پروژې وګورئ</a>
