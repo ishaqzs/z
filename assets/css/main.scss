@@ -1144,10 +1144,10 @@ footer[role="contentinfo"] .container {
 
 
 /* Apply Vazirmatn only to Pashto pages; leave English typography untouched. */
-html[lang="ps"] body,
-html[lang="ps"] body button,
-html[lang="ps"] body input,
-html[lang="ps"] body select,
-html[lang="ps"] body textarea {
+html:is([lang="ps"], [lang="fa"]) body,
+html:is([lang="ps"], [lang="fa"]) body button,
+html:is([lang="ps"], [lang="fa"]) body input,
+html:is([lang="ps"], [lang="fa"]) body select,
+html:is([lang="ps"], [lang="fa"]) body textarea {
   font-family: "Vazirmatn", sans-serif;
 }
