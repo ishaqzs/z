@@ -1,24 +1,20 @@
 ---
-layout: page
+layout: about
 title: زموږ په اړه
 permalink: /ps/about
+description: د زرغونه ګروپ په اړه
 lang: ps
-nav: true
-nav_order: 2
+subtitle: نظریې په واقعیت بدلوو
+
+profile:
+  align: right
+  image: Isak_Khan.svg
+  image_circular: false # crops the image to make it circular
+  more_info: نښان
+
+news: false # hide demo news section
+selected_papers: false # hide demo selected publications section
+social: false # hide social icons and contact note
 ---
 
-# د زرغونه ګروپ په اړه
-
-زرغونه ګروپ د بېلابېلو برخو سوداګریز فعالیتونه، نظریې او فرصتونه سره نښلوي. زموږ موخه دا ده چې هیله بښونکې نظریې په عملي نوښتونو بدلې کړو، ګټور کاروبارونه رامنځته کړو او تلپاتې ارزښت جوړ کړو.
-
-## زموږ لیدلوری
-
-موږ باور لرو چې ښې نظریې هغه وخت ارزښت پیدا کوي چې په مسؤلانه او اغېزمن ډول عملي شي.
-
-## زموږ ژمنتیا
-
-- د نوښت او عملي فکر ملاتړ.
-- د ګټورو فرصتونو پېژندل او پراختیا.
-- د کیفیت، باور او اوږدمهاله ارزښت رامنځته کول.
-
-<a href="{{ '/ps/projects' | relative_url }}">زموږ پروژې وګورئ</a>
+<p id="zarghuna-group-bio">زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو.</p>
