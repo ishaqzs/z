@@ -1,7 +1,7 @@
 ---
 layout: page
 title: پروژې
-permalink: /ps/projects/
+permalink: /ps/projects
 lang: ps
 nav: true
 nav_order: 3
