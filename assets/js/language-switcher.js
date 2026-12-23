@@ -9,7 +9,7 @@
       motto: "Ideas Into Reality",
       search: "Search",
       caption: "Logo",
-      bio: "Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value."
+      bio: "Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.",
     },
     ps: {
       label: "پښتو",
@@ -20,7 +20,7 @@
       motto: "نظرونه په رښتیا بدلول",
       search: "لټون",
       caption: "نښان",
-      bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو."
+      bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه، نظریې او فرصتونه سره یوځای کوي. موږ پر دې تمرکز کوو چې ګټورې نظریې په عملي کاروبارونو بدلې کړو، اغېزمن شرکتونه جوړ کړو او تلپاتې ارزښت رامنځته کړو.",
     },
     no: {
       label: "Norsk",
@@ -31,7 +31,7 @@
       motto: "Ideer blir til virkelighet",
       search: "Søk",
       caption: "Logo",
-      bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi."
+      bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi.",
     },
     fa: {
       label: "فارسی",
@@ -42,7 +42,7 @@
       motto: "تبدیل ایده‌ها به واقعیت",
       search: "جستجو",
       caption: "نشان",
-      bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است."
+      bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است.",
     },
     zh: {
       label: "中文",
@@ -53,8 +53,8 @@
       motto: "让创意成为现实",
       search: "搜索",
       caption: "标志",
-      bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。"
-    }
+      bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。",
+    },
   };
 
   function applyLanguage(code) {
@@ -68,9 +68,7 @@
     const desktopWordmark = document.getElementById("zarghuna-desktop-wordmark");
     if (desktopWordmark) {
       const regional = lang === "ps" || lang === "fa";
-      desktopWordmark.src = regional
-        ? desktopWordmark.dataset.regionalSrc
-        : desktopWordmark.dataset.defaultSrc;
+      desktopWordmark.src = regional ? desktopWordmark.dataset.regionalSrc : desktopWordmark.dataset.defaultSrc;
       desktopWordmark.alt = regional ? "Zarghuna زرغونه" : "Zarghuna Group";
       desktopWordmark.height = regional ? 59 : 43;
     }
@@ -78,9 +76,7 @@
     const mobileIcon = document.getElementById("zarghuna-mobile-icon");
     if (mobileIcon) {
       const regional = lang === "ps" || lang === "fa";
-      mobileIcon.src = regional
-        ? mobileIcon.dataset.regionalSrc
-        : mobileIcon.dataset.defaultSrc;
+      mobileIcon.src = regional ? mobileIcon.dataset.regionalSrc : mobileIcon.dataset.defaultSrc;
       mobileIcon.alt = regional ? "زرغونه" : "Zarghuna Group";
     }
 
@@ -90,9 +86,7 @@
     const searchLabel = document.getElementById("search-label");
     if (searchLabel) searchLabel.textContent = content.search;
 
-    const aboutLink = document.querySelector(
-      '#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]'
-    );
+    const aboutLink = document.querySelector('#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]');
     if (aboutLink && aboutLink.textContent.trim().toLowerCase() === "about") {
       aboutLink.childNodes[0].textContent = content.about + " ";
     }
@@ -128,8 +122,7 @@
     let selected = "en";
     try {
       const params = new URLSearchParams(window.location.search);
-      selected =
-        params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
     } catch (error) {
       // Fall back to English when browser storage is unavailable.
     }
