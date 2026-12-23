@@ -122,7 +122,7 @@
     let selected = "en";
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = window.location.pathname.startsWith("/ps/") ? "ps" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = (window.location.pathname === "/ps" || window.location.pathname.startsWith("/ps/")) ? "ps" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
     } catch (error) {
       // Fall back to English when browser storage is unavailable.
     }
@@ -133,7 +133,7 @@
       item.addEventListener("click", () => {
         const nextLanguage = item.getAttribute("data-language");
         if (nextLanguage === "ps" && !window.location.pathname.startsWith("/ps/")) {
-          window.location.assign("/ps/");
+          window.location.assign("/ps");
           return;
         }
         if (nextLanguage === "en" && window.location.pathname.startsWith("/ps/")) {
