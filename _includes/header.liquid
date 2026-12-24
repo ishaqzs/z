@@ -1,5 +1,8 @@
 <header>
-  {% assign is_chinese_page = page.lang == 'zh' or page.url == '/zh' or page.url contains '/zh/' %}
+  {% assign is_chinese_page = false %}
+  {% if page.lang == 'zh' or page.url == '/zh' or page.url contains '/zh/' %}
+    {% assign is_chinese_page = true %}
+  {% endif %}
   {% assign is_norwegian_page = false %}
   {% if page.lang == 'no' or page.url == '/no' or page.url contains '/no/' %}
     {% assign is_norwegian_page = true %}
@@ -25,7 +28,7 @@
       <div class="navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           <li class="nav-item mobile-nav-home">
-            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% else %}Home{% endif %}">
+            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% elsif is_chinese_page %}{{ '/zh' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}">
               <img
                 class="founder-header-logo"
                 src="{% if page.lang == 'ps' or page.lang == 'fa' %}{{ '/زرغونه_موب.svg' | relative_url }}{% else %}{{ '/zarghuna-green.svg' | relative_url }}{% endif %}"
