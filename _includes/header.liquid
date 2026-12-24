@@ -1,6 +1,6 @@
 <header>
   {% assign is_norwegian_page = false %}
-  {% if is_norwegian_page or page.url == '/no' or page.url contains '/no/' %}
+  {% if page.lang == 'no' or page.url == '/no' or page.url contains '/no/' %}
     {% assign is_norwegian_page = true %}
   {% endif %}
   <!-- Nav Bar -->
