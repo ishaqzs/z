@@ -18,9 +18,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/کنټاپ" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">کن‌ټاپ</h2>
             <p class="text-muted mb-0">د اسحاق خان یوه خپلواکه پروژه ده؛ د پرمختګ په ترڅ کې به نور معلومات خپاره شي.</p>
@@ -34,9 +34,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/لوی_کندهار" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">لوی کندهار</h2>
             <p class="text-muted mb-0">یوه ډیجیټلي هڅه چې د لوی کندهار تاریخ او میراث ساتي.</p>
@@ -50,9 +50,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/ويزيټ_واخان" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">ویزېټ واخان</h2>
             <p class="text-muted mb-0">د واخان سیمې د سفر او سېلانیانو د فرصتونو د پېژندلو پلېټفارم.</p>
@@ -66,9 +66,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/زرغونه_ګروپ" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/زرغونه.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/زرغونه.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">زرغونه ګروپ</h2>
             <p class="text-muted mb-0">هغه سوداګریزه ډله چې د اسحاق خان د سوداګریزو فعالیتونو تر شا ده.</p>
@@ -82,9 +82,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/ټاوپک" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">ټاوپک</h2>
             <p class="text-muted mb-0">د واخان د خوندیتوب، دوامدار سیاحت، چاپېریال ساتنې او د خلکو د هوساینې لپاره یوه کمېټه.</p>
@@ -98,9 +98,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/يکدم" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">يک‌دم</h2>
             <p class="text-muted mb-0">يک‌دم یو تجارتي پروژه ده چې په کال ۲۰۲۵م کال کې رامځته سوه.</p>
@@ -114,9 +114,9 @@ horizontal: false
       <a href="https://isakkhan.com/ps/پروژې/آی_ټيک" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
-            <div class="d-flex flex-row-reverse align-items-center mb-2">
-              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle ml-2" style="object-fit: contain;">
-              <small class="text-muted">اسحاق خان</small>
+            <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">آی‌ټيک</h2>
             <p class="text-muted mb-0">آی‌ټيک يوه انسټیټیوټ دۍ چې په کندهار کې فعاليت کوي.</p>
