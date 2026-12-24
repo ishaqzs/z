@@ -1151,3 +1151,58 @@ html:is([lang="ps"], [lang="fa"]) body select,
 html:is([lang="ps"], [lang="fa"]) body textarea {
   font-family: "Vazirmatn", sans-serif;
 }
+
+/* Pashto phone UI: keep the search field, results, and keyboard guidance RTL. */
+@media (max-width: 575.98px) {
+  html[lang="ps"] #navbar,
+  html[lang="ps"] #navbar #navbarNav,
+  html[lang="ps"] #navbar .navbar-nav,
+  html[lang="ps"] #navbar .navbar-nav .nav-link {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"] {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"]::part(ninja-input-wrapper),
+  html[lang="ps"] ninja-keys[dir="rtl"]::part(ninja-input),
+  html[lang="ps"] ninja-keys[dir="rtl"]::part(actions-list) {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"]::part(ninja-input) {
+    unicode-bidi: plaintext;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"]::part(ninja-action) {
+    direction: rtl !important;
+    flex-direction: row-reverse !important;
+    text-align: right !important;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"] .modal-footer,
+  html[lang="ps"] ninja-keys[dir="rtl"] .modal-footer .help {
+    direction: rtl !important;
+    text-align: right !important;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"] .modal-footer {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"] .modal-footer .help {
+    margin-right: 0 !important;
+    margin-left: 1em;
+  }
+
+  html[lang="ps"] ninja-keys[dir="rtl"] .modal-footer .ninja-examplekey {
+    margin-right: 0 !important;
+    margin-left: 0.5em;
+  }
+}
+
