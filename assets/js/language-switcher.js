@@ -9,7 +9,6 @@
       motto: "Ideas Into Reality",
       search: "Search",
       caption: "Logo",
-      bio: "Zarghuna Group transforms raw potential into thriving, multi-sector enterprises. We identify overlooked opportunities, build resilient operational foundations, and scale commercial ventures designed to endure. Our approach is driven by practical execution and a commitment to lasting value.",
     },
     ps: {
       label: "پښتو",
@@ -20,7 +19,6 @@
       motto: "نظرونه په حقیقت اړول",
       search: "لټون",
       caption: "نښان",
-      bio: "زرغونه ګروپ په بېلابېلو برخو کې سوداګریز فعالیتونه ترسره کوي. زموږ د ځانګړتیاوو یوه مهمه برخه د کوشنیو او د پامه غورځول سوو کاروبارو په سترو او بریالیو سوداګریزو بنسټونو بدلول دي.\n\nموږ د هغو ناولده، کوشنیو او شاته پاته کاروبارو سره د مالي ملاتړ، د کاروبار د پراختیا او پر نړیوال معیار د برابرېدو په برخو کې مرسته کوو چې د پراخېدو وړتیا لري، خو تر اوسه ورته سمه پاملرنه نه ده سوې.\n\nپر دې سربېره، زموږ یوه ځانګړې او نیمه‌خپلواکه څانګه هم سته، چې د هغه تکړه او په کار پوه کس لاس‌نیوی کوي چې د خپل نظر په حقیقت بدلولو دپاره مالي ملاتړ ته اړتیا لري.\n\nد زرغونه ګروپ تګلاره پر عملي کار او خلکو ته د ګټې رسولو باندې ولاړه ده.",
     },
     no: {
       label: "Norsk",
@@ -31,7 +29,6 @@
       motto: "Ideer blir til virkelighet",
       search: "Søk",
       caption: "Logo",
-      bio: "Zarghuna Group samler virksomheter, ideer og muligheter på tvers av ulike områder. Vi arbeider for å gjøre lovende ideer om til praktiske virksomheter, bygge nyttige selskaper og skape varig verdi.",
     },
     fa: {
       label: "فارسی",
@@ -42,7 +39,6 @@
       motto: "تبدیل ایده‌ها به واقعیت",
       search: "جستجو",
       caption: "نشان",
-      bio: "گروه زرغونه، کسب‌وکارها، ایده‌ها و فرصت‌ها را در حوزه‌های گوناگون گرد هم می‌آورد. تمرکز ما تبدیل ایده‌های امیدوارکننده به کسب‌وکارهای عملی، ایجاد شرکت‌های سودمند و خلق ارزش پایدار است.",
     },
     zh: {
       label: "中文",
@@ -53,7 +49,6 @@
       motto: "让创意成为现实",
       search: "搜索",
       caption: "标志",
-      bio: "Zarghuna Group 汇聚不同领域的业务、创意与机遇。我们致力于将有前景的想法转化为切实可行的事业，打造有用的企业，并创造持久价值。",
     },
   };
 
@@ -102,8 +97,6 @@
       caption.textContent = content.caption;
     });
 
-    const bio = document.getElementById("zarghuna-group-bio");
-    if (bio) bio.innerHTML = content.bio.replace(/\n\n/g, "<br><br>");
 
     document.querySelectorAll("[data-language]").forEach((item) => {
       const isActive = item.getAttribute("data-language") === lang;
