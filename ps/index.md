@@ -3,7 +3,7 @@ layout: about
 title: کور
 permalink: /ps
 lang: ps
-subtitle: نظریې په واقعیت بدلوو
+subtitle: نظرونه په حقیقت اړول
 profile:
   align: right
   image: Isak_Khan.svg
