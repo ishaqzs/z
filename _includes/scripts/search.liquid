@@ -30,7 +30,7 @@
         {%- assign pashto_search_pages = site.pages | where: "lang", "ps" | where: "search", true | sort: "title" -%}
         {%- for p in pashto_search_pages -%}
           {
-            id: "ps-{{ p.permalink | slugify }}",
+            id: "ps-{{ p.permalink }}",
             title: "{{ p.title | strip_html | strip_newlines | escape | strip }}",
             description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
             section: "Pashto",
