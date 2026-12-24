@@ -16,4 +16,4 @@ selected_papers: false # hide demo selected publications section
 social: false # hide social icons and contact note
 ---
 
-<p id="zarghuna-group-bio">Zarghuna Group brings together ventures, ideas and opportunities across diverse fields. We focus on turning promising ideas into practical ventures, building useful businesses and creating lasting value.</p>
+<p id="zarghuna-group-bio">Zarghuna Group transforms raw potential into thriving, multi-sector enterprises. We identify overlooked opportunities, build resilient operational foundations, and scale commercial ventures designed to endure. Our approach is driven by practical execution and a commitment to lasting value.</p>
