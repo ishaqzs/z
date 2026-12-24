@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="{% if page.lang %}{{ page.lang }}{% else %}{{ site.lang }}{% endif %}" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
+{% assign is_norwegian_page = false %}
+{% if page.lang == 'no' or page.url == '/no' or page.url contains '/no/' %}
+  {% assign is_norwegian_page = true %}
+{% endif %}
+<html lang="{% if page.lang %}{{ page.lang }}{% elsif is_norwegian_page %}no{% else %}{{ site.lang }}{% endif %}" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
   <!-- Head -->
   <head>
     {% if page.redirect %}

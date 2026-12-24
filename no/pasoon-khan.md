@@ -1,6 +1,6 @@
 ---
 layout: profiles
-permalink: /no/pasoon-khan.html
+permalink: /no/pasoon-khan
 title: Pasoon Khan
 description: Om Pasoon Khan
 lang: no
