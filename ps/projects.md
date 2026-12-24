@@ -63,17 +63,17 @@ horizontal: false
     </div>
 
     <div class="col mb-3">
-      <a href="https://isakkhan.com/ps/پروژې/زرغونه_ګروپ" class="text-decoration-none text-reset">
+      <a href="https://zarghuna.com/ps" class="text-decoration-none text-reset">
         <div class="d-flex flex-row-reverse align-items-center border-bottom py-3">
           <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="rtl" style="direction: rtl; text-align: right;">
-              <img src="/زرغونه.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
+              <img src="/assets/img/Isak_Khan.svg" alt="اسحاق خان" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="rtl">اسحاق خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">زرغونه ګروپ</h2>
             <p class="text-muted mb-0">هغه سوداګریزه ډله چې د اسحاق خان د سوداګریزو فعالیتونو تر شا ده.</p>
           </div>
-          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded mr-3" style="object-fit: cover; flex-shrink: 0;">
+          <img src="/زرغونه.svg" alt="" width="104" height="82" class="rounded mr-3" style="object-fit: cover; flex-shrink: 0;">
         </div>
       </a>
     </div>
