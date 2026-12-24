@@ -4,6 +4,7 @@ title: پروژې
 permalink: /ps/پروژې
 description: زموږ د نوښتونو او پروژو مخ پر ودې ټولګه.
 lang: ps
+search: true
 nav: true
 nav_order: 3
 display_categories: [work, fun]
