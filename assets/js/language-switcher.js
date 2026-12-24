@@ -122,21 +122,22 @@
     const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
     const isPersianPath = /^\/fa(?:\/|$)/.test(window.location.pathname);
     const isNorwegianPath = window.location.pathname === "/no" || window.location.pathname.startsWith("/no/");
-    const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath;
+    const isChinesePath = window.location.pathname === "/zh" || window.location.pathname.startsWith("/zh/");
+    const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath || isChinesePath;
     let selected = "en";
 
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : isNorwegianPath ? "no" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : isNorwegianPath ? "no" : isChinesePath ? "zh" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
 
       // Keep each dedicated RTL translation under its own language prefix.
-      if (!isRegionalPath && (selected === "ps" || selected === "fa" || selected === "no")) {
+      if (!isRegionalPath && (selected === "ps" || selected === "fa" || selected === "no" || selected === "zh")) {
         try {
           localStorage.setItem("zarghuna-language", selected);
         } catch (error) {
           // Redirect to the selected language section even when storage is unavailable.
         }
-        window.location.replace(selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : "/no");
+        window.location.replace(selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : selected === "no" ? "/no" : "/zh");
         return;
       }
     } catch (error) {
@@ -167,6 +168,10 @@
         }
         if (nextLanguage === "no" && !isNorwegianPath) {
           window.location.assign("/no");
+          return;
+        }
+        if (nextLanguage === "zh" && !isChinesePath) {
+          window.location.assign("/zh");
           return;
         }
         if (nextLanguage === "en" && isRegionalPath) {
