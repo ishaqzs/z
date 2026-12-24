@@ -89,7 +89,7 @@
               <a class="dropdown-item" href="{{ '/fa/پاسون-خان' | relative_url }}">پاسون خان</a>
             </div>
           </li>
-        {% elsif is_norwegian_page %}
+        {% elsif is_norwegian_page %} {%- comment -%} Norwegian navigation uses the corrected Zarghuna Nurzai spelling. {%- endcomment -%}
           <li class="nav-item {% if page.url contains '/no/prosjekter' %}active{% endif %}">
             <a class="nav-link" href="{{ '/no/prosjekter' | relative_url }}">Prosjekter</a>
           </li>
