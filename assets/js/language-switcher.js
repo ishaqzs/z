@@ -63,7 +63,9 @@
     const desktopWordmark = document.getElementById("zarghuna-desktop-wordmark");
     if (desktopWordmark) {
       const regional = lang === "ps" || lang === "fa";
-      desktopWordmark.src = regional ? desktopWordmark.dataset.regionalSrc : desktopWordmark.dataset.defaultSrc;
+      desktopWordmark.src = regional
+        ? desktopWordmark.dataset.regionalSrc
+        : desktopWordmark.dataset.defaultSrc;
       desktopWordmark.alt = regional ? "Zarghuna زرغونه" : "Zarghuna Group";
       desktopWordmark.height = regional ? 59 : 43;
     }
@@ -81,7 +83,9 @@
     const searchLabel = document.getElementById("search-label");
     if (searchLabel) searchLabel.textContent = content.search;
 
-    const aboutLink = document.querySelector('#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]');
+    const aboutLink = document.querySelector(
+      '#navbarNav .navbar-nav > .nav-item a[href="/"], #navbarNav .navbar-nav > .nav-item a[href$="/"]',
+    );
     if (aboutLink && aboutLink.textContent.trim().toLowerCase() === "about") {
       aboutLink.childNodes[0].textContent = content.about + " ";
     }
@@ -96,7 +100,6 @@
     document.querySelectorAll("[data-localized-caption]").forEach((caption) => {
       caption.textContent = content.caption;
     });
-
 
     document.querySelectorAll("[data-language]").forEach((item) => {
       const isActive = item.getAttribute("data-language") === lang;
@@ -114,23 +117,38 @@
   function initializeLanguageSwitcher() {
     const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
     const isPersianPath = /^\/fa(?:\/|$)/.test(window.location.pathname);
-    const isNorwegianPath = window.location.pathname === "/no" || window.location.pathname.startsWith("/no/");
-    const isChinesePath = window.location.pathname === "/zh" || window.location.pathname.startsWith("/zh/");
+    const isNorwegianPath =
+      window.location.pathname === "/no" || window.location.pathname.startsWith("/no/");
+    const isChinesePath =
+      window.location.pathname === "/zh" || window.location.pathname.startsWith("/zh/");
     const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath || isChinesePath;
     let selected = "en";
 
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = isPashtoPath ? "ps" : isPersianPath ? "fa" : isNorwegianPath ? "no" : isChinesePath ? "zh" : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
+      selected = isPashtoPath
+        ? "ps"
+        : isPersianPath
+          ? "fa"
+          : isNorwegianPath
+            ? "no"
+            : isChinesePath
+              ? "zh"
+              : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
 
       // Keep each dedicated RTL translation under its own language prefix.
-      if (!isRegionalPath && (selected === "ps" || selected === "fa" || selected === "no" || selected === "zh")) {
+      if (
+        !isRegionalPath &&
+        (selected === "ps" || selected === "fa" || selected === "no" || selected === "zh")
+      ) {
         try {
           localStorage.setItem("zarghuna-language", selected);
         } catch (error) {
           // Redirect to the selected language section even when storage is unavailable.
         }
-        window.location.replace(selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : selected === "no" ? "/no" : "/zh");
+        window.location.replace(
+          selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : selected === "no" ? "/no" : "/zh",
+        );
         return;
       }
     } catch (error) {
