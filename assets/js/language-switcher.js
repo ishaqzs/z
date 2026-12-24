@@ -103,7 +103,7 @@
     });
 
     const bio = document.getElementById("zarghuna-group-bio");
-    if (bio) bio.textContent = content.bio;
+    if (bio) bio.innerHTML = content.bio.replace(/\n\n/g, "<br><br>");
 
     document.querySelectorAll("[data-language]").forEach((item) => {
       const isActive = item.getAttribute("data-language") === lang;
