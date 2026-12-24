@@ -25,7 +25,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">کن‌ټاپ</h2>
             <p class="text-muted mb-0">د پاڅون خان یوه خپلواکه او شخصي پروژه.</p>
           </div>
-          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -41,7 +41,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">لوی کندهار</h2>
             <p class="text-muted mb-0">یوه وېبپاڼه چې کار يې د لوی کندهار د تاریخ او میراث ساتنې هڅه ده.</p>
           </div>
-          <img src="https://loykandahar.com/LoyKandahar.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="https://loykandahar.com/LoyKandahar.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -57,7 +57,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">ویزېټ واخان</h2>
             <p class="text-muted mb-0">واخان تلونکو سېلانیانو ته د سفر لارښونه او هلته د آسانتياوو برابرول دي.</p>
           </div>
-          <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Noszak.jpg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Noszak.jpg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -73,7 +73,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">زرغونه بنسټ</h2>
             <p class="text-muted mb-0"> د زرغونې ګروپ اړوند یو غیرِ دولتي بنسټ، چې معنوي مشره يې مېرمن زرغونه نورزۍ ده.</p>
           </div>
-          <img src="/زرغونه.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="/زرغونه.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -89,7 +89,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">ټاوپک</h2>
             <p class="text-muted mb-0">د واخان د خوندیتوب، دوامدار سیاحت، چاپېریال ساتنې او د خلکو د هوساینې لپاره یوه کمېټه.</p>
           </div>
-          <img src="https://tawpac.com/tawpac.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="https://tawpac.com/tawpac.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -105,7 +105,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">يک‌دم</h2>
             <p class="text-muted mb-0">يک‌دم یو تجارتي پروژه ده چې په کال ۲۰۲۵م کال کې رامځته سوه.</p>
           </div>
-          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
@@ -121,7 +121,7 @@ horizontal: false
             <h2 class="h5 font-weight-bold mb-2">آی‌ټيک</h2>
             <p class="text-muted mb-0">آی‌ټيک يوه انسټیټیوټ دۍ چې په کندهار کې فعاليت کوي.</p>
           </div>
-          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
+          <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
       </a>
     </div>
