@@ -270,6 +270,14 @@ $max-content-width: {{ site.max_width }};
     max-width: 100%;
   }
 
+  // Keep post descriptions RTL on phones, including their paragraph direction.
+  html[dir="rtl"] .post-description,
+  body[dir="rtl"] .post-description,
+  .post-description[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+  }
+
   html[dir="rtl"] .row > [class*="col-"] {
     min-width: 0;
   }
