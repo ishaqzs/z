@@ -33,7 +33,6 @@
             id: "ps-{{ p.permalink }}",
             title: "{{ p.title | strip_html | strip_newlines | escape | strip }}",
             description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
-            section: "Pashto",
             handler: () => {
               window.location.href = "{{ p.url | relative_url }}";
             },
