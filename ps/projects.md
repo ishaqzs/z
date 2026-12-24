@@ -2,12 +2,12 @@
 layout: page
 title: پروژې
 permalink: /ps/پروژې
-description: زموږ د نوښتونو او پروژو مخ پر ودې ټولګه.
+description: د هغه پروژو لړليک چې زرغونه ګروپ يې چارسمبال دۍ
 lang: ps
 search: true
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [work]
 horizontal: false
 ---
 
@@ -23,7 +23,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">کن‌ټاپ</h2>
-            <p class="text-muted mb-0">د پاڅون خان یوه خپلواکه پروژه ده؛ د پرمختګ په ترڅ کې به نور معلومات خپاره شي.</p>
+            <p class="text-muted mb-0">د پاڅون خان یوه خپلواکه او شخصي پروژه.</p>
           </div>
           <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
         </div>
@@ -39,7 +39,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">لوی کندهار</h2>
-            <p class="text-muted mb-0">یوه ډیجیټلي هڅه چې د لوی کندهار تاریخ او میراث ساتي.</p>
+            <p class="text-muted mb-0">یوه وېبپاڼه چې کار يې د لوی کندهار د تاریخ او میراث ساتنې هڅه ده.</p>
           </div>
           <img src="https://loykandahar.com/LoyKandahar.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
         </div>
@@ -55,7 +55,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">ویزېټ واخان</h2>
-            <p class="text-muted mb-0">د واخان سیمې د سفر او سېلانیانو د فرصتونو د پېژندلو پلېټفارم.</p>
+            <p class="text-muted mb-0">واخان تلونکو سېلانیانو ته د سفر لارښونه او هلته د آسانتياوو برابرول دي.</p>
           </div>
           <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Noszak.jpg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
         </div>
@@ -71,7 +71,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">زرغونه بنسټ</h2>
-            <p class="text-muted mb-0"> یو غیرِ دولتي بنسټ دۍ چې معنوي مشره يې مېرمن زرغونې نورزۍ  ده.</p>
+            <p class="text-muted mb-0"> د زرغونې ګروپ اړوند یو غیرِ دولتي بنسټ، چې معنوي مشره يې مېرمن زرغونه نورزۍ ده.</p>
           </div>
           <img src="/زرغونه.svg" alt="" width="104" height="82" class="rounded" style="object-fit: cover; flex-shrink: 0;">
         </div>
