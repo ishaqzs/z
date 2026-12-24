@@ -26,6 +26,20 @@
 
     // add the home and posts menu items
     ninja.data = [
+      {%- if page.lang == 'ps' -%}
+        {%- assign pashto_search_pages = site.pages | where: "lang", "ps" | where: "search", true | sort: "title" -%}
+        {%- for p in pashto_search_pages -%}
+          {
+            id: "ps-{{ p.permalink | slugify }}",
+            title: "{{ p.title | strip_html | strip_newlines | escape | strip }}",
+            description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
+            section: "Pashto",
+            handler: () => {
+              window.location.href = "{{ p.url | relative_url }}";
+            },
+          },
+        {%- endfor -%}
+      {%- else -%}
       {%- for page in site.pages -%}
         {%- if page.permalink == '/' -%}{%- assign about_title = page.title | strip -%}{%- endif -%}
       {%- endfor -%}
@@ -572,6 +586,7 @@
             setThemeSetting("system");
           },
         },
+      {%- endif -%}
       {%- endif -%}
     ];
   </script>
