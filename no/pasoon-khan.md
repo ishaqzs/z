@@ -7,5 +7,5 @@ lang: no
 nav: false
 profiles:
   - align: right
-    content: pason-khan-bio.md
+    content: pasoon-khan-bio.md
 ---
