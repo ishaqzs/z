@@ -7,4 +7,4 @@ lang: no
 nav: false
 ---
 
-Zarghuna-stiftelsen er en ikke-statlig organisasjon med base i Kandahar i Afghanistan. Stiftelsen ble grunnlagt av Zarghuna Norzai, og Pasoon Khan er daglig leder. Stiftelsen arbeider for å støtte sosial utvikling og bidra til positive og varige endringer i samfunnet.
+Zarghuna-stiftelsen er en ikke-statlig organisasjon med base i Kandahar i Afghanistan. Stiftelsen ble grunnlagt av Zarghuna Norzai, og Pason Khan er daglig leder. Stiftelsen arbeider for å støtte sosial utvikling og bidra til positive og varige endringer i samfunnet.
