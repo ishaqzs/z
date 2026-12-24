@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /no/zarghuna-stiftelsen
+permalink: /no/zarghuna_stiftelsen
 title: Zarghuna-stiftelsen
 description: En del av Zarghuna Group
 lang: no
