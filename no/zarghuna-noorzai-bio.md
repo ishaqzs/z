@@ -1,1 +1,1 @@
-Zarghuna Norzai er moren til Pason Khan, som er en del av ledelsen i Zarghuna Group. Både Zarghuna Group og Zarghuna-stiftelsen bærer hennes navn, og hun la også ned grunnsteinen til stiftelsen.
+Zarghuna Nurzai er moren til Pason Khan, som er en del av ledelsen i Zarghuna Group. Både Zarghuna Group og Zarghuna-stiftelsen bærer hennes navn, og hun la også ned grunnsteinen til stiftelsen.
