@@ -1,6 +1,6 @@
 ---
 layout: profiles
-permalink: /no/zarghuna-norzai.html
+permalink: /no/zarghuna-norzai
 title: Zarghuna Norzai
 description: Om Zarghuna Norzai
 lang: no
