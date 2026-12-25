@@ -44,6 +44,11 @@
     object-fit: contain;
   }
 
+  /* Enlarge only Mrs. Zarghuna Noorzi's logo on desktop. */
+  .Intro--stacked > .TechIconsBox--zarghuna-noorzi img {
+    height: 50px;
+  }
+
   .Intro--stacked > .Info {
     grid-area: info;
     grid-column: 2;
