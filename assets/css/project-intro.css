@@ -1,4 +1,4 @@
-.Intro {
+ .Intro {
   margin: 0 auto;
 }
 
@@ -149,16 +149,21 @@
   }
 }
 
+/* On narrow phones, center the icons within the full available row. */
 @media (max-width: 500px) {
   .Intro--stacked > .TechIconsBox {
     display: flex;
     flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
-    width: fit-content;
+    align-self: stretch;
+    box-sizing: border-box;
+    width: 100%;
     max-width: 100%;
     margin: 8px auto 16px;
+    padding: 0;
     gap: 10px;
+    direction: ltr;
   }
 }
 
