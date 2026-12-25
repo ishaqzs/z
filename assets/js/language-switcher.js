@@ -15,8 +15,6 @@
       direction: "rtl",
       company: "زرغونه ګروپ",
       about: "زموږ په اړه",
-      subtitle: "نظرونه په حقیقت اړول",
-      motto: "نظرونه په حقیقت اړول",
       search: "لټون",
       caption: "نښان",
     },
