@@ -1,4 +1,4 @@
-<div class="Intro">
+<div class="Intro" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
   {% if include.img %}
     <div class="Icon">
       {% include figure.liquid path=include.img max-height="300px" max-width="300px" width="auto" %}
@@ -24,6 +24,6 @@
         >
       {% endfor %}
     </div>
-    <p>{{ include.description }}</p>
+    <p class="Description post-description" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">{{ include.description }}</p>
   </div>
 </div>
