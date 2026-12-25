@@ -28,7 +28,11 @@ layout: default
   </header>
 
   <article>
-    {{ content }}
+    {% if page.lang == 'ps' %}
+      {{ content | replace: 'زرغونې ګروپ', '<span class="zarghuna-group-highlight">زرغونې ګروپ</span>' }}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </article>
 
   {% if page.related_publications %}
