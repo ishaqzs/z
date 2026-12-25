@@ -2,13 +2,13 @@
   margin: 0 auto;
 }
 
-/* Desktop: icons on the left, centered text, and the large photo on the right. */
+/* Desktop: logos on the left and right-aligned intro text on the right. */
 @media (min-width: 1001px) {
   .Intro.Intro--stacked {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
-    grid-template-areas: "icons info photo";
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "icons info";
     align-items: center;
     column-gap: 24px;
     width: 100%;
@@ -20,7 +20,7 @@
     position: absolute;
     top: 0;
     left: 0;
-    width: calc((100% - 48px) / 3.35);
+    width: 46%;
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-start;
@@ -40,7 +40,7 @@
     flex: 0 1 calc((100% - 16px) / 3);
     min-width: 0;
     max-width: calc((100% - 16px) / 3);
-    height: 40px;
+    height: 50px;
     object-fit: contain;
   }
 
@@ -49,23 +49,25 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-end;
     justify-content: center;
-    text-align: center;
+    text-align: right;
     direction: rtl;
+    padding-inline-end: 16px;
+    box-sizing: border-box;
   }
 
   .Intro--stacked > .Info .Title {
     display: block;
     width: 100%;
     margin: 0 0 4px;
-    text-align: center;
+    text-align: right;
   }
 
   .Intro--stacked > .Info .Description {
     width: 100%;
     margin: 0;
-    text-align: center;
+    text-align: right;
   }
 
   /* Enlarge only the Pakhun Khan title on desktop; leave smaller screens unchanged. */
@@ -73,7 +75,7 @@
     display: block;
     width: auto;
     max-width: none;
-    margin: 0 auto 4px;
+    margin: 0 0 4px auto;
     font-size: clamp(3.5rem, 5vw, 4.5rem) !important;
     line-height: 1.15;
     font-weight: 600;
@@ -81,6 +83,7 @@
   }
 
   .Intro--stacked > .IntroPhoto {
+    display: none;
     grid-area: photo;
     display: flex;
     flex-direction: column;
