@@ -1,114 +1,73 @@
 .Intro {
-  display: flex;
   margin: 0 auto;
 }
 
-.Intro .Icon {
-  margin: auto;
-  padding-right: 20px;
+.Intro.Intro--stacked {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+.Intro--stacked .Info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
   align-items: center;
 }
 
-.Intro .Info {
-  width: 100%;
-}
-
-.Intro .Info .Title {
+.Intro--stacked .Info .Title {
   display: block;
-  margin: 0 0 2px;
+  width: 100%;
+  margin: 0 0 4px;
+  text-align: center;
 }
 
-.Intro .Info .TechIconsBox {
+.Intro--stacked .Info .Description {
+  width: 100%;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.Intro--stacked .Info .TechIconsBox {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 10px;
-  margin: 8px 0 10px;
-}
-
-.Intro .Info .Description {
-  margin: 0 0 8px;
-  text-align: left;
-}
-
-@media (max-width: 1000px) {
-  .Intro {
-    display: block;
-  }
-
-  .Intro .Icon {
-    padding-right: 0;
-    margin: auto auto 20px;
-  }
-
-  .Intro .Info .Title {
-    display: block;
-    text-align: center;
-  }
-
-  .Intro .Info .TechIconsBox {
-    justify-content: center;
-    margin: 8px 0 10px;
-  }
-
-  .Intro .Info .Description {
-    margin: 0 0 8px;
-    text-align: center;
-  }
-}
-
-@media (max-width: 500px) {
-  .Intro .Info .TechIconsBox {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-  }
-}
-
-/* RTL project intro: keep the profile image on the right and tech icons below the description. */
-html[dir="rtl"] .Intro {
-  direction: rtl;
-}
-
-html[dir="rtl"] .Intro .Icon {
-  padding-right: 0;
-  padding-left: 20px;
-}
-
-html[dir="rtl"] .Intro .Info .TechIconsBox {
+  margin: 8px 0 16px;
   direction: ltr;
 }
 
-html[dir="rtl"] .Intro .Info .Title,
-html[dir="rtl"] .Intro .Info .Description,
-html[dir="rtl"] .Intro .Info .post-description {
-  direction: rtl;
-  text-align: right;
+.Intro--stacked .IntroPhoto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
 }
 
-@media (max-width: 1000px) {
-  html[dir="rtl"] .Intro .Icon {
-    padding-left: 0;
-  }
+.Intro--stacked .IntroPhotoCaption {
+  margin-top: 8px;
+  text-align: center;
+}
 
-  html[dir="rtl"] .Intro .Info .Title,
-  html[dir="rtl"] .Intro .Info .Description,
-  html[dir="rtl"] .Intro .Info .post-description {
-    text-align: right;
+@media (max-width: 500px) {
+  .Intro--stacked .Info .TechIconsBox {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    justify-items: center;
   }
+}
 
-  html[dir="rtl"] .Intro .Info .Title {
-    margin-bottom: 2px;
-  }
-
-  html[dir="rtl"] .Intro .Info .Description,
-  html[dir="rtl"] .Intro .Info .post-description {
-    margin-top: 0;
-    margin-bottom: 8px;
-  }
-
-  html[dir="rtl"] .Intro .Info .TechIconsBox {
-    justify-content: center;
-  }
+/* Keep Pashto and Persian text centered while technology icons remain left-to-right. */
+html[dir="rtl"] .Intro--stacked,
+html[dir="rtl"] .Intro--stacked .Info,
+html[dir="rtl"] .Intro--stacked .Info .Title,
+html[dir="rtl"] .Intro--stacked .Info .Description,
+html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
+  direction: rtl;
+  text-align: center;
 }
