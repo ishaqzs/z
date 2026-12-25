@@ -1,0 +1,70 @@
+---
+permalink: /404.html
+layout: none
+---
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Zarghuna.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh; margin: 0; padding: 24px;
+      display: grid; place-items: center;
+      font-family: system-ui, sans-serif;
+      background: #f7f8fa; color: #20242b;
+    }
+    main {
+      width: min(100%, 620px); padding: 48px 28px;
+      text-align: center; background: #fff;
+      border: 1px solid #e6e8ec; border-radius: 18px;
+    }
+    h1 { margin: 0 0 12px; font-size: clamp(2rem, 7vw, 3rem); }
+    p { margin: 0 0 28px; color: #606875; line-height: 1.8; }
+    a {
+      display: inline-block; padding: 11px 20px; border-radius: 8px;
+      background: #2563eb; color: #fff; text-decoration: none;
+      font-weight: 600;
+    }
+    footer { margin-top: 36px; color: #737b87; font-size: .9rem; }
+    html[lang="ps"] body { font-family: "Vazirmatn", sans-serif; }
+    html[lang="ps"] main { direction: rtl; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #11151b; color: #edf0f5; }
+      main { background: #1b222c; border-color: #303946; }
+      p, footer { color: #aab4c2; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="heading">404 — Page not found</h1>
+    <p id="message">Sorry, the page you requested could not be found.</p>
+    <a id="home" href="/">Go to homepage</a>
+    <footer id="footer">© 2026 Zarghuna.com. All rights reserved.</footer>
+  </main>
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      var isPashto = path === "/ps" || path.indexOf("/ps/") === 0;
+      if (isPashto) {
+        document.documentElement.lang = "ps";
+        document.documentElement.dir = "rtl";
+        document.title = "پاڼه ونه موندل شوه | Zarghuna.com";
+        document.getElementById("heading").textContent = "۴۰۴ — پاڼه ونه موندل شوه";
+        document.getElementById("message").textContent = "بښنه غواړو، هغه پاڼه چې تاسو یې لټوئ ونه موندل شوه.";
+        document.getElementById("home").textContent = "پښتو کورپاڼې ته بېرته ستنېدل";
+        document.getElementById("home").href = "/ps/";
+        document.getElementById("footer").textContent = "©۲۰۲۶ Zarghuna.com - ټول حقونه خوندي دي";
+      }
+    }());
+  </script>
+</body>
+</html>
