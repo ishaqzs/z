@@ -3,12 +3,9 @@ layout: about
 title: کور
 permalink: /ps
 lang: ps
-subtitle: نظرونه په حقیقت اړول
 profile:
   align: right
-  image: Isak_Khan.svg
   image_circular: false
-  more_info: نښان
 news: false
 selected_papers: false
 social: false
