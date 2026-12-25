@@ -1228,7 +1228,16 @@ html[lang="ps"] .post article :is(h1, h2, h3, h4, h5, h6, p, li, blockquote, fig
   unicode-bidi: plaintext;
 }
 
-html[lang="ps"] .post article :is(pre, code, kbd, samp) {
+/* Inline Pashto code (Markdown backticks) should use the page's Vazirmatn font.
+   Fenced/preformatted code remains LTR and monospace. */
+html[lang="ps"] .post article :is(code:not(pre code)) {
+  font-family: "Vazirmatn", sans-serif;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
+}
+
+html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
   direction: ltr;
   text-align: left;
   unicode-bidi: isolate;
