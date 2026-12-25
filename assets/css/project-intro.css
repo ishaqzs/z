@@ -5,6 +5,7 @@
 /* Desktop: icons on the left, centered text, and the large photo on the right. */
 @media (min-width: 1001px) {
   .Intro.Intro--stacked {
+    position: relative;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
     grid-template-areas: "icons info photo";
@@ -16,7 +17,10 @@
   }
 
   .Intro--stacked > .TechIconsBox {
-    grid-area: icons;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc((100% - 48px) / 3.35);
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-start;
@@ -114,7 +118,7 @@
     justify-content: center;
     align-items: center;
     gap: 10px;
-    width: fit-content;
+    width: 100%;
     max-width: 100%;
     margin: 8px auto 16px;
     direction: ltr;
