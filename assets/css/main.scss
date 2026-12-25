@@ -1274,7 +1274,7 @@ html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
   font-weight: 400 !important;
 }
 
-/* Lift the Pashto homepage bio slightly closer to the header. */
-#zarghuna-group-bio {
-  margin-block-start: -2rem;
+/* Lift the Pashto homepage content block, not just the bio paragraph. */
+html[lang="ps"] body .container[role="main"] > .post {
+  margin-top: -2rem !important;
 }
