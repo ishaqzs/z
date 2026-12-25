@@ -46,6 +46,8 @@
 
   .Intro--stacked > .Info {
     grid-area: info;
+    grid-column: 2;
+    grid-row: 1;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -84,8 +86,6 @@
 
   .Intro--stacked > .IntroPhoto {
     display: none;
-    grid-area: photo;
-    display: flex;
     flex-direction: column;
     align-items: flex-end;
     justify-self: end;
