@@ -12,6 +12,7 @@ on:
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - "ps/**/*.svg"
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
