@@ -1,7 +1,7 @@
 {% if site.footer_fixed %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0">
-      {% if page.lang == 'ps' %}
+      {% if page.lang == 'ps' or page.url == '/ps' or page.url contains '/ps/' %}
         ©۲۰۲۶ Zarghuna.com - ټول حقونه خوندي دي
       {% elsif page.lang == 'fa' %}
         ©۲۰۲۶ Zarghuna.com - تمامی حقوق محفوظ است
@@ -28,7 +28,7 @@
     {% endif %}
 
     <div class="container">
-      {% if page.lang == 'ps' %}
+      {% if page.lang == 'ps' or page.url == '/ps' or page.url contains '/ps/' %}
         ©۲۰۲۶ Zarghuna.com - ټول حقونه خوندي دي
       {% elsif page.lang == 'fa' %}
         ©۲۰۲۶ Zarghuna.com - تمامی حقوق محفوظ است
