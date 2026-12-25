@@ -1273,3 +1273,8 @@ html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
   color: var(--global-theme-color) !important;
   font-weight: 400 !important;
 }
+
+/* Lift the Pashto homepage bio slightly closer to the header. */
+#zarghuna-group-bio {
+  margin-block-start: -1rem;
+}
