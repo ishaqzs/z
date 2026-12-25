@@ -17,7 +17,7 @@
 
 .Intro .Info .Title {
   display: block;
-  margin-bottom: 4px;
+  margin: 0 0 2px;
 }
 
 .Intro .Info .TechIconsBox {
@@ -29,7 +29,7 @@
 }
 
 .Intro .Info .Description {
-  margin: 4px 0 8px;
+  margin: 0 0 8px;
   text-align: left;
 }
 
@@ -39,8 +39,8 @@
   }
 
   .Intro .Icon {
-    padding-right: 0px;
-    margin: auto auto 20px auto;
+    padding-right: 0;
+    margin: auto auto 20px;
   }
 
   .Intro .Info .Title {
@@ -54,7 +54,7 @@
   }
 
   .Intro .Info .Description {
-    margin: 4px 0 8px;
+    margin: 0 0 8px;
     text-align: center;
   }
 }
@@ -80,6 +80,7 @@ html[dir="rtl"] .Intro .Info .TechIconsBox {
   direction: ltr;
 }
 
+html[dir="rtl"] .Intro .Info .Title,
 html[dir="rtl"] .Intro .Info .Description,
 html[dir="rtl"] .Intro .Info .post-description {
   direction: rtl;
@@ -91,12 +92,23 @@ html[dir="rtl"] .Intro .Info .post-description {
     padding-left: 0;
   }
 
-  html[dir="rtl"] .Intro .Info .TechIconsBox {
-    justify-content: center;
+  html[dir="rtl"] .Intro .Info .Title,
+  html[dir="rtl"] .Intro .Info .Description,
+  html[dir="rtl"] .Intro .Info .post-description {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .Intro .Info .Title {
+    margin-bottom: 2px;
   }
 
   html[dir="rtl"] .Intro .Info .Description,
   html[dir="rtl"] .Intro .Info .post-description {
-    text-align: right;
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  html[dir="rtl"] .Intro .Info .TechIconsBox {
+    justify-content: center;
   }
 }
