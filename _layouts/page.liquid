@@ -29,7 +29,7 @@ layout: default
 
   <article>
     {% if page.lang == 'ps' %}
-      {{ content | replace: 'زرغونې ګروپ', '<span class="zarghuna-group-highlight" style="color: var(--global-theme-color);">زرغونې ګروپ</span>' }}
+      {{ content | replace: '<code>زرغونې ګروپ</code>', '<span class="zarghuna-group-highlight">زرغونې ګروپ</span>' }}
     {% else %}
       {{ content }}
     {% endif %}
