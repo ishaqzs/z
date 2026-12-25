@@ -7,6 +7,7 @@
 
   <div class="Info">
     <h1 class="Title">{{ include.title }}</h1>
+    <p class="Description post-description" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">{{ include.description }}</p>
     <div class="TechIconsBox">
       {% for icon in include.icons %}
         <img
@@ -24,6 +25,5 @@
         >
       {% endfor %}
     </div>
-    <p class="Description post-description" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">{{ include.description }}</p>
   </div>
 </div>
