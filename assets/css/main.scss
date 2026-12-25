@@ -1243,6 +1243,31 @@ html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
   unicode-bidi: isolate;
 }
 
+/* Mobile-only: set the language, navigation, and search icons/controls to 30px. */
+@media (max-width: 575.98px) {
+  #navbar .language-google-icon,
+  #navbar svg.google-nav-icon {
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+    flex: 0 0 30px !important;
+  }
+
+  #navbar #search-toggle {
+    width: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    max-height: 30px !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
 /* Highlight the Zarghuna Group name with the site's project-intro accent. */
 .zarghuna-group-highlight {
   color: var(--global-theme-color) !important;
