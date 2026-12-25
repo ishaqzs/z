@@ -72,11 +72,6 @@
     max-width: 100%;
     height: auto;
   }
-
-  .Intro--stacked .IntroPhotoCaption {
-    margin-top: 8px;
-    text-align: center;
-  }
 }
 
 /* Keep the existing stacked mobile/tablet layout unchanged. */
@@ -142,11 +137,6 @@
     height: auto;
     margin-inline: auto;
   }
-
-  .Intro--stacked .IntroPhotoCaption {
-    margin-top: 8px;
-    text-align: center;
-  }
 }
 
 /* On narrow phones, center the icons within the full available row. */
@@ -165,6 +155,21 @@
     gap: 10px;
     direction: ltr;
   }
+}
+
+/* Keep the photo caption visually attached to the image on every screen. */
+.Intro--stacked .IntroPhotoCaption {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 2px 0 0;
+  padding: 7px 10px 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.35);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  font-weight: 400;
+  opacity: 0.8;
+  text-align: center;
 }
 
 /* Keep Pashto and Persian text right-to-left without reversing the icon row. */
