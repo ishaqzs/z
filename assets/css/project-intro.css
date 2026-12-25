@@ -54,6 +54,12 @@
     text-align: center;
   }
 
+  /* Enlarge only the Pakhun Khan title on desktop; leave smaller screens unchanged. */
+  .Intro--stacked > .Info .Title--pakhun-khan {
+    font-size: 2em;
+    font-weight: 900;
+  }
+
   .Intro--stacked > .IntroPhoto {
     grid-area: photo;
     display: flex;
