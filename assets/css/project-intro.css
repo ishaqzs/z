@@ -72,18 +72,6 @@
     text-align: right;
   }
 
-  /* Enlarge only the Pakhun Khan title on desktop; leave smaller screens unchanged. */
-  .Intro--stacked > .Info .Title--pakhun-khan {
-    display: block;
-    width: auto;
-    max-width: none;
-    margin: 0 0 4px auto;
-    font-size: clamp(3.5rem, 5vw, 4.5rem) !important;
-    line-height: 1.15;
-    font-weight: 600;
-    white-space: nowrap;
-  }
-
   .Intro--stacked > .IntroPhoto {
     display: none;
     flex-direction: column;
