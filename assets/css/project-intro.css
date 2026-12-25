@@ -157,6 +157,12 @@
   }
 }
 
+/* Reset the nested figure's browser-default 40px side margins. */
+.Intro--stacked > .IntroPhoto > figure {
+  margin: 0;
+  max-width: 100%;
+}
+
 /* Keep the photo caption visually attached to the image on every screen. */
 .Intro--stacked .IntroPhotoCaption {
   box-sizing: border-box;
