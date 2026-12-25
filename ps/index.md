@@ -1,7 +1,7 @@
 ---
 layout: about
 title: کور
-permalink: /ps
+permalink: /ps/
 lang: ps
 subtitle: نظرونه په حقیقت اړول
 profile:
