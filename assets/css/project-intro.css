@@ -30,6 +30,20 @@
     direction: ltr;
   }
 
+  /* Keep the three Pakhun Khan logos together in one desktop row. */
+  .Intro--stacked > .TechIconsBox--pakhun-khan {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .Intro--stacked > .TechIconsBox--pakhun-khan img {
+    flex: 0 1 calc((100% - 16px) / 3);
+    min-width: 0;
+    max-width: calc((100% - 16px) / 3);
+    height: 40px;
+    object-fit: contain;
+  }
+
   .Intro--stacked > .Info {
     grid-area: info;
     width: 100%;
