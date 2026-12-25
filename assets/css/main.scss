@@ -1214,3 +1214,28 @@ html:is([lang="ps"], [lang="fa"]) body textarea {
   }
 }
 
+
+
+/* Pashto pages: render article content right-to-left while preserving LTR code. */
+html[lang="ps"] .post article {
+  direction: rtl;
+  text-align: right;
+}
+
+html[lang="ps"] .post article :is(h1, h2, h3, h4, h5, h6, p, li, blockquote, figcaption, dt, dd, th, td) {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+
+html[lang="ps"] .post article :is(pre, code, kbd, samp) {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+
+/* Highlight the Zarghuna Group name with the site's project-intro accent. */
+.zarghuna-group-highlight {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
