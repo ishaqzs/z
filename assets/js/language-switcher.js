@@ -13,10 +13,7 @@
     ps: {
       label: "پښتو",
       direction: "rtl",
-      company: "زرغونه ګروپ",
-      about: "زموږ په اړه",
       search: "لټون",
-      caption: "نښان",
     },
     no: {
       label: "Norsk",
