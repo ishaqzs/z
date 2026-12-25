@@ -56,6 +56,10 @@
 
   /* Enlarge only the Pakhun Khan title on desktop; leave smaller screens unchanged. */
   .Intro--stacked > .Info .Title--pakhun-khan {
+    box-sizing: border-box;
+    width: 150px;
+    max-width: 100%;
+    margin-inline: auto;
     font-size: 2em;
     font-weight: 900;
   }
