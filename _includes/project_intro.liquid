@@ -1,24 +1,25 @@
 <div class="Intro Intro--stacked" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
+  <div class="TechIconsBox">
+    {% for icon in include.icons %}
+      <img
+        {% if icon.site %}
+          {% if icon.site == 'devicons' %}
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/{{ icon.file }}"
+          {% elsif icon.site == 'skillicons' %}
+            src="https://skillicons.dev/icons?i={{ icon.file }}"
+          {% endif %}
+        {% else %}
+          src="{% if icon.file contains "https://" %}{{ icon.file }}{% else %}{{ icon.file | relative_url }}{% endif %}"
+        {% endif %}
+        width="auto"
+        height="40"
+      >
+    {% endfor %}
+  </div>
+
   <div class="Info">
     <h1 class="Title">{{ include.title }}</h1>
     <p class="Description post-description" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">{{ include.description }}</p>
-    <div class="TechIconsBox">
-      {% for icon in include.icons %}
-        <img
-          {% if icon.site %}
-            {% if icon.site == 'devicons' %}
-              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/{{ icon.file }}"
-            {% elsif icon.site == 'skillicons' %}
-              src="https://skillicons.dev/icons?i={{ icon.file }}"
-            {% endif %}
-          {% else %}
-            src="{% if icon.file contains "https://" %}{{ icon.file }}{% else %}{{ icon.file | relative_url }}{% endif %}"
-          {% endif %}
-          width="auto"
-          height="40"
-        >
-      {% endfor %}
-    </div>
   </div>
 
   {% if include.img %}
