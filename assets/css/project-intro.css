@@ -76,7 +76,7 @@
     margin: 0 auto 4px;
     font-size: clamp(3.5rem, 5vw, 4.5rem) !important;
     line-height: 1.15;
-    font-weight: 900;
+    font-weight: 600;
     white-space: nowrap;
   }
 
