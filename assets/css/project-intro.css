@@ -65,3 +65,41 @@
     grid-template-columns: repeat(5, 1fr);
   }
 }
+
+
+/* RTL project intro: keep the profile image on the right and tech icons on the far side. */
+html[dir="rtl"] .Intro {
+  direction: rtl;
+}
+
+html[dir="rtl"] .Intro .Icon {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+html[dir="rtl"] .Intro .Info .TechIconsBox {
+  float: left;
+  direction: ltr;
+}
+
+html[dir="rtl"] .Intro .Info .Description,
+html[dir="rtl"] .Intro .Info .post-description {
+  direction: rtl;
+  text-align: right;
+}
+
+@media (max-width: 1000px) {
+  html[dir="rtl"] .Intro .Icon {
+    padding-left: 0;
+  }
+
+  html[dir="rtl"] .Intro .Info .TechIconsBox {
+    float: none;
+    justify-content: center;
+  }
+
+  html[dir="rtl"] .Intro .Info .Description,
+  html[dir="rtl"] .Intro .Info .post-description {
+    text-align: right;
+  }
+}
