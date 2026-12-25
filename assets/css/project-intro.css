@@ -74,8 +74,10 @@
     width: 150px;
     max-width: 100%;
     margin-inline: auto;
-    font-size: 2em;
+    font-size: 32px !important;
+    line-height: 1.2;
     font-weight: 900;
+    white-space: nowrap;
   }
 
   .Intro--stacked > .IntroPhoto {
