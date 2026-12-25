@@ -1237,5 +1237,5 @@ html[lang="ps"] .post article :is(pre, code, kbd, samp) {
 /* Highlight the Zarghuna Group name with the site's project-intro accent. */
 .zarghuna-group-highlight {
   color: var(--global-theme-color) !important;
-  font-weight: 600;
+  font-weight: inherit;
 }
