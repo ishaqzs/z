@@ -1,5 +1,5 @@
 <div class="Intro Intro--stacked" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
-  <div class="TechIconsBox{% if include.title == 'پاڅون خان' %} TechIconsBox--pakhun-khan{% endif %}{% if include.title == 'مېرمن زرغونه نورزۍ' %} TechIconsBox--zarghuna-noorzi{% endif %}">
+  <div class="TechIconsBox{% if include.title == 'پاڅون خان' %} TechIconsBox--pakhun-khan{% endif %}{% if page.permalink == '/ps/زرغونه_نورزۍ' %} TechIconsBox--zarghuna-noorzi{% endif %}">
     {% for icon in include.icons %}
       <img
         {% if icon.site %}
