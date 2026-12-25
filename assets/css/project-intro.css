@@ -16,7 +16,8 @@
 }
 
 .Intro .Info .Title {
-  display: inline;
+  display: block;
+  margin-bottom: 4px;
 }
 
 .Intro .Info .TechIconsBox {
@@ -24,12 +25,11 @@
   justify-content: center;
   align-items: center;
   gap: 10px;
-  margin-bottom: 10px;
-  float: right;
+  margin: 8px 0 10px;
 }
 
 .Intro .Info .Description {
-  margin-top: 20px;
+  margin: 4px 0 8px;
   text-align: left;
 }
 
@@ -49,12 +49,12 @@
   }
 
   .Intro .Info .TechIconsBox {
-    float: none;
-    margin: 20px 0;
+    justify-content: center;
+    margin: 8px 0 10px;
   }
 
   .Intro .Info .Description {
-    margin-top: 50px;
+    margin: 4px 0 8px;
     text-align: center;
   }
 }
@@ -66,8 +66,7 @@
   }
 }
 
-
-/* RTL project intro: keep the profile image on the right and tech icons on the far side. */
+/* RTL project intro: keep the profile image on the right and tech icons below the description. */
 html[dir="rtl"] .Intro {
   direction: rtl;
 }
@@ -78,7 +77,6 @@ html[dir="rtl"] .Intro .Icon {
 }
 
 html[dir="rtl"] .Intro .Info .TechIconsBox {
-  float: left;
   direction: ltr;
 }
 
@@ -94,7 +92,6 @@ html[dir="rtl"] .Intro .Info .post-description {
   }
 
   html[dir="rtl"] .Intro .Info .TechIconsBox {
-    float: none;
     justify-content: center;
   }
 
