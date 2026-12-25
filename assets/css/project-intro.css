@@ -151,9 +151,14 @@
 
 @media (max-width: 500px) {
   .Intro--stacked > .TechIconsBox {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    justify-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+    margin: 8px auto 16px;
+    gap: 10px;
   }
 }
 
