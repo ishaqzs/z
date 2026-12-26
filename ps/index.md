@@ -15,7 +15,10 @@ social: false
 
 [Affiliations](https://alshedivat.github.io/al-folio/#). Address. Contacts. Motto. Etc.
 
-<img class="ps-profile-image" src="https://alshedivat.github.io/al-folio/assets/img/prof_pic.jpg?v=974957d202f671e4fa6700c04e68deae" alt="Profile picture">
+<figure class="ps-profile-figure">
+  <img class="ps-profile-image" src="https://alshedivat.github.io/al-folio/assets/img/prof_pic.jpg?v=974957d202f671e4fa6700c04e68deae" alt="د مشرتابه رسمي نښان">
+  <figcaption>د مشرتابه رسمي نښان</figcaption>
+</figure>
 
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com/). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
