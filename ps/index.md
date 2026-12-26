@@ -22,7 +22,7 @@ social: false
 </style>
 
 <div style="width: 100%; max-width: 680px; margin: 0 auto;">
-  <img src="{{ '/زرغونه.svg' | relative_url }}" alt="زرغونه ګروپ" style="display: block; width: 100%; height: auto;">
+  <img src="{{ '/زرغونه.svg' | relative_url }}" alt="زرغونه ګروپ" style="display: block; width: 100%; height: auto; transform: translateY(-2px);">
 </div>
 
 <p style="text-align: center; font-weight: 136; font-size: 17px;">نظرونه حقيقت کول</p>
