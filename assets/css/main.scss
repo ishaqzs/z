@@ -1281,36 +1281,31 @@ html[lang="ps"] body .container[role="main"] > .post {
 }
 
 
-/* Keep the Pashto homepage profile image compact on desktop and responsive on small screens. */
-html[lang="ps"] .post article img.ps-profile-image {
-  display: block;
-  width: 100%;
-  max-width: 240px;
-  height: auto;
-  object-fit: contain;
-}
-
-
-/* Center the Pashto homepage image and its caption independently of text direction. */
+/* Keep the Pashto homepage profile image small and centered on every screen. */
 html[lang="ps"] .post article figure.ps-profile-figure {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   width: 100%;
+  max-width: 100%;
   margin: 1.25rem auto 1.5rem;
   padding: 0;
   text-align: center;
   direction: ltr;
+  box-sizing: border-box;
 }
 
 html[lang="ps"] .post article figure.ps-profile-figure img.ps-profile-image {
-  display: block;
-  width: 100%;
-  max-width: 240px;
-  height: auto;
-  margin: 0 auto;
+  display: block !important;
+  width: 180px !important;
+  min-width: 0 !important;
+  max-width: 180px !important;
+  height: auto !important;
+  max-height: 240px;
+  margin: 0 auto !important;
   object-fit: contain;
+  box-sizing: border-box;
 }
 
 html[lang="ps"] .post article figure.ps-profile-figure figcaption {
