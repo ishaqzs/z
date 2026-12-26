@@ -23,3 +23,9 @@ social: false
 <p style="direction: rtl; text-align: center; max-width: 900px; margin-inline: auto;">
   <span class="zarghuna-group-highlight">زرغونه ګروپ</span> په بېلابېلو برخو کې سوداګریز فعالیتونه ترسره کوي. زموږ د ځانګړتیاوو یوه مهمه برخه د کوشنیو او د پامه غورځول سوو کاروبارونو په سترو او بریالیو سوداګریزو بنسټونو بدلول دي. موږ د هغو ناولده، کوشنیو او شاته پاته کاروبارو سره د مالي ملاتړ، د کاروبار د پراختیا او پر نړیوال معیار د برابرېدو په برخو کې مرسته کوو چې د پراخېدو وړتیا لري، خو تر اوسه ورته سمه پاملرنه نه ده سوې. پر دې سربېره، زموږ یوه ځانګړې او نیمه‌خپلواکه څانګه هم سته، چې د هغه تکړه او په کار پوه کس لاس‌نیوی کوي چې د خپل نظر په حقیقت بدلولو دپاره مالي ملاتړ ته اړتیا لري. د زرغونه ګروپ تګلاره پر عملي کار او خلکو ته د ګټې رسولو باندې ولاړه ده.
 </p>
+
+<div class="links" dir="rtl" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; margin: 1.5rem auto 0;">
+  <a href="/ps/about" class="btn btn-sm z-depth-0" role="button">زموږ په اړه</a>
+  <a href="/ps/پروژې" class="btn btn-sm z-depth-0" role="button">پروژې</a>
+  <a href="/ps/people" class="btn btn-sm z-depth-0" role="button">خلک</a>
+</div>
