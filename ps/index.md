@@ -15,7 +15,7 @@ social: false
 
 [Affiliations](https://alshedivat.github.io/al-folio/#). Address. Contacts. Motto. Etc.
 
-![prof_pic.jpg](https://alshedivat.github.io/al-folio/assets/img/prof_pic.jpg?v=974957d202f671e4fa6700c04e68deae)
+<img class="ps-profile-image" src="https://alshedivat.github.io/al-folio/assets/img/prof_pic.jpg?v=974957d202f671e4fa6700c04e68deae" alt="Profile picture">
 
 555 your office number
 
