@@ -1279,3 +1279,13 @@ html[lang="ps"] body .container[role="main"] > .post {
   margin-top: -2rem !important;
   transform: none !important;
 }
+
+
+/* Keep the Pashto homepage profile image compact on desktop and responsive on small screens. */
+html[lang="ps"] .post article img.ps-profile-image {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  object-fit: contain;
+}
