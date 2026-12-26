@@ -1275,7 +1275,7 @@ html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
 }
 
 /* Keep the Pashto homepage title and content below the desktop wordmark. */
-html[lang="ps"] body .container[role="main"] > .post {
+html[lang="ps"] body .container[role="main"]:has(> .post article figure.ps-profile-figure) > .post {
   margin-top: -2rem !important;
   transform: none !important;
 }
