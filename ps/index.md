@@ -42,7 +42,7 @@ social: false
 
 <h1 class="ps-main-title" style="text-align: center; font-weight: 100; font-size: 100px;">زرغونه ګروپ</h1>
 
-<p style="text-align: center;">نظرونه حقيقت کول</p>
+<p style="text-align: center; font-weight: 136; font-size: 17px;">نظرونه حقيقت کول</p>
 
 <figure class="ps-profile-figure">
   <img class="ps-profile-image" src="{{ '/assets/img/Isak_Khan.svg' | relative_url }}" alt="د مشرتابه رسمي نښان">
