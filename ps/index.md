@@ -11,6 +11,20 @@ selected_papers: false
 social: false
 ---
 
+<style>
+  @media (min-width: 576px) {
+    .ps-profile-figure {
+      display: none !important;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    .ps-profile-figure {
+      display: flex !important;
+    }
+  }
+</style>
+
 <h1 style="text-align: center;">زرغونه ګروپ</h1>
 
 <p style="text-align: center;">نظرونه حقيقت کول</p>
