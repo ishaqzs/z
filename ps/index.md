@@ -25,7 +25,7 @@ social: false
   <img src="{{ '/زرغونه.svg' | relative_url }}" alt="زرغونه ګروپ" style="display: block; width: 100%; height: auto;">
 </div>
 
-<p style="text-align: center; font-weight: 136; font-size: 17px;">نظرونه حقيقت کول</p>
+<p style="text-align: center; font-weight: 200; font-size: 20px;">نظرونه حقيقت کول</p>
 
 
 
