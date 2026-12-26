@@ -1274,7 +1274,8 @@ html[lang="ps"] .post article :is(pre, pre code, kbd, samp) {
   font-weight: 400 !important;
 }
 
-/* Lift the Pashto homepage content block, not just the bio paragraph. */
+/* Lift the Pashto homepage content block another 2 cm from its current position. */
 html[lang="ps"] body .container[role="main"] > .post {
   margin-top: -2rem !important;
+  transform: translateY(-2cm);
 }
