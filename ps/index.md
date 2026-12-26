@@ -23,6 +23,14 @@ social: false
       display: flex !important;
     }
   }
+
+  .links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
 </style>
 
 <h1 style="text-align: center;">زرغــونه ګــروپ</h1>
