@@ -1289,3 +1289,39 @@ html[lang="ps"] .post article img.ps-profile-image {
   height: auto;
   object-fit: contain;
 }
+
+
+/* Center the Pashto homepage image and its caption independently of text direction. */
+html[lang="ps"] .post article figure.ps-profile-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 1.25rem auto 1.5rem;
+  padding: 0;
+  text-align: center;
+  direction: ltr;
+}
+
+html[lang="ps"] .post article figure.ps-profile-figure img.ps-profile-image {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+html[lang="ps"] .post article figure.ps-profile-figure figcaption {
+  display: block;
+  width: 100%;
+  margin: 0.45rem 0 0;
+  color: var(--global-text-color);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  font-style: italic;
+  text-align: center;
+  direction: rtl;
+  unicode-bidi: plaintext;
+}
