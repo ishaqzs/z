@@ -35,7 +35,7 @@ social: false
 </figure>
 
 <section class="ps-editorial-layout" aria-label="د زرغونه ګروپ پېژندنه">
-  <div class="ps-editorial-objects" aria-hidden="true">
+  <div class="ps-editorial-objects" aria-hidden="true" role="img" aria-label="د زرغونه ګروپ د تورو درې رنګه مکعبونه">
     <span class="ps-letter-cube cube-one">ز</span>
     <span class="ps-letter-cube cube-two">ګ</span>
     <span class="ps-letter-cube cube-three">ر</span>
