@@ -39,7 +39,7 @@ social: false
 </p>
 
 <div class="links" dir="rtl" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; margin: 1.5rem auto 0;">
-  <a href="/ps/about" class="btn btn-sm z-depth-0" role="button">زموږ په اړه</a>
+  <a href="/" class="btn btn-sm z-depth-0" role="button">زموږ په اړه</a>
   <a href="/ps/پروژې" class="btn btn-sm z-depth-0" role="button">پروژې</a>
-  <a href="/ps/people" class="btn btn-sm z-depth-0" role="button">خلک</a>
+  <a href="/ps/زرغونه_بنسټ" class="btn btn-sm z-depth-0" role="button">زرغونه بنسټ</a>
 </div>
