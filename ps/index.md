@@ -11,9 +11,9 @@ selected_papers: false
 social: false
 ---
 
-# زرغونه ګروپ
+<h1 style="text-align: center;">زرغونه ګروپ</h1>
 
-نظرونه حقيقت کول
+<p style="text-align: center;">نظرونه حقيقت کول</p>
 
 <figure class="ps-profile-figure">
   <img class="ps-profile-image" src="{{ '/assets/img/Isak_Khan.svg' | relative_url }}" alt="د مشرتابه رسمي نښان">
