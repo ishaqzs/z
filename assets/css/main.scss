@@ -1320,3 +1320,11 @@ html[lang="ps"] .post article figure.ps-profile-figure figcaption {
   direction: rtl;
   unicode-bidi: plaintext;
 }
+
+
+/* On the Pashto homepage, keep the emblem for phone layouts but hide it on desktop. */
+@media (min-width: 1001px) {
+  html[lang="ps"] .post article figure.ps-profile-figure {
+    display: none !important;
+  }
+}
