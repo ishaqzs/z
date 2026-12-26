@@ -33,7 +33,7 @@ social: false
   }
 </style>
 
-<h1 style="text-align: center;">زرغــونه ګــروپ</h1>
+<h1 style="text-align: center; font-weight: 100; font-size: 100px;">زرغونه ګروپ</h1>
 
 <p style="text-align: center;">نظرونه حقيقت کول</p>
 
