@@ -1330,134 +1330,194 @@ html[lang="ps"] .post article figure.ps-profile-figure figcaption {
 }
 
 
-/* Pashto homepage editorial composition, inspired by ABC.xyz's airy layout.
-   Only the homepage article's new content wrapper is affected. */
+
+/* ABC.xyz-inspired editorial recreation: quiet white space, narrow story column,
+   and individually suspended alphabet blocks. Pashto homepage content only. */
 html[lang="ps"] .post article .ps-editorial-layout {
-  direction: rtl;
+  direction: ltr;
   display: grid;
-  grid-template-columns: minmax(230px, 0.9fr) minmax(320px, 1.1fr);
-  grid-template-areas: "objects story";
+  grid-template-columns: minmax(330px, 0.82fr) minmax(420px, 1.18fr);
   align-items: center;
-  column-gap: clamp(2rem, 7vw, 7rem);
-  max-width: 1080px;
-  min-height: 430px;
-  margin: 1.5rem auto 3rem;
-  padding: clamp(1rem, 3vw, 2.25rem) clamp(0.5rem, 2vw, 1.5rem);
+  column-gap: clamp(3rem, 8vw, 9rem);
+  width: 100%;
+  max-width: 1120px;
+  min-height: 500px;
+  margin: 2.25rem auto 4rem;
+  padding: 1rem clamp(0.5rem, 2vw, 1.5rem);
   box-sizing: border-box;
+  background: #fff;
 }
 html[lang="ps"] .post article .ps-editorial-story {
-  grid-area: story;
-  max-width: 560px;
-  justify-self: end;
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  max-width: 470px;
+  justify-self: start;
+  direction: rtl;
   text-align: right;
 }
 html[lang="ps"] .post article .ps-editorial-story p {
   margin: 0;
-  color: var(--global-text-color);
-  font-size: clamp(1.08rem, 1.35vw, 1.28rem);
+  color: #222;
+  font-size: 1.08rem;
   font-weight: 400;
-  line-height: 2.15;
+  line-height: 1.95;
   text-align: right;
   unicode-bidi: plaintext;
 }
 html[lang="ps"] .post article .ps-editorial-story .zarghuna-group-highlight {
-  font-weight: 600 !important;
+  color: #d93025 !important;
+  font-weight: 500 !important;
 }
 html[lang="ps"] .post article .ps-editorial-story .links {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
-  gap: 0.65rem 1.4rem;
-  margin: 2rem 0 0 !important;
+  gap: 1rem 1.5rem;
+  margin: 1.7rem 0 0 !important;
 }
 html[lang="ps"] .post article .ps-editorial-story .links .btn {
-  padding: 0.3rem 0;
+  padding: 0.2rem 0;
   border: 0;
-  border-bottom: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid transparent;
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  color: var(--global-text-color);
-  font-size: 0.95rem;
-  transition: color 160ms ease, border-color 160ms ease;
+  color: #d93025;
+  font-size: 0.94rem;
+  font-weight: 500;
 }
 html[lang="ps"] .post article .ps-editorial-story .links .btn:hover,
 html[lang="ps"] .post article .ps-editorial-story .links .btn:focus {
-  color: var(--global-theme-color);
-  border-bottom-color: var(--global-theme-color);
+  border-bottom-color: #d93025;
+  color: #b3261e;
   box-shadow: none;
 }
 html[lang="ps"] .post article .ps-editorial-objects {
-  grid-area: objects;
+  grid-column: 2;
+  grid-row: 1;
   position: relative;
-  width: min(100%, 390px);
-  height: 330px;
-  justify-self: center;
+  width: 100%;
+  max-width: 560px;
+  height: 430px;
+  justify-self: end;
+  perspective: 1100px;
   direction: ltr;
 }
 html[lang="ps"] .post article .ps-letter-cube {
   position: absolute;
   display: grid;
   place-items: center;
-  width: clamp(76px, 8vw, 112px);
-  aspect-ratio: 1;
+  width: 104px;
+  height: 104px;
+  box-sizing: border-box;
   color: #fff;
   font-family: "Vazirmatn", sans-serif;
-  font-size: clamp(2.5rem, 4vw, 4rem);
-  font-weight: 600;
+  font-size: 3rem;
+  font-weight: 500;
   line-height: 1;
-  border-radius: 3px;
-  background: linear-gradient(145deg, #4c8df5 0%, #2467d6 100%);
-  box-shadow: 8px 12px 20px rgba(31, 55, 90, 0.16), inset 0 1px 0 rgba(255,255,255,.3);
-  transform: rotate(-8deg);
+  background: #4285f4;
+  border-radius: 2px;
+  box-shadow: 14px 18px 26px rgba(30, 42, 58, .13);
+  transform-style: preserve-3d;
 }
 html[lang="ps"] .post article .ps-letter-cube::before {
   content: "";
   position: absolute;
   inset: 0;
-  border: 1px solid rgba(255,255,255,.2);
-  pointer-events: none;
+  transform: translateZ(-13px) translate(13px, 13px);
+  background: #dce6f5;
+  border-radius: 2px;
+  z-index: -1;
 }
-html[lang="ps"] .post article .ps-letter-cube.cube-one { top: 8%; left: 12%; }
+html[lang="ps"] .post article .ps-letter-cube::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 8px;
+  width: 14px;
+  height: calc(100% - 8px);
+  transform: skewY(45deg);
+  transform-origin: left top;
+  background: #285eaa;
+  filter: brightness(.92);
+}
+html[lang="ps"] .post article .ps-letter-cube.cube-one {
+  top: 8%;
+  left: 18%;
+  width: 116px;
+  height: 116px;
+  background: #4285f4;
+  transform: rotate(-9deg) rotateY(-12deg);
+}
+html[lang="ps"] .post article .ps-letter-cube.cube-one::before { background: #d5e3fa; }
+html[lang="ps"] .post article .ps-letter-cube.cube-one::after { background: #2d65b5; }
 html[lang="ps"] .post article .ps-letter-cube.cube-two {
-  top: 39%; right: 8%;
-  width: clamp(66px, 7vw, 94px);
-  color: #454b55;
-  background: linear-gradient(145deg, #fff 0%, #e9edf3 100%);
-  box-shadow: 7px 10px 18px rgba(30, 45, 65, .13), inset 0 1px 0 #fff;
-  transform: rotate(9deg);
+  top: 38%;
+  right: 5%;
+  width: 88px;
+  height: 88px;
+  color: #e94235;
+  background: #f5f5f5;
+  font-size: 2.5rem;
+  transform: rotate(8deg) rotateY(10deg);
 }
+html[lang="ps"] .post article .ps-letter-cube.cube-two::before { background: #e5e5e5; }
+html[lang="ps"] .post article .ps-letter-cube.cube-two::after { background: #c9c9c9; }
 html[lang="ps"] .post article .ps-letter-cube.cube-three {
-  bottom: 2%; left: 28%;
-  width: clamp(58px, 6vw, 82px);
+  bottom: 3%;
+  left: 39%;
+  width: 76px;
+  height: 76px;
   color: #fff;
-  background: linear-gradient(145deg, #e36a56 0%, #c94c3b 100%);
-  box-shadow: 7px 10px 18px rgba(90, 40, 35, .15), inset 0 1px 0 rgba(255,255,255,.25);
-  transform: rotate(6deg);
+  background: #34a853;
+  font-size: 2.2rem;
+  transform: rotate(7deg) rotateY(-10deg);
 }
+html[lang="ps"] .post article .ps-letter-cube.cube-three::before { background: #d6eadb; }
+html[lang="ps"] .post article .ps-letter-cube.cube-three::after { background: #21833d; }
 @media (max-width: 767.98px) {
   html[lang="ps"] .post article .ps-editorial-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "objects" "story";
-    row-gap: 1.25rem;
     min-height: 0;
-    margin-block: 1rem 2rem;
-    padding-inline: 0.25rem;
+    row-gap: 1rem;
+    margin: 1rem auto 2.5rem;
+    padding: 0 0.25rem;
   }
   html[lang="ps"] .post article .ps-editorial-objects {
-    width: min(100%, 300px);
-    height: 230px;
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: center;
+    width: min(100%, 350px);
+    height: 260px;
+  }
+  html[lang="ps"] .post article .ps-letter-cube.cube-one {
+    top: 2%;
+    left: 12%;
+    width: 88px;
+    height: 88px;
+  }
+  html[lang="ps"] .post article .ps-letter-cube.cube-two {
+    top: 37%;
+    right: 8%;
+    width: 70px;
+    height: 70px;
+  }
+  html[lang="ps"] .post article .ps-letter-cube.cube-three {
+    bottom: 0;
+    left: 42%;
+    width: 62px;
+    height: 62px;
   }
   html[lang="ps"] .post article .ps-editorial-story {
+    grid-column: 1;
+    grid-row: 2;
     max-width: 100%;
     justify-self: stretch;
   }
   html[lang="ps"] .post article .ps-editorial-story p {
-    font-size: 1.02rem;
-    line-height: 2;
-  }
-  html[lang="ps"] .post article .ps-editorial-story .links {
-    margin-top: 1.35rem !important;
+    font-size: 1rem;
+    line-height: 1.9;
   }
 }
 @media (prefers-reduced-motion: reduce) {
