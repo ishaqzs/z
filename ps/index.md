@@ -25,7 +25,7 @@ social: false
   }
 </style>
 
-<h1 style="text-align: center;">زرغــــونه ګــــروپ</h1>
+<h1 style="text-align: center;">زرغــونه ګــروپ</h1>
 
 <p style="text-align: center;">نظرونه حقيقت کول</p>
 
