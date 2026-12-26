@@ -216,3 +216,18 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
     text-align: center;
   }
 }
+
+
+/* Desktop only: move the complete project intro below the site header.
+   The mobile/tablet layout is intentionally left unchanged. */
+@media (min-width: 1001px) {
+  .post-header:has(> .Intro.Intro--stacked) {
+    padding-block-start: 2.5rem;
+    clear: both;
+  }
+
+  .post-header > .Intro.Intro--stacked {
+    position: relative;
+    margin-block-start: 0;
+  }
+}
