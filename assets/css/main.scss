@@ -1322,9 +1322,9 @@ html[lang="ps"] .post article figure.ps-profile-figure figcaption {
 }
 
 
-/* On the Pashto homepage, keep the emblem for phone layouts but hide it on desktop. */
-@media (min-width: 1001px) {
-  html[lang="ps"] .post article figure.ps-profile-figure {
+/* Hide the Pashto homepage emblem above phone width; keep it on phones. */
+@media (min-width: 768px) {
+  figure.ps-profile-figure {
     display: none !important;
   }
 }
