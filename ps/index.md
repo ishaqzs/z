@@ -24,6 +24,13 @@ social: false
     }
   }
 
+  @media (max-width: 575.98px) {
+    .ps-main-title {
+      font-size: 80px !important;
+      white-space: nowrap;
+    }
+  }
+
   .links {
     display: flex;
     justify-content: center;
@@ -33,7 +40,7 @@ social: false
   }
 </style>
 
-<h1 style="text-align: center; font-weight: 100; font-size: 100px;">زرغونه ګروپ</h1>
+<h1 class="ps-main-title" style="text-align: center; font-weight: 100; font-size: 100px;">زرغونه ګروپ</h1>
 
 <p style="text-align: center;">نظرونه حقيقت کول</p>
 
