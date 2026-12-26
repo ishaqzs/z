@@ -222,7 +222,8 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
    so changing the nested .post margin can collapse and produce no visible movement. */
 @media (min-width: 1001px) {
   .container[role="main"]:has(> .post > .post-header > .Intro.Intro--stacked) {
-    padding-block-start: 1rem !important;
+    margin-block-start: 0 !important;
+    padding-block-start: 0 !important;
   }
 }
 
