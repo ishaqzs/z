@@ -218,16 +218,16 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
 }
 
 
-/* Desktop only: move the complete project intro below the site header.
-   The mobile/tablet layout is intentionally left unchanged. */
+/* Add space above the entire intro so it clears the fixed desktop header. */
 @media (min-width: 1001px) {
-  .post-header:has(> .Intro.Intro--stacked) {
-    padding-block-start: 2.5rem;
-    clear: both;
+  .post:has(> .post-header > .Intro.Intro--stacked) {
+    margin-block-start: 3rem !important;
   }
+}
 
-  .post-header > .Intro.Intro--stacked {
-    position: relative;
-    margin-block-start: 0;
+/* On phones, add only a very small amount of breathing room above the intro. */
+@media (max-width: 1000px) {
+  .post:has(> .post-header > .Intro.Intro--stacked) {
+    margin-block-start: 0.4rem !important;
   }
 }
