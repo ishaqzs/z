@@ -218,16 +218,17 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
 }
 
 
-/* Add space above the entire intro so it clears the fixed desktop header. */
+/* Move the main content container itself: the intro sits inside its first child,
+   so changing the nested .post margin can collapse and produce no visible movement. */
 @media (min-width: 1001px) {
-  .post:has(> .post-header > .Intro.Intro--stacked) {
-    margin-block-start: 3rem !important;
+  .container[role="main"]:has(> .post > .post-header > .Intro.Intro--stacked) {
+    padding-block-start: 3rem !important;
   }
 }
 
-/* On phones, add only a very small amount of breathing room above the intro. */
+/* Preserve the stacked phone layout and add only a tiny top offset. */
 @media (max-width: 1000px) {
-  .post:has(> .post-header > .Intro.Intro--stacked) {
-    margin-block-start: 0.4rem !important;
+  .container[role="main"]:has(> .post > .post-header > .Intro.Intro--stacked) {
+    padding-block-start: 0.4rem !important;
   }
 }
