@@ -32,8 +32,11 @@ social: false
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    color: var(--global-theme-color);
     text-decoration: none;
+  }
+
+  .links .leadership-dropdown-toggle::after {
+    display: none;
   }
 
   .links .leadership-dropdown-toggle .submenu-chevron {
