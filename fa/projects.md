@@ -4,6 +4,7 @@ title: پروژه‌ها
 permalink: /fa/پروژه‌ها
 description: مجموعه‌ای رو به گسترش از ابتکارها و پروژه‌های ما.
 lang: fa
+search: true
 nav: true
 nav_order: 3
 display_categories: [work, fun]
