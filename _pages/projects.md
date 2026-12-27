@@ -2,6 +2,8 @@
 layout: page
 title: Projects
 permalink: /projects
+lang: en
+search: true
 description: A growing collection of your cool projects.
 nav: true
 nav_order: 3
