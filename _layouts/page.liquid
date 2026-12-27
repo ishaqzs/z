@@ -30,7 +30,7 @@ layout: default
     {% endif %}
   </header>
 
-  <article>
+  <article{% if page.lang == 'fa' %} dir="rtl"{% endif %}>
     {% if page.lang == 'ps' %}
       {{ content | replace: '<code>زرغونې ګروپ</code>', '<span class="zarghuna-group-highlight">زرغونې ګروپ</span>' }}
     {% else %}
