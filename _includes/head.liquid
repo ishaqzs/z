@@ -64,10 +64,10 @@
 {% endif %}
 
 {% if page.lang == 'ps' %}
-  <!-- Keep the existing working Pashto icon setup unchanged. -->
-  <link rel="icon" type="image/png" sizes="180x180" href="{{ '/apple-touch-icon.png?v=4' | relative_url }}">
-  <link rel="shortcut icon" type="image/png" href="{{ '/apple-touch-icon.png?v=4' | relative_url }}">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png?v=4' | relative_url }}">
+  <!-- Use the existing Zarghuna SVG for the Pashto browser tab and touch icon. -->
+  <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
+  <link rel="shortcut icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
 {% elsif page.lang == 'fa' %}
   <!-- Persian pages use the existing Zarghuna SVG icon. -->
   <link rel="icon" type="image/svg+xml" href="{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}">
