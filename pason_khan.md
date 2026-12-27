@@ -2,7 +2,9 @@
 layout: page
 permalink: /pason_khan
 title: Pason Khan
-description: Member of the leadership team at Zarghuna Group.
+description: Founder and leader of Zarghuna Group.
+caption: Kandahar, the homeland of Pason Khan.
+img: https://upload.wikimedia.org/wikipedia/commons/1/11/Nomads_in_Kandahar_province.jpg
 lang: en
 search: true
 nav: false
@@ -11,4 +13,4 @@ category: work
 project_intro: true
 ---
 
-Pason Khan is a member of the leadership team at Zarghuna Group. This page introduces him and outlines his role in the group. Further information about his work and contributions will be added as it becomes available.
+Pason Khan is the founder and leader of Zarghuna Group. He was born and raised in the Arghandab District of Kandahar Province, Afghanistan. He also leads the Afghan Wakhan Public Affairs Committee (TAWPAC), an IT company, and the Yakdam Foundation.
