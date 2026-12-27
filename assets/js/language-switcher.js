@@ -110,22 +110,19 @@
   }
 
   function initializeLanguageSwitcher() {
-    const isEnglishPath = /^\/en(?:\/|$)/.test(window.location.pathname);
     const isPashtoPath = /^\/ps(?:\/|$)/.test(window.location.pathname);
     const isPersianPath = /^\/fa(?:\/|$)/.test(window.location.pathname);
     const isNorwegianPath =
       window.location.pathname === "/no" || window.location.pathname.startsWith("/no/");
     const isChinesePath =
       window.location.pathname === "/zh" || window.location.pathname.startsWith("/zh/");
-    const isRegionalPath = isEnglishPath || isPashtoPath || isPersianPath || isNorwegianPath || isChinesePath;
+    const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath || isChinesePath;
     let selected = "en";
 
     try {
       const params = new URLSearchParams(window.location.search);
-      selected = isEnglishPath
-        ? "en"
-        : isPashtoPath
-          ? "ps"
+      selected = isPashtoPath
+        ? "ps"
         : isPersianPath
           ? "fa"
           : isNorwegianPath
@@ -183,8 +180,8 @@
           window.location.assign("/zh");
           return;
         }
-        if (nextLanguage === "en" && isRegionalPath && !isEnglishPath) {
-          window.location.assign("/en");
+        if (nextLanguage === "en" && isRegionalPath) {
+          window.location.assign("/");
           return;
         }
         applyLanguage(nextLanguage);
