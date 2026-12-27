@@ -56,7 +56,7 @@ social: false
   }
 </style>
 
-<div style="width: 80%; max-width: 600px; margin: -47px auto 0;">
+<div style="width: 80%; max-width: 600px; margin: 0 auto;">
   <img src="{{ '/زرغونه.svg' | relative_url }}" alt="زرغونه ګروپ" style="display: block; width: 100%; height: auto;">
 </div>
 
