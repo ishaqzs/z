@@ -270,9 +270,32 @@ plugins:
   - jemoji
 
 # Sitemap settings
+# Keep the sitemap focused on the active English, Persian, and Pashto site.
 defaults:
   - scope:
       path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: "no"
+    values:
+      sitemap: false
+  - scope:
+      path: "zh"
+    values:
+      sitemap: false
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      sitemap: false
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      sitemap: false
+  - scope:
+      path: "_pages/dropdown.md"
     values:
       sitemap: false
 
