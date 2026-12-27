@@ -1,6 +1,6 @@
 {% if site.search_enabled %}
   <script type="module" src="{{ '/assets/js/search/ninja-keys.min.js' | relative_url | bust_file_cache }}"></script>
-  <ninja-keys hideBreadcrumbs noAutoLoadMdIcons {% if page.lang == 'ps' %}dir="rtl" style="direction: rtl; text-align: right;" placeholder="د پلټنې دپاره دلته وليکئ"{% else %}placeholder="Type to start searching"{% endif %}></ninja-keys>
+  <ninja-keys hideBreadcrumbs noAutoLoadMdIcons {% if page.lang == 'ps' or page.lang == 'fa' %}dir="rtl" style="direction: rtl; text-align: right;"{% endif %}{% if page.lang == 'ps' %}placeholder="د پلټنې دپاره دلته وليکئ"{% elsif page.lang == 'fa' %}placeholder="برای جست‌وجو تایپ کنید"{% else %}placeholder="Type to start searching"{% endif %}></ninja-keys>
   <script>
     let searchTheme = determineComputedTheme();
     const ninjaKeys = document.querySelector('ninja-keys');
@@ -26,11 +26,11 @@
 
     // add the home and posts menu items
     ninja.data = [
-      {%- if page.lang == 'ps' -%}
-        {%- assign pashto_search_pages = site.pages | where: "lang", "ps" | where: "search", true | sort: "title" -%}
-        {%- for p in pashto_search_pages -%}
+      {%- if page.lang == 'ps' or page.lang == 'fa' -%}
+        {%- assign regional_search_pages = site.pages | where: "lang", page.lang | where: "search", true | sort: "title" -%}
+        {%- for p in regional_search_pages -%}
           {
-            id: "ps-{{ p.permalink }}",
+            id: "{{ page.lang }}-{{ p.permalink }}",
             title: "{{ p.title | strip_html | strip_newlines | escape | strip }}",
             description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
             handler: () => {
