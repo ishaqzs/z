@@ -2,19 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ideas Into Reality
 lang: en
 search: true
 
-profile:
-  align: right
-  image: Isak_Khan.svg
-  image_circular: false # crops the image to make it circular
-  more_info: logo
-
-news: false # hide demo news section
-selected_papers: false # hide demo selected publications section
-social: false # hide social icons and contact note
+hide_header: true
+news: false
+selected_papers: false
+social: false
 ---
 
 <div style="width: 80%; max-width: 600px; margin: 0 auto;">
