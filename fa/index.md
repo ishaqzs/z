@@ -3,7 +3,7 @@ layout: about
 title: خانه
 permalink: /fa
 lang: fa
-subtitle: اندیشه‌ها را به واقعیت تبدیل کنیم
+subtitle: تبدیل اندیشه به واقعیت
 profile:
   align: right
   image_circular: false
@@ -61,7 +61,7 @@ social: false
   <img src="{{ '/زرغونه.svg' | relative_url }}" alt="گروه زرغونه" style="display: block; width: 100%; height: auto;">
 </div>
 
-<p style="text-align: center; font-weight: 300; font-size: 19px;"><span class="zarghuna-group-highlight">اندیشه‌ها را به واقعیت تبدیل کنیم</span></p>
+<p style="text-align: center; font-weight: 300; font-size: 19px;"><span class="zarghuna-group-highlight">تبدیل اندیشه به واقعیت</span></p>
 
 <p dir="rtl" style="font-weight: 300; font-size: 20px;">
   <span class="zarghuna-group-highlight" style="font-weight: 100; font-size: 30px; color: #008000 !important;">گروه زرغونه</span> در حوزه‌های گوناگون فعالیت‌های تجاری انجام می‌دهد. یکی از ویژگی‌های اصلی ما تبدیل کسب‌وکارهای کوچک و کم‌توجه‌شده به بنگاه‌های تجاری بزرگ و موفق است.<span style="display: block;">ما از کسب‌وکارهای نوپا، کوچک و کمتر برخوردار که ظرفیت رشد دارند، اما تاکنون توجه شایسته‌ای دریافت نکرده‌اند، از طریق پشتیبانی مالی، توسعه کسب‌وکار و هم‌سطح‌سازی با معیارهای بین‌المللی حمایت می‌کنیم.</span><span style="display: block;">افزون بر این، شاخه‌ای ویژه و نیمه‌مستقل داریم که از افراد توانمند و متخصصی که برای تبدیل ایده خود به واقعیت به پشتیبانی مالی نیاز دارند، حمایت می‌کند. راهبرد گروه زرغونه بر اقدام عملی و ایجاد منفعت برای مردم استوار است.</span>
