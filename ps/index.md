@@ -48,6 +48,11 @@ social: false
     flex: 0 0 12px;
     fill: currentColor;
     vertical-align: middle;
+    transition: transform 0.15s ease;
+  }
+
+  .links .leadership-dropdown.show > .leadership-dropdown-toggle .submenu-chevron {
+    transform: rotate(180deg);
   }
 </style>
 
