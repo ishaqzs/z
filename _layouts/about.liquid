@@ -14,9 +14,11 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">
-      <code class="language-plaintext highlighter-rouge" id="zarghuna-group-motto">{{ page.subtitle }}</code>
-    </p>
+    {% if page.subtitle != blank %}
+      <p class="desc">
+        <code class="language-plaintext highlighter-rouge" id="zarghuna-group-motto">{{ page.subtitle }}</code>
+      </p>
+    {% endif %}
   </header>
   {% endunless %}
 
