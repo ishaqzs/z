@@ -244,3 +244,33 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
     transform: translateY(12px);
   }
 }
+
+
+/* English leadership profiles use a left-to-right intro: text left, logos right. */
+@media (min-width: 1001px) {
+  .Intro--stacked.Intro--ltr {
+    grid-template-areas: "info icons";
+  }
+
+  .Intro--stacked.Intro--ltr > .TechIconsBox {
+    left: auto;
+    right: 0;
+    justify-content: flex-end;
+    direction: ltr;
+  }
+
+  .Intro--stacked.Intro--ltr > .Info {
+    grid-column: 1;
+    align-items: flex-start;
+    text-align: left;
+    direction: ltr;
+    padding-inline-end: 0;
+    padding-inline-start: 16px;
+  }
+
+  .Intro--stacked.Intro--ltr > .Info .Title,
+  .Intro--stacked.Intro--ltr > .Info .Description {
+    text-align: left;
+    direction: ltr;
+  }
+}
