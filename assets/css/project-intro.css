@@ -274,3 +274,12 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
     direction: ltr;
   }
 }
+
+
+/* Lower the intro row slightly on the two English leadership profiles, desktop only. */
+@media (min-width: 1001px) {
+  .Intro--leadership > .TechIconsBox,
+  .Intro--leadership > .Info {
+    transform: translateY(12px);
+  }
+}
