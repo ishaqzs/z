@@ -1,4 +1,4 @@
-<div class="Intro Intro--stacked{% unless page.lang == 'ps' or page.lang == 'fa' %} Intro--ltr{% endunless %}" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
+<div class="Intro Intro--stacked{% if page.permalink == '/pason_khan' or page.permalink == '/zarghuna_nurzai' %} Intro--leadership{% endif %}{% unless page.lang == 'ps' or page.lang == 'fa' %} Intro--ltr{% endunless %}" dir="{% if page.lang == 'ps' or page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
   <div class="TechIconsBox{% if include.title == 'پاڅون خان' or include.title == 'پاسون خان' %} TechIconsBox--pakhun-khan{% endif %}{% if page.permalink == '/ps/زرغونه_نورزۍ' or page.permalink == '/fa/زرغونه-نورزایی' %} TechIconsBox--zarghuna-noorzi{% endif %}">
     {% for icon in include.icons %}
       <img
