@@ -3,10 +3,6 @@
   {% if page.lang == 'zh' or page.url == '/zh' or page.url contains '/zh/' %}
     {% assign is_chinese_page = true %}
   {% endif %}
-  {% assign is_english_section = false %}
-  {% if page.url == '/en' or page.url contains '/en/' %}
-    {% assign is_english_section = true %}
-  {% endif %}
   {% assign is_norwegian_page = false %}
   {% if page.lang == 'no' or page.url == '/no' or page.url contains '/no/' %}
     {% assign is_norwegian_page = true %}
@@ -14,7 +10,7 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      <a class="navbar-brand zarghuna-desktop-brand" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% elsif is_chinese_page %}{{ '/zh' | relative_url }}{% elsif is_english_section %}{{ '/en' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}زرغونه ګروپ{% elsif page.lang == 'fa' %}گروه زرغونه{% elsif is_chinese_page %}扎尔古纳集团首页{% else %}Zarghuna Group home{% endif %}">
+      <a class="navbar-brand zarghuna-desktop-brand" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% elsif is_chinese_page %}{{ '/zh' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}زرغونه ګروپ{% elsif page.lang == 'fa' %}گروه زرغونه{% elsif is_chinese_page %}扎尔古纳集团首页{% else %}Zarghuna Group home{% endif %}">
         <img
           id="zarghuna-desktop-wordmark"
           src="{% if page.lang == 'ps' or page.lang == 'fa' %}{{ '/زرغونه.svg' | relative_url }}{% else %}{{ '/zarghuna.svg' | relative_url }}{% endif %}"
@@ -133,23 +129,6 @@
             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-about-no">
               <a class="dropdown-item" href="{{ '/no/zarghuna_nurzai' | relative_url }}">Zarghuna Nurzai</a>
               <a class="dropdown-item" href="{{ '/no/pason_khan' | relative_url }}">Pason Khan</a>
-            </div>
-          </li>
-        {% elsif is_english_section %}
-          <li class="nav-item {% if page.url contains '/en/projects' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/en/projects' | relative_url }}">Projects</a>
-          </li>
-          <li class="nav-item {% if page.url contains '/en/zarghuna-foundation' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/en/zarghuna-foundation' | relative_url }}">Zarghuna Foundation</a>
-          </li>
-          <li class="nav-item dropdown mobile-nav-submenus">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-about-en" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-              Leadership
-              <svg class="google-nav-icon submenu-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-            </a>
-            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-about-en">
-              <a class="dropdown-item" href="{{ '/en/zarghuna-nurzai' | relative_url }}">Zarghuna Nurzai</a>
-              <a class="dropdown-item" href="{{ '/en/pason-khan' | relative_url }}">Pason Khan</a>
             </div>
           </li>
         {% else %}
