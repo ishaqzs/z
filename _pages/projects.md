@@ -22,7 +22,7 @@ horizontal: false
               <img src="/assets/img/Isak_Khan.svg" alt="Pason Khan" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">Pason Khan</small>
             </div>
-            <h2 class="h5 font-weight-bold mb-2">KanTap</h2>
+            <h2 class="h5 font-weight-bold mb-2">KanTop</h2>
             <p class="text-muted mb-0">An independent personal project by Pason Khan.</p>
           </div>
           <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
@@ -38,7 +38,7 @@ horizontal: false
               <img src="/assets/img/Isak_Khan.svg" alt="Pason Khan" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">Pason Khan</small>
             </div>
-            <h2 class="h5 font-weight-bold mb-2">Greater Kandahar</h2>
+            <h2 class="h5 font-weight-bold mb-2">LoyKandahar</h2>
             <p class="text-muted mb-0">A website dedicated to preserving the history and heritage of Greater Kandahar.</p>
           </div>
           <img src="https://loykandahar.com/LoyKandahar.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
@@ -54,7 +54,7 @@ horizontal: false
               <img src="/assets/img/Isak_Khan.svg" alt="Pason Khan" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">Pason Khan</small>
             </div>
-            <h2 class="h5 font-weight-bold mb-2">Visit Wakhan</h2>
+            <h2 class="h5 font-weight-bold mb-2">VisiWakhan</h2>
             <p class="text-muted mb-0">Travel guidance and visitor services for tourists travelling to Wakhan.</p>
           </div>
           <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Noszak.jpg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
@@ -86,7 +86,7 @@ horizontal: false
               <img src="/assets/img/Isak_Khan.svg" alt="Pason Khan" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">Pason Khan</small>
             </div>
-            <h2 class="h5 font-weight-bold mb-2">TAWPAC</h2>
+            <h2 class="h5 font-weight-bold mb-2">TawPac</h2>
             <p class="text-muted mb-0">A committee working to protect Wakhan, promote sustainable tourism, conserve the environment, and improve community well-being.</p>
           </div>
           <img src="https://tawpac.com/tawpac.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
@@ -118,7 +118,7 @@ horizontal: false
               <img src="/assets/img/Isak_Khan.svg" alt="Pason Khan" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">Pason Khan</small>
             </div>
-            <h2 class="h5 font-weight-bold mb-2">ITek</h2>
+            <h2 class="h5 font-weight-bold mb-2">iTek</h2>
             <p class="text-muted mb-0">ITek is an institute operating in Kandahar.</p>
           </div>
           <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
