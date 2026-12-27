@@ -298,6 +298,14 @@ defaults:
       path: "_pages/dropdown.md"
     values:
       sitemap: false
+  - scope:
+      path: "blog/**"
+    values:
+      sitemap: false
+  - scope:
+      path: "fa/about.md"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
