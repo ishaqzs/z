@@ -233,3 +233,14 @@ html[dir="rtl"] .Intro--stacked .IntroPhotoCaption {
     padding-block-start: 0.4rem !important;
   }
 }
+
+
+/* Lower the leadership intro logos, title, and description on desktop only. */
+@media (min-width: 1001px) {
+  .Intro--stacked:has(> .TechIconsBox--pakhun-khan) > .TechIconsBox,
+  .Intro--stacked:has(> .TechIconsBox--pakhun-khan) > .Info,
+  .Intro--stacked:has(> .TechIconsBox--zarghuna-noorzi) > .TechIconsBox,
+  .Intro--stacked:has(> .TechIconsBox--zarghuna-noorzi) > .Info {
+    transform: translateY(12px);
+  }
+}
