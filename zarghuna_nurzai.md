@@ -11,6 +11,8 @@ nav: false
 importance: 5
 category: work
 project_intro: true
+icons:
+  - file: ps/د_زرغونې_ګروپ_د_مشرتابه_نښان.svg
 ---
 
 Mrs. Zarghuna Nurzai is the spiritual founder and senior authority of Zarghuna Group. She was born in the Arghandab District of Kandahar Province, Afghanistan. She currently oversees affairs related to the Zarghuna Foundation. Pason Khan, the leader of Zarghuna Group, is her eldest son.
