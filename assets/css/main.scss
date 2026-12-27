@@ -1328,3 +1328,49 @@ html[lang="ps"] .post article figure.ps-profile-figure figcaption {
     display: none !important;
   }
 }
+
+
+/* Homepage action links: keep all three controls on one row on phones. */
+.home-action-links .submenu-chevron {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-left: 0.15rem;
+  vertical-align: -0.1em;
+  transition: transform 0.15s ease;
+}
+.home-action-links .dropdown.show > .dropdown-toggle .submenu-chevron {
+  transform: rotate(180deg);
+}
+@media (max-width: 575.98px) {
+  .home-action-links {
+    flex-wrap: nowrap !important;
+    gap: 0.25rem !important;
+    width: 100%;
+    max-width: 100%;
+  }
+  .home-action-links > .dropdown,
+  .home-action-links > a {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: center;
+  }
+  .home-action-links > .dropdown > .btn,
+  .home-action-links > a.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    padding: 0.35rem 0.2rem;
+    font-size: clamp(0.62rem, 2.8vw, 0.78rem);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .home-action-links .submenu-chevron {
+    flex: 0 0 auto;
+    width: 0.75em;
+    height: 0.75em;
+    margin-left: 0.08rem;
+  }
+}
