@@ -11,6 +11,10 @@ nav: false
 importance: 5
 category: work
 project_intro: true
+icons:
+  - file: assets/img/Isak_Khan.svg
+  - file: ps/د_زرغونې_ګروپ_د_مشرتابه_نښان.svg
+  - file: https://tawpac.com/tawpac.svg
 ---
 
 Pason Khan is the founder and leader of Zarghuna Group. He was born and raised in the Arghandab District of Kandahar Province, Afghanistan. He also leads the Afghan Wakhan Public Affairs Committee (TAWPAC), an IT company, and the Yakdam Foundation.
