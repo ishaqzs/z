@@ -20,7 +20,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">KanTop</h2>
             <p class="text-muted mb-0">由帕松·汗独立发起的个人项目。</p>
@@ -36,7 +36,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">LoyKandahar</h2>
             <p class="text-muted mb-0">一个致力于保护和传承大坎大哈地区历史与文化遗产的网站。</p>
@@ -52,7 +52,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">VisiWakhan</h2>
             <p class="text-muted mb-0">为前往瓦罕地区的游客提供旅行指南与访客服务。</p>
@@ -68,7 +68,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">扎尔古纳基金会</h2>
             <p class="text-muted mb-0">隶属于扎尔古纳集团的非政府组织，由努尔扎伊女士担任精神领袖。</p>
@@ -84,7 +84,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">TawPac</h2>
             <p class="text-muted mb-0">致力于保护瓦罕、推动可持续旅游、保护自然环境并改善当地社区福祉的委员会。</p>
@@ -100,7 +100,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">Yakdam</h2>
             <p class="text-muted mb-0">Yakdam 是一个于 2025 年成立的商业项目。</p>
@@ -116,7 +116,7 @@ horizontal: false
           <div class="flex-grow-1 text-left">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
-              <small class="text-muted" dir="ltr">Pason Khan</small>
+              <small class="text-muted" dir="ltr">帕松·汗</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">iTek</h2>
             <p class="text-muted mb-0">iTek 是一家在坎大哈运营的机构。</p>
