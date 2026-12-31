@@ -21,8 +21,9 @@ social: false
 </p>
 
 <style>
-  .home-action-links .dropdown-toggle::after {
-    display: none;
+  #navbarDropdown-about-home-zh::after {
+    display: none !important;
+    content: none !important;
   }
 </style>
 
