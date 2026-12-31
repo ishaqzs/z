@@ -102,11 +102,6 @@
       item.setAttribute("aria-pressed", isActive ? "true" : "false");
     });
 
-    try {
-      localStorage.setItem("zarghuna-language", lang);
-    } catch (error) {
-      // Language selection still works when storage is unavailable.
-    }
   }
 
   function initializeLanguageSwitcher() {
@@ -117,52 +112,22 @@
     const isChinesePath =
       window.location.pathname === "/zh" || window.location.pathname.startsWith("/zh/");
     const isRegionalPath = isPashtoPath || isPersianPath || isNorwegianPath || isChinesePath;
-    let selected = "en";
-
-    try {
-      const params = new URLSearchParams(window.location.search);
-      selected = isPashtoPath
-        ? "ps"
-        : isPersianPath
-          ? "fa"
-          : isNorwegianPath
-            ? "no"
-            : isChinesePath
-              ? "zh"
-              : params.get("lang") || localStorage.getItem("zarghuna-language") || "en";
-
-      // Keep each dedicated RTL translation under its own language prefix.
-      if (
-        !isRegionalPath &&
-        (selected === "ps" || selected === "fa" || selected === "no" || selected === "zh")
-      ) {
-        try {
-          localStorage.setItem("zarghuna-language", selected);
-        } catch (error) {
-          // Redirect to the selected language section even when storage is unavailable.
-        }
-        window.location.replace(
-          selected === "ps" ? "/ps" : selected === "fa" ? "/fa" : selected === "no" ? "/no" : "/zh",
-        );
-        return;
-      }
-    } catch (error) {
-      // Fall back to English when browser storage is unavailable.
-    }
+    // The URL path is the source of truth. The root homepage is always English.
+    const selected = isPashtoPath
+      ? "ps"
+      : isPersianPath
+        ? "fa"
+        : isNorwegianPath
+          ? "no"
+          : isChinesePath
+            ? "zh"
+            : "en";
 
     applyLanguage(selected);
 
     document.querySelectorAll("[data-language]").forEach((item) => {
       item.addEventListener("click", () => {
         const nextLanguage = item.getAttribute("data-language");
-
-        // Save the choice before navigating so the destination page
-        // does not redirect back to the previously selected language.
-        try {
-          localStorage.setItem("zarghuna-language", nextLanguage);
-        } catch (error) {
-          // Navigation still works when browser storage is unavailable.
-        }
 
         if (nextLanguage === "ps" && !isPashtoPath) {
           window.location.assign("/ps");
