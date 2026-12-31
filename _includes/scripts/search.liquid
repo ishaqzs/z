@@ -1,6 +1,6 @@
 {% if site.search_enabled %}
   <script type="module" src="{{ '/assets/js/search/ninja-keys.min.js' | relative_url | bust_file_cache }}"></script>
-  <ninja-keys hideBreadcrumbs noAutoLoadMdIcons {% if page.lang == 'ps' or page.lang == 'fa' %}dir="rtl" style="direction: rtl; text-align: right;"{% endif %}{% if page.lang == 'ps' %}placeholder="د پلټنې دپاره دلته وليکئ"{% elsif page.lang == 'fa' %}placeholder="برای جست‌وجو تایپ کنید"{% elsif page.lang == 'zh' %}placeholder="输入关键词以搜索"{% else %}placeholder="Type to start searching"{% endif %}></ninja-keys>
+  <ninja-keys hideBreadcrumbs noAutoLoadMdIcons {% if page.lang == 'ps' or page.lang == 'fa' %}dir="rtl" style="direction: rtl; text-align: right;"{% endif %}{% if page.lang == 'ps' %}placeholder="د پلټنې دپاره دلته وليکئ"{% elsif page.lang == 'fa' %}placeholder="برای جست‌وجو تایپ کنید"{% elsif page.lang == 'no' %}placeholder="Skriv for å søke"{% elsif page.lang == 'zh' %}placeholder="输入关键词以搜索"{% else %}placeholder="Type to start searching"{% endif %}></ninja-keys>
   <script>
     let searchTheme = determineComputedTheme();
     const ninjaKeys = document.querySelector('ninja-keys');
@@ -26,7 +26,7 @@
 
     // add the home and posts menu items
     ninja.data = [
-      {%- if page.lang == 'ps' or page.lang == 'fa' or page.lang == 'en' or page.lang == 'zh' -%}
+      {%- if page.lang == 'ps' or page.lang == 'fa' or page.lang == 'en' or page.lang == 'zh' or page.lang == 'no' -%}
         {%- assign search_language = page.lang -%}
         {%- assign regional_search_pages = site.pages | where: "lang", search_language | where: "search", true | sort: "title" -%}
         {%- for p in regional_search_pages -%}
