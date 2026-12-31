@@ -28,7 +28,7 @@
       <div class="navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           <li class="nav-item mobile-nav-home">
-            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% elsif is_chinese_page %}{{ '/zh' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}">
+            <a class="nav-link" href="{% if page.lang == 'ps' %}{{ '/ps' | relative_url }}{% elsif page.lang == 'fa' %}{{ '/fa' | relative_url }}{% elsif is_norwegian_page %}{{ '/no' | relative_url }}{% elsif is_chinese_page %}{{ '/zh' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_norwegian_page %}Hjem{% elsif is_chinese_page %}首页{% else %}Home{% endif %}" title="{% if page.lang == 'ps' %}کور{% elsif page.lang == 'fa' %}خانه{% elsif is_chinese_page %}首页{% else %}Home{% endif %}">
               <img
                 class="founder-header-logo"
                 src="{% if page.lang == 'ps' or page.lang == 'fa' %}{{ '/زرغونه_سپین_ایکن.svg' | relative_url }}{% else %}{{ '/zarghuna-green.svg' | relative_url }}{% endif %}"
@@ -121,7 +121,7 @@
           </li>
           <li class="nav-item dropdown mobile-nav-submenus">
             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-about-no" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-              Om oss
+              Ledelse
               <svg class="google-nav-icon submenu-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/>
               </svg>
@@ -168,7 +168,7 @@
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item mobile-nav-search">
-              <button id="search-toggle" type="button" title="{% if is_chinese_page %}搜索{% else %}Search{% endif %}" aria-label="{% if is_chinese_page %}搜索{% else %}Search{% endif %}" onclick="openSearchModal()">
+              <button id="search-toggle" type="button" title="{% if is_norwegian_page %}Søk{% elsif is_chinese_page %}搜索{% else %}Search{% endif %}" aria-label="{% if is_norwegian_page %}Søk{% elsif is_chinese_page %}搜索{% else %}Search{% endif %}" onclick="openSearchModal()">
                 <svg
                   class="google-nav-icon search-google-icon"
                   xmlns="http://www.w3.org/2000/svg"
@@ -186,7 +186,7 @@
           {% endif %}
           {% if site.enable_darkmode %}
             <li class="toggle-container mobile-nav-theme">
-              <button id="theme-toggle" type="button" aria-label="{% if is_chinese_page %}深色模式{% else %}Dark Mode{% endif %}" title="{% if is_chinese_page %}深色模式{% else %}Dark Mode{% endif %}">
+              <button id="theme-toggle" type="button" aria-label="{% if is_norwegian_page %}Mørk modus{% elsif is_chinese_page %}深色模式{% else %}Dark Mode{% endif %}" title="{% if is_norwegian_page %}Mørk modus{% elsif is_chinese_page %}深色模式{% else %}Dark Mode{% endif %}">
                 <svg class="google-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                   <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36A5.5 5.5 0 0 1 13.36 3.1C12.92 3.04 12.46 3 12 3z"/>
                 </svg>
@@ -202,7 +202,7 @@
                 data-toggle="dropdown"
                 aria-haspopup="true"
                 aria-expanded="false"
-                aria-label="{% if is_chinese_page %}选择语言{% else %}Select language{% endif %}"
+                aria-label="{% if is_norwegian_page %}Velg språk{% elsif is_chinese_page %}选择语言{% else %}Select language{% endif %}"
               >
                 <svg
                   class="language-google-icon"
