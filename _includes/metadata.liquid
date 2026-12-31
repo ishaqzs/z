@@ -39,7 +39,7 @@
     {% else %}
       {{ title }}
     {% endif %}
-  {% elsif page.lang == 'zh' %}
+  {% elsif page.url == '/zh' or page.url == '/zh/' %}
     {% assign title = '扎尔古纳集团' %}
     {% if page.url == '/zh' %}
       扎尔古纳集团 | 让创意成为现实
@@ -99,19 +99,19 @@
 
 {% if site.serve_og_meta %}
   <!-- OpenGraph -->
-  <meta property="og:site_name" content="{% if page.lang == 'zh' %}扎尔古纳集团{% else %}{{ title }}{% endif %}">
+  <meta property="og:site_name" content="{% if page.url == '/zh' or page.url == '/zh/' %}扎尔古纳集团{% else %}{{ title }}{% endif %}">
   <meta property="og:type" content="{% if is_blog_post %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.lang == 'zh' and page.url == '/zh' %}扎尔古纳集团 | 让创意成为现实{% elsif page.title %}{{ title }} | {{ page.title }}{% else %}{{ title }}{% endif %}">
+  <meta property="og:title" content="{% if page.url == '/zh' or page.url == '/zh/' %}扎尔古纳集团 | 让创意成为现实{% elsif page.title %}{{ title }} | {{ page.title }}{% else %}{{ title }}{% endif %}">
   <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}">
   <meta property="og:description" content="{{ meta_description }}">
   {% if page.og_image or site.og_image %}
     <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
   {% endif %}
-  <meta property="og:locale" content="{% if page.url == '/ps' %}ps_AF{% elsif page.lang == 'zh' %}zh_CN{% else %}{{ site.lang }}{% endif %}">
+  <meta property="og:locale" content="{% if page.url == '/ps' %}ps_AF{% elsif page.url == '/zh' or page.url == '/zh/' %}zh_CN{% else %}{{ site.lang }}{% endif %}">
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{% if page.lang == 'zh' and page.url == '/zh' %}让创意成为现实{% elsif page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
+  <meta name="twitter:title" content="{% if page.url == '/zh' or page.url == '/zh/' %}让创意成为现实{% elsif page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
   <meta name="twitter:description" content="{{ meta_description }}">
   {% if page.og_image or site.og_image %}
     <meta name="twitter:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
