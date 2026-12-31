@@ -3,6 +3,8 @@ layout: about
 title: 首页
 permalink: /zh
 lang: zh
+description: "扎尔古纳集团致力于推动多元业务与机遇，将创意转化为现实。"
+keywords: "扎尔古纳, 扎尔古纳集团, 扎尔古纳基金会, 帕松汗, 扎尔古娜努尔扎伊, 商业发展, 投资, 创业, 企业支持, 社会发展, 阿富汗, 坎大哈"
 search: true
 hide_header: true
 news: false
