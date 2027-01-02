@@ -76,7 +76,7 @@ social: false
     </a>
     <div class="dropdown-menu dropdown-menu-right" dir="rtl" lang="fa" style="text-align: right;" aria-labelledby="navbarDropdown-about-fa">
       <a class="dropdown-item" href="/fa/زرغونه_نورزی">خانم زرغونه نورزایی</a>
-      <a class="dropdown-item" href="/fa/پاسون-خان">پاسون خان</a>
+      <a class="dropdown-item" href="/fa/پاسون_خان">پاسون خان</a>
     </div>
   </li>
   <a href="/fa/پروژه‌ها" class="btn btn-sm z-depth-0" role="button">پروژه‌ها</a>
