@@ -16,8 +16,8 @@ horizontal: false
   <div class="row row-cols-1">
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/کنټاپ" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -32,8 +32,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/لوی_کندهار" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -48,8 +48,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/ويزيټ_واخان" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -64,8 +64,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="{{ '/zh/zarghuna_foundation' | relative_url }}" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -80,8 +80,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/ټاوپک" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -96,8 +96,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/يکدم" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
@@ -112,8 +112,8 @@ horizontal: false
 
     <div class="col mb-3">
       <a href="https://isakkhan.com/ps/پروژې/آی_ټيک" class="text-decoration-none text-reset">
-        <div class="d-flex flex-row align-items-center border-bottom py-3" style="column-gap: 8px;">
-          <div class="flex-grow-1 text-left">
+        <div class="d-flex flex-row-reverse align-items-center border-bottom py-3" style="column-gap: 8px;">
+          <div class="flex-grow-1 text-right">
             <div class="d-flex align-items-center mb-2" dir="ltr" style="direction: ltr; text-align: left;">
               <img src="/assets/img/Isak_Khan.svg" alt="帕松·汗" width="20" height="20" class="rounded-circle mr-2" style="object-fit: contain;">
               <small class="text-muted" dir="ltr">帕松·汗</small>
