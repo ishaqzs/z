@@ -55,7 +55,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">ویزېټ واخان</h2>
-            <p class="text-muted mb-0">واخان تلونکو سېلانیانو ته د سفر لارښونه او هلته د آسانتياوو برابرول دي.</p>
+            <p class="text-muted mb-0">واخان تلونکو سېلانیانو ته د سفر لارښونه او د هغو لپاره هلته د شپې ځای او نورو آسانتياوو برابرول دي.</p>
           </div>
           <img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Noszak.jpg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
@@ -87,7 +87,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">ټاوپک</h2>
-            <p class="text-muted mb-0">د واخان د خوندیتوب، دوامدار سیاحت، چاپېریال ساتنې او د خلکو د هوساینې لپاره یوه کمېټه.</p>
+            <p class="text-muted mb-0">د واخان د خوندیتوب، دوامداره سیاحت، چاپېریال ساتنې او د خلکو د هوساینې لپاره یوه کمېټه.</p>
           </div>
           <img src="https://tawpac.com/tawpac.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
@@ -119,7 +119,7 @@ horizontal: false
               <small class="text-muted" dir="rtl">پاڅون خان</small>
             </div>
             <h2 class="h5 font-weight-bold mb-2">آی‌ټيک</h2>
-            <p class="text-muted mb-0">آی‌ټيک يوه انسټیټیوټ دۍ چې په کندهار کې فعاليت کوي.</p>
+            <p class="text-muted mb-0">آی‌ټيک يو انسټیټیوټ دۍ چې په کندهار کې فعاليت کوي.</p>
           </div>
           <img src="/assets/img/Isak_Khan.svg" alt="" width="104" height="82" class="rounded" style="object-fit: contain; flex-shrink: 0;">
         </div>
