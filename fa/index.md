@@ -80,5 +80,5 @@ social: false
     </div>
   </li>
   <a href="/fa/پروژه‌ها" class="btn btn-sm z-depth-0" role="button">پروژه‌ها</a>
-  <a href="/fa/بنیاد-زرغونه" class="btn btn-sm z-depth-0" role="button">بنیاد زرغونه</a>
+  <a href="/fa/بنیاد_زرغونه" class="btn btn-sm z-depth-0" role="button">بنیاد زرغونه</a>
 </div>
